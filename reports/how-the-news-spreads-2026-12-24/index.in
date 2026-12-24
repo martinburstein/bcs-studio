@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How the news spreads · BCS Studio</title><style>{{STYLE}}</style></head>
+<body id="start"><a class="skip" href="#brief">Skip to the brief</a>
+<header><a class="logo" href="#start"><i></i>BCS Studio</a><nav><a href="#brief">Brief</a><a href="#atlas">Atlas</a><button type="button" id="jump-open">Explore ↓</button></nav></header>
+<main><section class="intro"><div class="eyebrow">Media &amp; public trust &nbsp; / &nbsp; 24 Dec 2026</div><h1>How the news spreads</h1><p>What if you hear that AI has broken encryption? A headline raises a question. A bank letter can require a response. A failed payment needs help even while the cause is unknown.</p><div class="tag">Hypothetical claim · Public working paper</div>
+<div class="front-links"><a href="#brief">Read the findings</a><a href="#traces">Follow the December case</a><a href="#atlas">Compare {{COUNT}} routes</a><a id="pdf" download="How the news spreads - Decision guide.pdf" href="data:application/pdf;base64,{{PDF}}">Get the 4-page PDF ↓</a></div></section>
+{{EXTRA}}
+<section id="contents" tabindex="-1"><div class="eyebrow">Reading guide</div><h2>Field notes</h2><p class="dek">Start with <a href="#december">the December comparison</a>, <a href="#outcomes">the evidence for each consequence</a> or <a href="#method">the method and its limits</a>.</p>
+<label for="find-reading">Search the readings</label><input type="search" id="find-reading" placeholder="Try rumor, queue or video" autocomplete="off">
+<p class="fine" role="status" id="find-count"></p><div class="index">{{CHAPTERS}}</div></section>
+{{MAIN}}
+<section id="sources" tabindex="-1"><div class="eyebrow">Evidence &nbsp; / &nbsp; {{N}} links</div><h2>Follow a source</h2><p>Open a title for the original publication. The short links return to readings or open a related route. Sources may discuss the same event or draw on the same evidence. <a href="#method">How to interpret these records</a>.</p>
+<label for="lookup">Filter by topic, date or publisher</label><input id="lookup" type="search" placeholder="Try bitcoin or Canada" autocomplete="off"><p aria-live="polite" id="matched"></p>
+<ol id="results">{{SOURCES}}</ol><a href="#start">↑ Return to top</a></section></main>
+<footer>BCS Studio &nbsp; · &nbsp; Communication research &nbsp; · &nbsp; December 2026</footer><script>{{JS}}</script></body></html>

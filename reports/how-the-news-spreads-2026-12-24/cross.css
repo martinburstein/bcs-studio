@@ -1,0 +1,15 @@
+#fixed{padding:14px 19px;border-left:3px solid var(--gold);background:var(--stone);font-size:16px}#fixed span:first-child{margin-right:10px}
+.around{display:grid;grid-template-columns:1fr 1fr;gap:4%;align-items:center;margin:22px 0}
+#wheel{position:relative;width:100%;aspect-ratio:480/376;margin:0 auto;max-width:578px;isolation:isolate}
+#rays{width:100%;display:block}#wheel button{position:absolute;top:var(--y);left:var(--x);transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;gap:7px;min-width:20%;font-size:clamp(13px,1.26vw,16px);padding:11px 10px;line-height:1.25;border-radius:22px;color:var(--ink);background:var(--paper);font-weight:550;white-space:nowrap}
+#wheel button:before{content:"";background:var(--c);width:8px;height:8px;border-radius:50%}
+#wheel button:hover{border-color:var(--c)}
+#wheel button[aria-pressed=true]{color:#0e191b;background:var(--c);border-color:var(--c)}#wheel button[aria-pressed=true]:before{background:#0e191b}
+#hub{position:absolute;top:50%;left:50%;width:30%;transform:translate(-50%,-50%);text-align:center;font:clamp(17px,2.25vw,29px)/1.04 Georgia,serif;letter-spacing:-.02em}
+#hub span{display:block;font:600 clamp(10px,1vw,12px)/1.45 var(--small);letter-spacing:-.15px;color:#ff938b;margin-bottom:6px}#hub b{font-weight:normal}
+#encounter{border-top:2px solid var(--c);padding:21px 0 6px}#encounter h3{font:normal clamp(26px,2.6vw,35px)/1.09 Georgia,serif;letter-spacing:-.024em;margin:10px 0}
+#encounter .eyebrow{color:var(--c)}#encounter p{font-size:16px;line-height:1.48;color:#d2dede;margin:2px 0 15px}#encounter .jump{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+#encounter .tag{color:var(--soft)}
+@media(max-width:940px){.around{grid-template-columns:1fr;gap:24px}#hub{font-size:26px}#hub span{font-size:12px}#wheel button{font-size:15px}}
+@media(max-width:536px){#wheel button{font-size:clamp(11px,3.05vw,14px);min-width:0;padding:10px 6px;gap:4px}#wheel button:before{display:none}#wheel button{border-color:var(--c)}#hub{font-size:5vw}#hub span{font-size:2.5vw}#fixed{font-size:15px}}
+@media print{#wheel{display:none}.around{display:block}#encounter p{color:#222}}

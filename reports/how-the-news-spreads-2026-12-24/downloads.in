@@ -1,0 +1,12 @@
+<dialog id="jump-window" aria-labelledby="jump-label">
+<div class="window-top"><span id="jump-label" class="eyebrow">Study guide</span><button type="button" id="jump-close">Close ×</button></div>
+<div class="window-grid">
+<a href="#start">Start &amp; PDF</a><a href="#brief">Main findings</a>
+<a href="#cross">Eight ways in</a><a href="#traces">December 2026</a>
+<a href="#atlas">Channel atlas</a><a href="#signals">Decision exercise</a>
+<a href="#audience">Audience overlap</a><a href="#chronology">Email or text?</a>
+<a href="#correction">Correction effects</a><a href="#contents">Search field notes</a>
+<a href="#outcomes">Evidence of harm</a><a href="#privacy">Privacy notices</a>
+<a href="#sources">All sources</a><a href="#first">Who hears first?</a>
+</div>
+</dialog>

@@ -1,0 +1,27 @@
+<section class="lab" id="traces" tabindex="-1">
+<div class="eyebrow">Documented case &nbsp; / &nbsp; December 2026</div>
+<h2>One warning, several stories</h2>
+<p class="dek">A public statement described prior industry disclosures. Three companies posted the same endorsement. By the following afternoon the lead market story was changing. Select a record to see what it added.</p>
+<div id="trace-steps" role="group" aria-label="Select a December record">
+<button><small>02 Dec</small>US guidance</button>
+<button><small>02–03 Dec</small>Company pages</button>
+<button><small>03 Dec</small>Wire reports</button>
+<button><small>10 Dec</small>Customer advice</button>
+<button><small>05–17 Dec</small>Canada</button>
+</div>
+<div class="traceview" aria-live="polite">
+<section><div class="trace-big">Two audiences</div><div class="trace-copy"><h3>Urgent work and a limited finding can coexist.</h3><p>A US joint statement described an earlier disclosure to government and called for prompt work. It did not assess an immediate widespread threat. The NSA separately addressed operators and suppliers of national security systems.</p><p class="fine">Dates on public documents cannot identify who first knew privately.</p><div class="jump">@source(agency,Joint statement) · @source(security,NSA release)</div></div></section>
+<section><div class="trace-big">3 pages<br>1 statement</div><div class="trace-copy"><h3>The same 54 words appear three times.</h3><p>After removing link formatting and quotation marks, the endorsement matches word for word. The introductions do differ. OpenAI and Anthropic each list nine companies. Google names seven others alongside itself.</p><p class="fine">These pages give readers three ways to hear a shared recommendation. They cannot establish three independent findings.</p><div class="jump">@source(open,OpenAI) · @source(anth,Anthropic) · @source(goog,Google)</div></div></section>
+<section id="moving"><div><div class="tag">US indexes &nbsp; / &nbsp; Reported daily change</div>
+<div id="daychart" aria-hidden="true"></div><div id="chart-sel" role="group" aria-label="December 3 market snapshots, Eastern time">
+<button>9:35 am</button><button>10:15 am</button><button>1:42 pm</button><button>Close</button>
+</div><div class="serieskey"><span>S&amp;P 500</span><span>Nasdaq</span><span>Dow</span></div></div>
+<div class="trace-copy"><div class="eyebrow" id="edition"></div><h3 id="lede"></h3><p id="reading"></p><p id="day-totals"></p>
+<div class="jump" id="read-edition">@source(ap935,Morning report) @source(ap1015,Later morning report) @source(ap142,Afternoon report) @source(apend,Closing recap)</div></div>
+</section>
+<section><div class="trace-big">Same day<br>Two decisions</div><div class="trace-copy"><h3>What about my portfolio? What about my account?</h3><p>Coinbase’s newsletter considered portfolio concerns. Its product update addressed custodial customers. The company said those customers had no action to take on that news.</p><p class="fine">Both are dated December 10. Neither answers a later, individual report of an account problem.</p><div class="jump">@source(cb10,Newsletter) · @source(product,Product notice) · <a href="#coinbase">Compare editions</a></div></div></section>
+<section><div class="trace-big">12 days</div><div class="trace-copy"><h3>A separate national response</h3><p>Canada’s Cyber Centre issued guidance. Twelve calendar days later the Bank of Canada cited it in a letter to payment providers. That added expectations about planning and resources.</p><p class="fine">The dates measure publication intervals. The English and French letters communicate one decision.</p><div class="jump">@source(cyber,Cyber Centre) · @source(bank,English letter) · @source(bankfr,Lettre en français)</div></div></section>
+</div>
+<p class="fine" id="chart-note">All three AP stories on ITV display the same page time. The market times are in the text. Points show four separate snapshots on December 3, spaced by edition. The closing report is another AP format. Price changes cannot identify what caused them.</p>
+<p class="jump"><a href="#december">Read the evidence and comparison method ↓</a> · <a href="#authority">Who could require action?</a></p>
+</section>

@@ -1,0 +1,30 @@
+(()=>{
+ const inputs=['orig','revision','shared'].map(byId);
+ const groups=[[60,80,45],[50,50,10],[71,71,71],[88,63,51]];
+ let demo=0;
+ const buttons=[...byId('apresets').children];
+ const names=['Both messages','Original only','Correction only','Neither'];
+ const labels=['Digital and TV','Digital only','TV only','Neither'];
+ const paint=()=>{
+  const [a,b,k]=inputs.map(el=>+el.value),c=crowd(a,b,k),isSurvey=demo===3;
+  const topical=isSurvey?labels:names;
+  inputs[0].disabled=inputs[1].disabled=isSurvey;const shared=inputs[2];shared.min=c.low;shared.max=c.high;shared.value=c.both;shared.disabled=c.low===c.high;
+  const numbers=[c.both,c.first,c.second,c.neither];
+  byId('alabel').textContent=isSurvey?'Digital devices':'Original report';
+  byId('blabel').textContent=isSurvey?'Television':'Correction';
+  byId('scenario-label').textContent=isSurvey?'Pew’s rounded 2026 figures out of 100 US adults. The overlap is unknown. This example concerns news habits.':'Fictional exposure to two messages in the same population.';
+  byId('dots').innerHTML=numbers.map((n,i)=>('<i class="class'+i+'"></i>').repeat(n)).join('');
+  byId('akey').innerHTML=topical.map((s,i)=>'<div><i class="class'+i+'"></i>'+s+'<b>'+numbers[i]+'</b></div>').join('');
+  [a,b,c.both].forEach((v,i)=>byId(['oa','ob','oc'][i]).textContent=v);
+  byId('valid').textContent=c.low===c.high?'Only '+c.low+' is possible with these totals.':'Between '+c.low+' and '+c.high+' people could be in both groups.';
+  const range=c.min===c.max?String(c.min):c.min+' to '+c.max;
+  const what=(!a&&!isSurvey)?'Nobody saw the original.':isSurvey?c.second+' are reached by TV alone in this example.':c.first+' of '+a+' missed the correction.';
+  const desc=isSurvey?'Together the two channels cover '+c.total+' people. TV alone could add '+(b-c.high)+' to '+(b-c.low)+' given these totals.':'The two totals alone allow '+range+' people to see only the first report. '+(c.second?c.second+' encountered the update without seeing the first report.':'Nobody saw only the update.');
+  byId('readout').innerHTML='<strong>'+what+'</strong> '+desc;
+  byId('aask').textContent=isSurvey?'Among 100 adults, 88 use digital devices for news and 63 use TV. If '+c.both+' use both, how many additional people could TV reach? What would we need to measure exposure to one story?':'Out of 100 people, '+a+' saw a report and '+b+' saw its correction. Suppose '+c.both+' saw both. How many missed the update, and how could we check that the people affected got help?';
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(demo===i)));
+ };
+ buttons.forEach((b,i)=>b.onclick=()=>{demo=i;inputs[2].min=0;inputs[2].max=100;inputs.forEach((el,j)=>el.value=groups[i][j]);paint()});
+ inputs.forEach((el,i)=>el.oninput=()=>{if(i<2||demo!==3)demo=-1;paint()});
+ paint();
+})();

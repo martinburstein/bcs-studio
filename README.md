@@ -4,6 +4,14 @@ The public home of **The Big Crypto Short**.
 
 Public research on incentives, crypto-related corporate exposure, and the gap between a technical capability and an economic loss. This is the publication repository: selected reports, source-reading records and reproducible finite-model checks.
 
+## How the news spreads
+
+**December 24, 2026** · [Decision brief](reports/how-the-news-spreads-2026-12-24/Briefing.md) · [Four-page guide and worksheet](reports/how-the-news-spreads-2026-12-24/Decision-sheet.pdf) · [Interactive reader and source files](reports/how-the-news-spreads-2026-12-24/)
+
+How could people hear that AI had broken encryption, and how might the channel change what they do? Compare [87 communication routes](reports/how-the-news-spreads-2026-12-24/Channels.md), follow [a December warning across several audiences](reports/how-the-news-spreads-2026-12-24/evidence/15-december.md), or download [Review.html](reports/how-the-news-spreads-2026-12-24/Review.html) and open the saved file offline.
+
+The alleged breakthrough is hypothetical. The study examines communication and consequences. This AI-assisted working paper has no external peer review. [Methods and limitations](reports/how-the-news-spreads-2026-12-24/evidence/21-method.md) · [Publication notes](reports/how-the-news-spreads-2026-12-24/SESSION.md) · [Release manifest](publication/how-the-news-spreads-2026-12-24.json)
+
 ## How urgent is the risk of a cryptographic breakthrough?
 
 **December 24, 2026** · [Read the brief](reports/breakthrough-risk-2026-12-24/Briefing.md) · [One-page PDF](reports/breakthrough-risk-2026-12-24/Decision-sheet.pdf) · [Interactive review and all materials](reports/breakthrough-risk-2026-12-24/)

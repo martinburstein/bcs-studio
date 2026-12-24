@@ -1,0 +1,14 @@
+<section class="lab" id="correction" tabindex="-1">
+<div class="eyebrow">Published estimates &nbsp; / &nbsp; One platform</div>
+<h2>How much did the note change?</h2>
+<p class="dek">Same posts. Same follow-up time. Two ways of counting. Select a measure to see why a correction can slow new activity and make a smaller dent in the total.</p>
+<div class="chips" id="metrics" role="group" aria-label="Activity to compare"></div>
+<div class="corr" role="status">
+<div><div class="tag">Estimated reduction by 48 hours after attachment</div>
+<div class="barrow"><div>Activity after the note <b id="pct-new"></b></div><div class="track"><i id="bar-new"></i></div></div>
+<div class="barrow"><div>All activity to that point <b id="pct-all"></b></div><div class="track"><i id="bar-all"></i></div></div>
+<div class="scale"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+</div><div class="config"><div class="eyebrow" id="action-type"></div><p id="basis"></p><p id="less"></p></div></div>
+<p class="fine">Slaughter and colleagues studied posts on X in 2023. Both bars use their modeled comparison without a note. The second includes activity before the note appeared. Neither measures belief or a customer outcome. Averages and percentages are rounded.</p>
+<p class="jump">@source(slaughter,PNAS study) · <a href="#retraction">What did people believe?</a> · <a href="#audience">Try a different audience</a></p>
+</section>

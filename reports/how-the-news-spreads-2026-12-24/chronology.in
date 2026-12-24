@@ -1,0 +1,16 @@
+<section id="chronology" tabindex="-1" class="lab">
+<div class="eyebrow">A documented case &nbsp; / &nbsp; 2026</div>
+<h2>What could a text alert miss?</h2>
+<p class="dek">Follow two Coinbase incident records. The subscription panel describes email updates throughout and texts at opening and resolution. Which changes fall between those two events?</p>
+<div class="chips" id="choose-log" role="group" aria-label="Choose incident"><button>Indian rupee withdrawals</button><button>Solana transfers</button></div>
+<div class="timecase">
+<div class="stage-top"><button aria-label="Previous entry" id="prev-post">←</button>
+<div id="when-posted"></div><button aria-label="Next entry" id="next-post">→</button></div>
+<div id="post-points" role="group" aria-label="Select any dated entry"></div>
+<p class="fine" id="gaps"></p>
+<div class="channels" aria-live="polite" id="seen"></div>
+<p id="takeaway"></p>
+</div>
+<p class="fine">Illustration using public postings and the subscription description available on December 24. Each card summarizes the latest linked entry a subscriber might have seen. Message contents, delivery, reading and any separate manual check are unknown. Neither incident establishes a cryptographic cause.</p>
+<p class="jump"><a href="#delivery">Evidence and assumptions</a> · @source(inr,Rupee status history) · @source(sol,Solana status history)</p>
+</section>

@@ -1,0 +1,21 @@
+[hidden]{display:none!important}#trace-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:26px 0 16px}
+#trace-steps button{background:transparent;text-align:left;font-weight:550;line-height:1.2;font-size:16px;padding:15px 12px;border:1px solid transparent;border-top:2px solid var(--line);border-radius:0 0 6px 6px}
+#trace-steps small{display:block;margin-bottom:7px;color:var(--soft)}
+#trace-steps button[aria-pressed=true]{background:var(--stone);border-top-color:var(--sea)}
+#trace-steps button[aria-pressed=true] small{color:var(--sea)}
+#trace-steps button:hover{border-top-color:var(--gold)}
+.traceview section{background:var(--stone);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:clamp(18px,3vw,44px);border-radius:12px;min-height:318px}
+.trace-big{font:normal clamp(47px,5.6vw,82px)/1.1 Georgia,serif;letter-spacing:-.04em;color:var(--sea);max-width:12ch;text-wrap:balance}
+.trace-copy h3{font:normal clamp(24px,2.6vw,34px)/1.1 Georgia,serif;margin:7px 0 10px}
+.trace-copy p{font-size:16px;margin:7px 0;color:#d7e0df}.trace-copy .fine{font-size:14px;color:var(--soft)}
+#daychart svg{display:block;margin:10px 0 0;width:100%;font-family:var(--small)}
+#chart-sel{margin-left:9.6%;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+#chart-sel button{font-size:14px;padding:9px 2px;white-space:nowrap}
+#chart-sel button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.serieskey{display:flex;justify-content:center;gap:18px;font-size:14px;color:var(--soft);margin-top:15px}
+.serieskey span:before{content:'';background:var(--sea);border-radius:2px;width:9px;height:9px;display:inline-block;margin-right:7px}
+.serieskey span:nth-child(2):before{background:var(--gold)}.serieskey span:nth-child(3):before{background:#a5a3fc}
+#day-totals{font:600 14px/1.7 var(--small);color:var(--sea)}
+@media(max-width:886px){.traceview section{grid-template-columns:1fr;gap:24px}.trace-big{font-size:42px;max-width:100%}#trace-steps{display:flex;flex-wrap:wrap}#trace-steps button{font-size:14px;padding:9px 6px;flex:1 1 120px}#trace-steps small{font-size:11px}#moving>div:first-child{max-width:520px}}
+@media(max-width:525px){#chart-sel button{font-size:clamp(10px,2.9vw,13px)}#chart-sel{gap:2px}.serieskey{font-size:12px;gap:9px}.trace-big{font-size:34px}.trace-big br{display:block}}
+@media print{.trace-copy p{color:#111!important}}

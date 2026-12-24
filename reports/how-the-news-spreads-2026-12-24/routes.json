@@ -1,0 +1,1173 @@
+{
+  "Research & policy": {
+    "theme": "Which publication carries authority?",
+    "routes": [
+      {
+        "id": "paper",
+        "name": "Preprint server",
+        "who": "Researchers and specialist reporters",
+        "change": "A dated manuscript becomes widely visible before the status of later review is clear. Different versions may coexist.",
+        "effect": "People may still quote an older conclusion even after the authors narrow it.",
+        "check": "Compare version numbers, publication dates and withdrawal notices. Point previous readers to the corrected record.",
+        "source": [
+          "v1",
+          "v3",
+          "osf"
+        ]
+      },
+      {
+        "id": "journal",
+        "name": "Journal and publisher notice",
+        "who": "Librarians, researchers and policy analysts",
+        "change": "The original article may stay downloadable while a correction lives on another page.",
+        "effect": "A preserved PDF can be authentic and still be a poor basis for a decision today.",
+        "check": "Read the publisher’s current record and the linked notice. Revisit only the decisions that depended on the changed claim.",
+        "source": [
+          "planck",
+          "crossmark"
+        ]
+      },
+      {
+        "id": "talk",
+        "name": "Conference talk and questions",
+        "who": "Attendees, specialist press and remote viewers",
+        "change": "The prepared slides, spoken qualifications and answers to questions can have different audiences.",
+        "effect": "A photograph of one slide may outlast the qualification given in the next minute.",
+        "check": "Compare the relevant segment with the recording, full slides, speaker and later written clarification.",
+        "source": [
+          "cfa",
+          "reaction",
+          "agu"
+        ]
+      },
+      {
+        "id": "embargo",
+        "name": "Embargoed press briefing",
+        "who": "Registered journalists, editors and subject specialists",
+        "change": "Several newsrooms can prepare stories from the same material before a common release time.",
+        "effect": "Near-simultaneous articles can look like multiple discoveries. A shared time alone cannot establish a leak or coordination.",
+        "check": "Check the terms when public and trace each report to the evidence its own journalist verified. Seek a public update from the organizer.",
+        "source": [
+          "agu",
+          "press"
+        ]
+      },
+      {
+        "id": "release",
+        "name": "Lab announcement or research blog",
+        "who": "Customers, funders, specialist reporters and competitors",
+        "change": "The organization can explain significance in plain language. Its description is also a claim about its own work.",
+        "effect": "Audiences may attribute independence to later stories that repeat the announcement. A forecast may be mistaken for a deployed result.",
+        "check": "Identify the responsible authors, date and scope. Check who independently confirmed a consequence and where later revisions appear.",
+        "source": [
+          "open",
+          "anth",
+          "goog",
+          "cfa",
+          "slac"
+        ]
+      },
+      {
+        "id": "standards",
+        "name": "Standards agency statement",
+        "who": "Procurement, engineering and public officials",
+        "change": "A technical discussion becomes a recommendation on what to prioritize.",
+        "effect": "Budget and supplier decisions can change despite a lack of confirmed customer harm.",
+        "check": "Separate the action requested, its audience and its effective date from any assertion about observed misuse. Recheck the agency page.",
+        "source": [
+          "agency",
+          "security",
+          "nist",
+          "cyber"
+        ]
+      },
+      {
+        "id": "supervisor",
+        "name": "Supervisory letter",
+        "who": "Regulated providers and their boards",
+        "change": "A general advisory acquires a named audience and explicit questions about governance or budgets.",
+        "effect": "Two public warnings can reflect a single evidence base but place new responsibilities on the recipient.",
+        "check": "Read the cited advisory and the new expectations separately. Look for later clarification from that supervisor.",
+        "source": [
+          "bankfr",
+          "bank",
+          "cyber"
+        ]
+      },
+      {
+        "id": "filing",
+        "name": "Issuer filing",
+        "who": "Investors, lenders, counsel and financial journalists",
+        "change": "The item number and filing date put the claim in a legal and materiality context.",
+        "effect": "Readers may assign the filing date to the incident or read an issuer-specific concern as an industry finding.",
+        "check": "Check the form, timing trigger, legal entity and amendments. Compare risk language with actual operational disclosures.",
+        "source": [
+          "filing",
+          "gerding",
+          "form"
+        ]
+      },
+      {
+        "id": "joint",
+        "name": "Joint statement on several company sites",
+        "who": "Customers, developers, officials and the press",
+        "change": "Many organizations can publish the same paragraph on different days with different introductions.",
+        "effect": "Apparent agreement may be a shared endorsement. A shared statement can still commit each publisher to work.",
+        "check": "Compare the operative paragraph, the preamble and the links. Count joint authors separately from distinct findings.",
+        "source": [
+          "open",
+          "anth",
+          "goog"
+        ]
+      },
+      {
+        "id": "review",
+        "name": "Outside expert comment or published dissent",
+        "who": "Reporters, specialist readers and policymakers",
+        "change": "An outside expert can disagree with the interpretation using the same underlying record.",
+        "effect": "A disagreement makes uncertainty visible. It may leave the underlying observation intact.",
+        "check": "Check whether the expert reviewed primary material, introduced separate evidence or commented on a summary.",
+        "source": [
+          "critic",
+          "reaction",
+          "planck"
+        ]
+      }
+    ]
+  },
+  "Inside institutions": {
+    "theme": "Who can act before a story is public?",
+    "routes": [
+      {
+        "id": "isac",
+        "name": "Member alert exchange",
+        "who": "Financial institutions and risk teams",
+        "change": "A trusted network may withhold the originator’s name and restrict onward sharing.",
+        "effect": "Members can begin preparations while outsiders have no public source. Similar reports may have one origin.",
+        "check": "Respect distribution limits. Ask the authorized owner for a shareable statement and distinguish reports from separate observations.",
+        "source": [
+          "rules",
+          "tlp"
+        ]
+      },
+      {
+        "id": "internal",
+        "name": "Internal chat or staff mailing list",
+        "who": "Support teams, staff and line managers",
+        "change": "A long note becomes a short action item, often stripped of its evidence and audience restriction.",
+        "effect": "A staff instruction may be mistaken for a public policy. Shift changes can leave old instructions in circulation.",
+        "check": "Check the owner, version and expiry. Return a correction to the relevant teams, including the next shift, through approved channels.",
+        "source": [
+          "tlp",
+          "share"
+        ]
+      },
+      {
+        "id": "board",
+        "name": "Executive or board briefing",
+        "who": "Executives, board members and budget holders",
+        "change": "The message becomes a decision about priorities, resources or accountability.",
+        "effect": "Approval of a precautionary budget can be mistaken for proof managers know of a hidden incident.",
+        "check": "Identify the decision recorded, its stated basis, scope and review date. Seek the public explanation where available.",
+        "source": [
+          "bank"
+        ]
+      },
+      {
+        "id": "vendor",
+        "name": "Supplier advisory to clients",
+        "who": "Service operators, integrators and enterprise customers",
+        "change": "A broad concern is narrowed to a dependency, supported version, service or migration date.",
+        "effect": "Several customers may change policy together because they rely on one supplier.",
+        "check": "Ask each organization which facts it observed locally. Seek corrected scope and evidence of service from the supplier and customer separately.",
+        "source": [
+          "product",
+          "bank",
+          "status"
+        ]
+      },
+      {
+        "id": "partner",
+        "name": "Bilateral notice between counterparties",
+        "who": "Clearing partners, banks and operating teams",
+        "change": "A general warning becomes a question about which instructions each side will accept.",
+        "effect": "A firm may remain open while one route to a counterparty is unavailable. A customer sees the failure before any press release.",
+        "check": "Compare commitments and observed completion on both sides, by direction and time. Communicate what happens to pending requests.",
+        "source": [
+          "inr",
+          "bank"
+        ]
+      },
+      {
+        "id": "queue",
+        "name": "Support ticket and escalation",
+        "who": "Service staff, complaints teams and operators",
+        "change": "Scattered experiences become a labeled incident. One person can open several tickets.",
+        "effect": "A rise in tickets can reflect a rise in concern, repeated contact or actual failures.",
+        "check": "Count distinct affected obligations separately from inquiries. Recontact those with unresolved cases through an approved route.",
+        "source": [
+          "cbhelp",
+          "inr",
+          "states"
+        ]
+      },
+      {
+        "id": "hotline",
+        "name": "Internal response call or situation report",
+        "who": "Duty officers and decision makers",
+        "change": "Synchronous coordination permits questions. A later written summary may omit who dissented or what changed.",
+        "effect": "People who missed the meeting may continue following an earlier decision.",
+        "check": "Seek an authorized, time-stamped summary separating observed facts, precautionary actions and pending questions. Verify handoff across shifts.",
+        "source": [
+          "fcc",
+          "tlp"
+        ]
+      },
+      {
+        "id": "disclose",
+        "name": "Private disclosure to public authorities",
+        "who": "Company leads, officials and designated recipients",
+        "change": "A public document may later acknowledge a confidential briefing without giving the full sequence.",
+        "effect": "Preparation can begin before the general public knows a statement is coming.",
+        "check": "Preserve the limits of the public account. Treat timing, recipients and any undocumented conclusions as unknown.",
+        "source": [
+          "agency",
+          "security",
+          "tlp"
+        ]
+      },
+      {
+        "id": "rumour",
+        "name": "Professional rumor or early reporting of a planned announcement",
+        "who": "Specialist circles, journalists and decision makers",
+        "change": "Knowing what someone plans to announce is distinct from checking the content.",
+        "effect": "A calendar change can focus attention before a document exists. A report can be accurate about the event and wrong about its meaning.",
+        "check": "Look for an on-record account, scheduled event and eventual text. Separate pre-announcement reporting from its later updates.",
+        "source": [
+          "rumour",
+          "rock",
+          "cfa"
+        ]
+      },
+      {
+        "id": "minutes",
+        "name": "Public meeting packet and minutes",
+        "who": "Oversight bodies, staff, local journalists and affected communities",
+        "change": "An internal operational account can become a public record much later. The meeting date may be buried in a larger packet.",
+        "effect": "The press may rediscover the issue after the service has changed.",
+        "check": "Distinguish event, meeting, approval and publication dates. Compare the record with newer notices.",
+        "source": [
+          "nhsboard",
+          "kings2"
+        ]
+      }
+    ]
+  },
+  "Newsrooms": {
+    "theme": "What did each editor actually add?",
+    "routes": [
+      {
+        "id": "wire",
+        "name": "Press release distributor",
+        "who": "Reporters, feeds and subscribing websites",
+        "change": "Professional distribution can lend the appearance of authorization to a document attributed to a company.",
+        "effect": "A press statement can circulate before the named organization confirms it.",
+        "check": "Look for a matching record from the issuer and a dated correction from the distributor. Check where the release was republished.",
+        "source": [
+          "walmart",
+          "globe"
+        ]
+      },
+      {
+        "id": "journalism",
+        "name": "Reporting wire and syndication",
+        "who": "Editors, broadcasters, finance sites and trading desks",
+        "change": "A single wire story may appear under many mastheads. First reports and withdrawals may carry different timestamps.",
+        "effect": "Several familiar publishers can appear to have independently checked a single assertion.",
+        "check": "Trace the byline, reporting credits, edition and any withdrawal. Compare partners’ copies with the latest dispatch.",
+        "source": [
+          "ap1015",
+          "reutend",
+          "goxwire",
+          "lite",
+          "mrn"
+        ]
+      },
+      {
+        "id": "liveblog",
+        "name": "Rolling news page",
+        "who": "Repeated visitors and people arriving through links",
+        "change": "One URL accumulates a series of claims and corrections. The headline can describe the latest state.",
+        "effect": "A later headline may be attached to an older entry when screenshots or bookmarks are read out of sequence.",
+        "check": "Check the entry-level time and version. Keep the earlier context visible beside the correction and notify downstream readers.",
+        "source": [
+          "ap935",
+          "ap1015",
+          "ap142",
+          "rumour",
+          "oldreport"
+        ]
+      },
+      {
+        "id": "headline",
+        "name": "Headline, home page or breaking banner",
+        "who": "People who scan without opening an article",
+        "change": "A short label must stand alone. It may preserve the alarming noun and lose the conditional verb.",
+        "effect": "Someone may remember a completed event when the article discussed future preparation.",
+        "check": "Read the exact subject, time and qualification against the body. Correct the surface the reader actually saw.",
+        "source": [
+          "attention",
+          "ap935",
+          "ap142",
+          "cb10",
+          "press"
+        ]
+      },
+      {
+        "id": "investigate",
+        "name": "Original investigative reporting",
+        "who": "Specialists, officials, markets and the public",
+        "change": "A reporter might verify that a change happened without independently verifying the proposed cause.",
+        "effect": "A confirmed service decision can inherit an unconfirmed AI explanation.",
+        "check": "Identify what came from records, named witnesses, an earlier report or an anonymous account. Check follow-up reporting and source independence.",
+        "source": [
+          "critic",
+          "oldreport",
+          "lite",
+          "sec"
+        ]
+      },
+      {
+        "id": "newsletter",
+        "name": "Newsletter or daily digest",
+        "who": "Opted-in readers and people receiving forwards",
+        "change": "Several events are packaged into a single narrative that remains in an inbox after the linked pages change.",
+        "effect": "A superseded interpretation may appear current when an old digest is forwarded.",
+        "check": "Compare its date with later corrections. An updated website alone cannot replace the earlier email in every inbox.",
+        "source": [
+          "finra",
+          "cb10",
+          "cb16",
+          "pew",
+          "crossmark"
+        ]
+      },
+      {
+        "id": "print",
+        "name": "Printed newspaper or magazine",
+        "who": "Readers of a fixed edition, libraries and readers away from screens",
+        "change": "The print deadline freezes the account. A later web correction can separate print and digital readers.",
+        "effect": "The same title and date may cover versions with different conclusions.",
+        "check": "Check edition, page and deadline. Seek a later printed correction and an accessible way to hear it sooner.",
+        "source": [
+          "regions",
+          "attention",
+          "pew",
+          "offline"
+        ]
+      },
+      {
+        "id": "correction",
+        "name": "Retraction, clarification or editor’s note",
+        "who": "Subscribers, syndication partners and future readers",
+        "change": "An update may replace text, travel as a separate item or sit below an original headline.",
+        "effect": "Seeing the amended story can improve belief accuracy even as trust in the outlet falls.",
+        "check": "Read what the change covers and when it was issued. Check whether earlier copies, alerts and partner publications also changed.",
+        "source": [
+          "retract",
+          "cfa",
+          "slac",
+          "globe"
+        ]
+      }
+    ]
+  },
+  "Live & recorded": {
+    "theme": "What do people think they witnessed?",
+    "routes": [
+      {
+        "id": "tv",
+        "name": "Live television and rolling captions",
+        "who": "Households, public venues and viewers watching without sound",
+        "change": "A presenter’s qualified explanation, the banner and captions can convey different levels of certainty.",
+        "effect": "A viewer may believe they saw an event when they actually saw someone discussing a report.",
+        "check": "Compare broadcast time, audio, on-screen text, captions and full segment. Make the correction available through the same formats.",
+        "source": [
+          "coord",
+          "cycle",
+          "recall",
+          "access",
+          "video"
+        ]
+      },
+      {
+        "id": "radio",
+        "name": "Radio and local-language bulletin",
+        "who": "Commuters, local listeners and people without data access",
+        "change": "The voice and repetition can make advice usable while screens are unavailable. Late listeners may miss its source or date.",
+        "effect": "A local bulletin can restore access. People who cannot hear it still need an equivalent route.",
+        "check": "Repeat the scope and time in each update. Provide an accessible text equivalent and a trusted local contact.",
+        "source": [
+          "banga",
+          "access",
+          "offline",
+          "fcc"
+        ]
+      },
+      {
+        "id": "pressroom",
+        "name": "Public press conference",
+        "who": "Reporters, institutional observers and viewers",
+        "change": "Prepared remarks establish the speaker’s position. A question can reveal that a key fact remains unknown.",
+        "effect": "A short quotation may travel separately from the answer that narrows it.",
+        "check": "Compare the speaker, prepared text, question and complete answer. Check whether a transcript was later corrected.",
+        "source": [
+          "coord",
+          "reaction",
+          "agu",
+          "video"
+        ]
+      },
+      {
+        "id": "stream",
+        "name": "Livestream and live commentary",
+        "who": "Viewers, participants in chat and later clip viewers",
+        "change": "A host may be reacting to a live feed or audience messages while events are changing.",
+        "effect": "The audience can mistake live interpretation for firsthand observation. A replay can look current.",
+        "check": "Check the original time, what the presenter actually saw and any recorded correction. Distinguish the host’s account from chat.",
+        "source": [
+          "dnr",
+          "video"
+        ]
+      },
+      {
+        "id": "podcast",
+        "name": "Podcast or downloaded interview",
+        "who": "Subscribers and people who hear excerpts later",
+        "change": "Long-form discussion can keep uncertainty visible. Downloaded copies can predate subsequent evidence.",
+        "effect": "A careful answer can age badly or appear to address events that occurred after recording.",
+        "check": "Compare recording, publication and playback dates. Check the show notes and a later episode for updates.",
+        "source": [
+          "pew",
+          "video"
+        ]
+      },
+      {
+        "id": "alert",
+        "name": "Official emergency alert or public service announcement",
+        "who": "People within a defined public warning audience",
+        "change": "An interruptive format may prompt immediate action and imply exceptional urgency.",
+        "effect": "A genuine alert can be wrong. People acting on it may move somewhere they cannot hear the correction.",
+        "check": "Consult the responsible authority. Track cancellation, public correction and accessible redelivery separately. This is an analogy, not a forecast of emergency activation.",
+        "source": [
+          "fcc",
+          "nad"
+        ]
+      }
+    ]
+  },
+  "Public networks": {
+    "theme": "What travels with a repost?",
+    "routes": [
+      {
+        "id": "post",
+        "name": "Public social post or thread",
+        "who": "Followers, journalists and people receiving recommendations",
+        "change": "A recognizable account lends identity. Screenshots or quotations may detach the first post from corrections farther down a thread.",
+        "effect": "A reader can remember the account but miss the post’s authority, date or later qualification.",
+        "check": "Compare the designated announcement channel with the original post, attached context and subsequent statements. Trace corrections to copies.",
+        "source": [
+          "pew",
+          "retract",
+          "sec",
+          "notes"
+        ]
+      },
+      {
+        "id": "short",
+        "name": "Short video or clipped interview",
+        "who": "Viewers encountering an excerpt in a recommendation feed",
+        "change": "A face, tone and subtitle travel together. The question or the qualification may be missing.",
+        "effect": "Someone may believe an event took place without understanding exactly what was shown.",
+        "check": "Locate the full recording, surrounding answer, translation, recording date and any correction shown to viewers of the excerpt.",
+        "source": [
+          "first",
+          "reaction",
+          "video",
+          "dnr"
+        ]
+      },
+      {
+        "id": "creator",
+        "name": "Creator or analyst commentary",
+        "who": "Subscribers who routinely rely on a personality for interpretation",
+        "change": "A person audiences know can translate a confusing notice into a confident opinion. Their reach need not imply direct access.",
+        "effect": "A forecast or investment opinion may sound like a factual update. Followers can also use creators to find original sources.",
+        "check": "Distinguish what the creator witnessed from what they infer. Compare the source and later follow-ups, including disclosures of relevant interests.",
+        "source": [
+          "finra",
+          "dnr",
+          "norway"
+        ]
+      },
+      {
+        "id": "forum",
+        "name": "Reddit, forums and reposts",
+        "who": "Subcommunities with different assumptions and levels of expertise",
+        "change": "A preview may display its original community, author and votes. New discussions can diverge under the same item.",
+        "effect": "Readers can confuse visible agreement in several threads with independent observation.",
+        "check": "Follow the repost to its source, compare the dates and see whether corrections reached each active discussion.",
+        "source": [
+          "shortreply",
+          "reddit"
+        ]
+      },
+      {
+        "id": "telegram",
+        "name": "Telegram broadcast channel",
+        "who": "Subscribers and people viewing forwarded copies",
+        "change": "The published view count includes forwarded exposure and can count repeat views. Administrators may speak under the channel’s name.",
+        "effect": "A large visible total can be interpreted as the number of distinct people informed or convinced.",
+        "check": "Check whose announcement it is, the date and the source link. Treat the counter as approximate and check where the correction remains visible.",
+        "source": [
+          "telegram"
+        ]
+      },
+      {
+        "id": "discord",
+        "name": "Discord announcement channel",
+        "who": "Project communities and servers following an announcement",
+        "change": "Linked announcements can inherit an edit from the originating server. A deletion can leave a notice, while group mentions need not carry over.",
+        "effect": "Two communities can display the same updated text without all their members receiving a second alert.",
+        "check": "Compare the linked announcement with separately copied text. Check if people who acted on the first version were reached again.",
+        "source": [
+          "discord"
+        ]
+      },
+      {
+        "id": "context",
+        "name": "Community annotation",
+        "who": "Readers returning to a disputed post",
+        "change": "The original can remain in circulation while contributors evaluate context. An annotation may appear later.",
+        "effect": "A missing note can be mistaken for validation. A new note may arrive after the first audience has left.",
+        "check": "Check the cited source, timestamps and whether the note accompanies the copy the person actually saw.",
+        "source": [
+          "slaughter",
+          "chuai",
+          "notes"
+        ]
+      },
+      {
+        "id": "parody",
+        "name": "Satire, reaction meme or parody",
+        "who": "Public feed and messaging audiences",
+        "change": "A humorous image may lose its label, caption or original account when copied.",
+        "effect": "A person may ask for confirmation of a statement nobody intended as a factual claim.",
+        "check": "Locate the original context, label and date. Check whether evidence for the underlying claim exists anywhere else.",
+        "source": [
+          "satire",
+          "apple"
+        ]
+      },
+      {
+        "id": "trends",
+        "name": "Search trend or popularity chart",
+        "who": "Readers following attention, reporters and researchers",
+        "change": "A relative surge in searches can become a story in its own right.",
+        "effect": "The public can learn about controversy from reports on curiosity. Searchers may be trying to disprove it.",
+        "check": "Check the comparison period, region and normalization. Do not count queries as distinct people or evidence of belief.",
+        "source": [
+          "trend"
+        ]
+      }
+    ]
+  },
+  "People & groups": {
+    "theme": "What changes when someone you trust repeats it?",
+    "routes": [
+      {
+        "id": "message",
+        "name": "Private message or group chat",
+        "who": "Friends, family, colleagues and interest groups",
+        "change": "A trusted sender may be passing along something they never observed. Forwarding labels travel on some messages.",
+        "effect": "A recipient may treat personal concern as inside knowledge. Public corrections may never enter the original group.",
+        "check": "Ask where the information came from, without requesting private screenshots or identity details. Return a verified correction through the same trusted person.",
+        "source": [
+          "relational",
+          "groups",
+          "wa",
+          "offline"
+        ]
+      },
+      {
+        "id": "voice",
+        "name": "Voice message or call",
+        "who": "People relying on spoken updates, including family and clients",
+        "change": "A familiar voice provides immediate context and pressure. The caller’s identity and their source remain separate questions.",
+        "effect": "Someone may act before checking the provider or discovering a misunderstanding.",
+        "check": "Use a previously known independent contact route and an accessible alternative. Never share a secret or move money in response to an unexpected demand.",
+        "source": [
+          "relational",
+          "family",
+          "offline"
+        ]
+      },
+      {
+        "id": "screenshot",
+        "name": "Screenshot or photograph of a screen",
+        "who": "Recipients who cannot or do not open the source",
+        "change": "A visible brand remains even when the original link, time, summary label and corrections disappear.",
+        "effect": "The same image can be recirculated after the source changes, including as apparent proof of a new incident.",
+        "check": "Find the original notice and version. Check whether a device summarized it. Avoid redistributing pictures containing balances, addresses or personal information.",
+        "source": [
+          "wa",
+          "apple",
+          "lock"
+        ]
+      },
+      {
+        "id": "local",
+        "name": "In-person conversation",
+        "who": "Households, workplaces and neighbors",
+        "change": "A first-hand local experience travels with a second-hand explanation.",
+        "effect": "People may redirect attention to a genuine local problem or misread one failed checkout as a worldwide suspension.",
+        "check": "Ask exactly what the person observed, where and when. Correct the local interpretation through people who were present.",
+        "source": [
+          "regions",
+          "fca",
+          "first",
+          "local"
+        ]
+      },
+      {
+        "id": "community",
+        "name": "Community or professional leader",
+        "who": "Language communities, mutual aid groups, associations and congregations",
+        "change": "A trusted intermediary can explain what a distant notice means locally and find people who missed digital messages.",
+        "effect": "People may rely on the intermediary for authority outside their remit. A correction may need translation and a second conversation.",
+        "check": "Compare the original wording with a reviewed local explanation. Ask a listener what they now understand and how they can get help.",
+        "source": [
+          "groups",
+          "banga",
+          "local",
+          "nad"
+        ]
+      },
+      {
+        "id": "desk",
+        "name": "Branch, merchant or service desk",
+        "who": "Customers in front of staff when an instruction fails",
+        "change": "The message arrives attached to an outcome. A staff explanation may be based on a script, a local display or a personal inference.",
+        "effect": "A real failure is credible evidence of local harm but can cause a much wider rumor.",
+        "check": "Record the time, affected service and exact observed outcome. Ask whether a later notice resolved the individual case.",
+        "source": [
+          "finra",
+          "rock",
+          "inr",
+          "local"
+        ]
+      },
+      {
+        "id": "mail",
+        "name": "Individual letter or mailed statement",
+        "who": "Current and former customers, patients or their representatives",
+        "change": "A personal notice can explain why someone falls inside a defined group long after the public story.",
+        "effect": "A letter sent to an old address might never arrive. Someone who received no letter may still have a question.",
+        "check": "Find the responsible institution and public update. Separate intended recipients, letters sent, receipt and actual consequences.",
+        "source": [
+          "west",
+          "ports",
+          "kings2"
+        ]
+      }
+    ]
+  },
+  "Software & AI": {
+    "theme": "Who wrote the words that appeared on the screen?",
+    "routes": [
+      {
+        "id": "push",
+        "name": "App push and lock screen",
+        "who": "People interrupted while doing something else",
+        "change": "An abbreviated alert and an app icon may be all that is visible. The device may delay or group it.",
+        "effect": "A person can see an old warning immediately after a newer resolution, or assume a sender label identifies the writer.",
+        "check": "Check the original in the known app and compare publication with delivery. Make sure an equivalent correction is available outside the app.",
+        "source": [
+          "apple",
+          "lock"
+        ]
+      },
+      {
+        "id": "summary",
+        "name": "Device-generated summary",
+        "who": "Readers scanning grouped notifications",
+        "change": "A third party rewrites the text. The new sentence can appear beside a familiar publisher’s name.",
+        "effect": "A possibility can look like an accomplished event. The publisher may be blamed for wording it never used.",
+        "check": "Distinguish generated wording from the individual notifications and original article. Seek a dated publisher clarification.",
+        "source": [
+          "apple",
+          "lock"
+        ]
+      },
+      {
+        "id": "search",
+        "name": "Search results and snippets",
+        "who": "People actively checking the rumor",
+        "change": "Old coverage, a new headline and a short answer may be seen together. The query and time influence the results.",
+        "effect": "Two searches can lead to different conclusions. A result can appear persuasive even when nobody opens its source.",
+        "check": "Compare the underlying dates, click through to the primary record using a trusted route and check for superseding updates.",
+        "source": [
+          "ad",
+          "search"
+        ]
+      },
+      {
+        "id": "assistant",
+        "name": "General AI assistant or answer engine",
+        "who": "People asking for an explanation, translation or personal implications",
+        "change": "Several sources may become one fluent answer. The answer can lose uncertainty or overstate the independence of citations.",
+        "effect": "A new explanation of the rumor becomes another message others may repeat.",
+        "check": "Inspect original citations. Check the date, language and whether each cited passage supports the exact proposition. Avoid putting personal financial details in queries.",
+        "source": [
+          "ebu",
+          "search"
+        ]
+      },
+      {
+        "id": "newsbot",
+        "name": "Publisher’s own question service",
+        "who": "People exploring a single news organization’s coverage",
+        "change": "Answers may be limited to one publisher and depend on which stories have become searchable. Suggested questions can change what readers explore.",
+        "effect": "A reader may mistake several answers drawn from one report for corroboration.",
+        "check": "Check the listed articles and update times. Record one source family if the answers depend on one underlying account.",
+        "source": [
+          "neo"
+        ]
+      },
+      {
+        "id": "translate",
+        "name": "Translated summary or automatic subtitles",
+        "who": "Cross-border audiences and multilingual communities",
+        "change": "Time, negation, legal scope and conditional language may change as readers move between languages.",
+        "effect": "The corrected source can be current while a translation still describes the original warning.",
+        "check": "Ask a qualified reader to compare the operative sentence, jurisdiction, time zone and date. Look for an equivalent correction in the recipient’s language.",
+        "source": [
+          "bankfr",
+          "bank",
+          "spanish",
+          "ebu",
+          "nad"
+        ]
+      },
+      {
+        "id": "archive",
+        "name": "Downloaded, cached or archived copy",
+        "who": "Auditors, reporters and people reading offline",
+        "change": "A fixed version preserves the original wording and can lose the path to later amendments.",
+        "effect": "An authentic copy may circulate as current long after it was corrected.",
+        "check": "Preserve the date and original context. Look up the latest publisher notice and link it to the old record before relying on it.",
+        "source": [
+          "slac",
+          "v3",
+          "crossmark",
+          "mrn"
+        ]
+      },
+      {
+        "id": "reference",
+        "name": "Encyclopedia or community-maintained explainer",
+        "who": "People arriving through search or seeking background",
+        "change": "A changing summary joins old and new reports under one title.",
+        "effect": "Later readers can misunderstand a revised account as the version seen at the outset.",
+        "check": "Find the revision time, cited records and any subsequent correction. Trace each factual statement back to its source.",
+        "source": [
+          "wiki",
+          "crossmark"
+        ]
+      }
+    ]
+  },
+  "Operators & software": {
+    "theme": "What does a change in service mean?",
+    "routes": [
+      {
+        "id": "proposal",
+        "name": "Developer forum and improvement proposal",
+        "who": "Developers, wallet teams, node operators and analysts",
+        "change": "A debated change receives a number and a permanent record. Editorial milestones are visible to outsiders.",
+        "effect": "Publication can be mistaken for endorsement, activation or proof that an earlier incident occurred.",
+        "check": "Check the project’s own definition of each status. Separate debate, adoption, availability, installation and actual coverage.",
+        "source": [
+          "bip",
+          "eip"
+        ]
+      },
+      {
+        "id": "build",
+        "name": "Software release notes and repository alerts",
+        "who": "Maintainers, administrators and technically engaged users",
+        "change": "A versioned release makes action possible for some users. The delivery channel can omit the earlier discussion.",
+        "effect": "A release notification can be mistaken for evidence that the change is installed everywhere or was triggered by a breach.",
+        "check": "Look for the supported versions, rollout scope and confirmations of use. Distinguish a release notification from a deployment record.",
+        "source": [
+          "github"
+        ]
+      },
+      {
+        "id": "status",
+        "name": "Service status page",
+        "who": "Customers, counterparties and operations teams",
+        "change": "A rolling chronology combines a current banner, component labels, individual entries and timestamps.",
+        "effect": "The headline can be correct now and misleading as a description of yesterday. A resolution can precede individual recovery.",
+        "check": "Read the entry that existed at the time and its later updates. Ask separately about transactions already in progress.",
+        "source": [
+          "states",
+          "inr"
+        ]
+      },
+      {
+        "id": "email",
+        "name": "Incident email subscription",
+        "who": "Subscribers, distribution lists and organizations",
+        "change": "The body can preserve details and intermediate updates. Enrollment and distribution settings affect delivery.",
+        "effect": "Separate recipients on one list may count as one address. An unconfirmed subscription can receive nothing.",
+        "check": "Check whether the subscription was active, which components it covered and whether the relevant update arrived.",
+        "source": [
+          "status",
+          "inr"
+        ]
+      },
+      {
+        "id": "text",
+        "name": "Incident text alert",
+        "who": "People relying on a phone away from a browser",
+        "change": "Some services announce only the start and end by text even when the page changes in between.",
+        "effect": "A subscriber can miss a narrower scope, changing deadline or newly available help.",
+        "check": "Check the provider’s notification rules and full dated log through the known service. Look for changes since the opening message.",
+        "source": [
+          "inr",
+          "sol"
+        ]
+      },
+      {
+        "id": "app",
+        "name": "In-product banner or unavailable control",
+        "who": "Customers trying to complete a task",
+        "change": "The warning appears beside a particular balance or action. A missing control conveys a restriction without explaining the cause.",
+        "effect": "A person may infer that funds are gone or another service is unavailable.",
+        "check": "Check the named function, region, date and pending instructions with the provider. Compare the same function after restoration.",
+        "source": [
+          "cbhelp",
+          "inr",
+          "sol"
+        ]
+      },
+      {
+        "id": "symptom",
+        "name": "Repeated errors, delays or queues",
+        "who": "People waiting for an outcome and others watching them",
+        "change": "Behavior itself becomes a signal. The reason may be unknown even to the first person affected.",
+        "effect": "Reports can prompt people to check simultaneously and add to demand for support.",
+        "check": "Separate unique failed tasks from retries and inquiries. Seek recipient confirmation and a local explanation before widening the claim.",
+        "source": [
+          "rock",
+          "fcc",
+          "states",
+          "inr"
+        ]
+      },
+      {
+        "id": "private",
+        "name": "Direct notice to affected individuals",
+        "who": "People whose information may be involved and designated representatives",
+        "change": "A provider can notify its partner before the partner finishes deciding who needs a direct notice.",
+        "effect": "A quiet period may reflect assessment or different contact decisions across organizations.",
+        "check": "Check which institution has the relationship, which dates are covered and whether contact was conditional. Use an independent contact route.",
+        "source": [
+          "kings1",
+          "kings2",
+          "west",
+          "ports"
+        ]
+      }
+    ]
+  },
+  "Markets": {
+    "theme": "Does the signal describe a decision, a trade or a belief?",
+    "routes": [
+      {
+        "id": "terminal",
+        "name": "Professional news terminal",
+        "who": "Analysts, dealers and finance desks",
+        "change": "Brief alerts can precede full stories, and a later update may replace the first item on screen.",
+        "effect": "A later reviewer may never see the headline that prompted an initial response.",
+        "check": "Check the original alert, story chain, corrections and delivery times. A later terminal view alone cannot establish prior wording.",
+        "source": [
+          "mrn",
+          "reuters"
+        ]
+      },
+      {
+        "id": "feed",
+        "name": "Machine-readable news feed",
+        "who": "Data vendors, monitoring services and automated consumers",
+        "change": "Stories arrive as timestamped records with metadata. A corrected alert may acquire a different identifier.",
+        "effect": "A dashboard may count a correction as a new event or display a conclusion inherited from the first alert.",
+        "check": "Review the product’s revision rules, prior editions and fan-out to displays. Seek actual evidence before attributing an order to automation.",
+        "source": [
+          "mrn"
+        ]
+      },
+      {
+        "id": "halt",
+        "name": "Trading halt or reopening code",
+        "who": "Exchange members, brokerage customers and market reporters",
+        "change": "Operational codes signal stages such as pending news or dissemination. A resumption can have more than one relevant time.",
+        "effect": "A pending-news halt may be read as a verdict on the reason or the safety of the underlying asset.",
+        "check": "Read the venue’s code and affected listing. Verify separately when quotes and trades resume and whether other services work.",
+        "source": [
+          "halt"
+        ]
+      },
+      {
+        "id": "quote",
+        "name": "Price chart or broker alert",
+        "who": "Holders who see a price move before a headline",
+        "change": "The chart carries no explanation. News reports may then cite the price as if it confirmed the original story.",
+        "effect": "People can observe a real price change around an untrue claim. Reported losses need a holder, position and time.",
+        "check": "Check the venue, timestamp and whether it is an executed price. Separate the event chronology from any proposed cause.",
+        "source": [
+          "attention",
+          "apend",
+          "fedprice",
+          "goxwire",
+          "doj"
+        ]
+      },
+      {
+        "id": "company",
+        "name": "Investor relations site and conference call",
+        "who": "Investors, counterparties and analysts",
+        "change": "A company may discuss a known risk, an actual exposure or a future budget. A question and answer can sharpen the distinction.",
+        "effect": "General precautionary language can circulate as a new incident report.",
+        "check": "Compare the official statement, filing, exact question and answer and any follow-up. Check where that company normally makes disclosures.",
+        "source": [
+          "fd",
+          "gerding"
+        ]
+      },
+      {
+        "id": "broker",
+        "name": "Broker or custodian bulletin",
+        "who": "Holders of a specific product under an account agreement",
+        "change": "A general concern becomes a product-specific rule, cutoff or processing delay.",
+        "effect": "A restriction at one intermediary may look like a network-wide failure or loss of ownership.",
+        "check": "Check the legal entity, service, timezone, terms and exceptions. Obtain the actual disposition of pending instructions through an established contact.",
+        "source": [
+          "product",
+          "bank",
+          "inr"
+        ]
+      },
+      {
+        "id": "opinion",
+        "name": "Prediction-market quote in news coverage",
+        "who": "Financial readers, viewers and general audiences",
+        "change": "An expectation can return to news as a single number. Some platforms also receive data directly from publishers.",
+        "effect": "A quoted number may appear independent while reflecting news already in circulation.",
+        "check": "Identify the exact event, deadline and source used to determine the result. Do not equate a contract price with independent verification.",
+        "source": [
+          "odds",
+          "calls"
+        ]
+      },
+      {
+        "id": "adviser",
+        "name": "Personal adviser or brokerage research",
+        "who": "Households, investment committees and client representatives",
+        "change": "A general headline is filtered through what an adviser believes matters to a client.",
+        "effect": "An adviser may explain relevance or simply repeat the original report under a trusted name.",
+        "check": "Separate a client-specific record from general commentary. Ask for the cited primary source, date and any conflict of interest.",
+        "source": [
+          "finra",
+          "cb10"
+        ]
+      },
+      {
+        "id": "listing",
+        "name": "Popular assets and activity lists in an app",
+        "who": "People opening an existing financial app for another purpose",
+        "change": "A prominent item can draw attention before the user has read the news. Its selection criteria may be unclear.",
+        "effect": "The display itself may prompt a search for a cause or a question to support.",
+        "check": "Identify the basis for the list and whether it covers all users. Visibility alone says little about value, risk or agreement.",
+        "source": [
+          "finra",
+          "trend"
+        ]
+      }
+    ]
+  },
+  "Financial records": {
+    "theme": "A record can attract attention before its intended audience reads a narrative account. The unit, date and decision maker matter.",
+    "routes": [
+      {
+        "id": "movement",
+        "name": "Public transfer dashboard",
+        "who": "Market reporters, customers and financial analysts",
+        "change": "A recorded movement and a vendor’s label travel together. Purpose and authorization are usually separate questions.",
+        "effect": "Readers may infer a sale or loss before either has been established.",
+        "check": "Compare timestamps and reporting windows. Look for the responsible party’s account of the disposition. Separate observation, attribution, purpose and settlement.",
+        "source": [
+          "goxwire",
+          "goxnews",
+          "goxtrust"
+        ]
+      },
+      {
+        "id": "trustee",
+        "name": "Court-appointed trustee notice",
+        "who": "Claimants, counsel and reporters",
+        "change": "An authorized officer can describe a bounded legal or financial step. Later distributions may be cumulative or partial.",
+        "effect": "People who are still waiting can mistake a headline about others for news about their own claim.",
+        "check": "Read the notice date, population and period. Compare the prior notice and individual outcome separately.",
+        "source": [
+          "goxtrust",
+          "goxstart",
+          "goxnext"
+        ]
+      },
+      {
+        "id": "reserves",
+        "name": "Reserve report or accountant’s examination",
+        "who": "Auditors, analysts, businesses and press",
+        "change": "An old public list can become salient when a service provider is in the news. A date-specific examination has a limited scope.",
+        "effect": "A known relationship can turn into an assumed current balance.",
+        "check": "Read the notes, dates and question actually examined. Seek a later statement on current exposure and access.",
+        "source": [
+          "reserve",
+          "oldreport",
+          "amount"
+        ]
+      },
+      {
+        "id": "access",
+        "name": "Redemption or settlement update",
+        "who": "Account holders, counterparties and support teams",
+        "change": "The operating window affects whether the audience can act while a visible price moves.",
+        "effect": "Assurance may arrive before a processing window reopens. A backlog can outlast a price move.",
+        "check": "Track direct access, market price, processing and individual settlement separately. Check the time zone.",
+        "source": [
+          "fedprice",
+          "circle"
+        ]
+      },
+      {
+        "id": "backstop",
+        "name": "Joint public financial decision",
+        "who": "Firms, depositors, journalists and payment providers",
+        "change": "Authorities can change a specific group’s rights or expectations. An issuer may explain downstream effects for its own business.",
+        "effect": "A headline about support for one group can be mistaken for a promise to everyone downstream.",
+        "check": "Find the named beneficiaries, decision time, start of access and exclusions. Then check actual receipt.",
+        "source": [
+          "deposits",
+          "circle"
+        ]
+      },
+      {
+        "id": "pledge",
+        "name": "Industry pledge and signatory list",
+        "who": "Industry members, clients and policy readers",
+        "change": "A joint promise can be condensed into an apparent product milestone. Counted names do not count separate investigations.",
+        "effect": "A customer could assume that future work has finished.",
+        "check": "Read the operative verbs and the dated document. Compare a live directory separately from the signed version. Seek evidence of delivery.",
+        "source": [
+          "letter",
+          "letterpdf",
+          "pledge",
+          "cb16"
+        ]
+      }
+    ]
+  },
+  "Getting help": {
+    "theme": "For some people the first encounter is a request for help or a search for reassurance. Identity and access are part of the story.",
+    "routes": [
+      {
+        "id": "sponsored",
+        "name": "Paid search result or promoted listing",
+        "who": "People looking for help after a warning",
+        "change": "Ranking or a familiar name can be confused with provider authorization.",
+        "effect": "Someone might contact an unrelated party after a genuine news report.",
+        "check": "Use a previously established contact route. Identify advertising and keep the trusted contact separate from the incoming alert.",
+        "source": [
+          "ad",
+          "imposters"
+        ]
+      },
+      {
+        "id": "imposter",
+        "name": "Unsolicited security or upgrade request",
+        "who": "Households and wallet users",
+        "change": "An alarming contact can claim to speak for a real institution. That person may be the first to mention the story.",
+        "effect": "A protective-sounding request could create a real loss even if the underlying rumor is false.",
+        "check": "Do not transfer money for protection or share a verification code. End the contact and check through an established independent route.",
+        "source": [
+          "protect",
+          "cbwallet",
+          "imposters"
+        ]
+      },
+      {
+        "id": "relative",
+        "name": "Family relay and caregiver check-in",
+        "who": "People who depend on a relative, friend or caregiver",
+        "change": "A personal call can supply context, language assistance or urgency. Sound alone cannot establish identity.",
+        "effect": "People may request help or act on the strength of the relationship.",
+        "check": "Use a number already known to the family. Confirm both the caller and the instruction. Make sure the same household learns of the correction.",
+        "source": [
+          "relational",
+          "fca",
+          "family",
+          "offline"
+        ]
+      },
+      {
+        "id": "accessdesk",
+        "name": "Interpreter, captioner or text relay",
+        "who": "People excluded by an audio-only or visual-only update",
+        "change": "A person may get their first usable account through an interpreter or relay long after the update goes live.",
+        "effect": "The correction can arrive in a format that excludes the original audience.",
+        "check": "Compare accessible and spoken versions for time, negation and next action. Check that accessible help remains available.",
+        "source": [
+          "access",
+          "nad"
+        ]
+      },
+      {
+        "id": "volunteer",
+        "name": "Local announcement or volunteer network",
+        "who": "Residents without reliable connectivity or a usable official channel",
+        "change": "A shared place and familiar language can make a notice actionable. A short spoken message loses the persistent source.",
+        "effect": "A community can receive practical assistance while readers of the original document assume everyone was already reached.",
+        "check": "Identify the local messenger, date and source. Check whether the local version and the correction went to the same places.",
+        "source": [
+          "banga",
+          "local"
+        ]
+      },
+      {
+        "id": "help",
+        "name": "Provider help article and account assistance",
+        "who": "Customers, relatives and support agents",
+        "change": "An abstract report becomes a product-specific question about what to do. A standing article may cover an earlier advisory.",
+        "effect": "General reassurance can coexist with an individual account problem that needs immediate attention.",
+        "check": "Check product, event, version and service record. Keep a separate accessible route for an actual account issue.",
+        "source": [
+          "cbhelp",
+          "product",
+          "cbwallet"
+        ]
+      }
+    ]
+  }
+}

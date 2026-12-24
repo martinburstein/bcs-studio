@@ -1,0 +1,120 @@
+{
+  "reviewed": "2026-12-24",
+  "refKey": "Use source keys from sources.json. These are observations of published versions, not separate witnesses or new market data.",
+  "endorsement": [
+    {
+      "source": "open",
+      "words": 54,
+      "characters": 370,
+      "mentionsMeta": true,
+      "introNames": 9,
+      "sha256": "3ffcf8bf29d139f4bfbf6930625c1f4e6ceb48c9d0aef4037bdf076381a12083"
+    },
+    {
+      "source": "anth",
+      "words": 54,
+      "characters": 370,
+      "mentionsMeta": true,
+      "introNames": 9,
+      "sha256": "3ffcf8bf29d139f4bfbf6930625c1f4e6ceb48c9d0aef4037bdf076381a12083"
+    },
+    {
+      "source": "goog",
+      "words": 54,
+      "characters": 370,
+      "mentionsMeta": false,
+      "introNames": 8,
+      "sha256": "3ffcf8bf29d139f4bfbf6930625c1f4e6ceb48c9d0aef4037bdf076381a12083"
+    }
+  ],
+  "wire": [
+    {
+      "source": "ap935",
+      "pageLabel": "5:25am",
+      "easternTime": "9:35 a.m.",
+      "sp": -0.6,
+      "nasdaq": -0.4,
+      "dow": -0.9
+    },
+    {
+      "source": "ap1015",
+      "pageLabel": "5:25am",
+      "easternTime": "10:15 a.m.",
+      "sp": -0.5,
+      "nasdaq": -0.4,
+      "dow": -0.6
+    },
+    {
+      "source": "ap142",
+      "pageLabel": "5:25am",
+      "easternTime": "1:42 p.m.",
+      "sp": 0.2,
+      "nasdaq": 0.1,
+      "dow": -0.3
+    },
+    {
+      "source": "apend",
+      "pageLabel": null,
+      "easternTime": "close",
+      "sp": 0.1,
+      "nasdaq": 0.3,
+      "dow": -0.2
+    }
+  ],
+  "directory": {
+    "pdf": "letterpdf",
+    "site": "pledge",
+    "pdfCount": 83,
+    "pageCount": 84,
+    "datedByFirstCharacter": {
+      "0": 1,
+      "1": 1,
+      "A": 9,
+      "B": 9,
+      "C": 6,
+      "D": 6,
+      "F": 6,
+      "G": 4,
+      "H": 1,
+      "I": 1,
+      "J": 1,
+      "M": 6,
+      "N": 2,
+      "O": 3,
+      "P": 10,
+      "R": 2,
+      "S": 8,
+      "T": 2,
+      "U": 2,
+      "W": 1,
+      "Z": 2
+    },
+    "pageByFirstCharacter": {
+      "0": 1,
+      "1": 1,
+      "A": 9,
+      "B": 9,
+      "C": 6,
+      "D": 6,
+      "F": 6,
+      "G": 4,
+      "H": 1,
+      "I": 1,
+      "J": 1,
+      "M": 6,
+      "N": 2,
+      "O": 4,
+      "P": 10,
+      "R": 2,
+      "S": 8,
+      "T": 2,
+      "U": 2,
+      "W": 1,
+      "Z": 2
+    },
+    "extraOnPage": [
+      "Open Standard"
+    ],
+    "onlyInPDF": []
+  }
+}

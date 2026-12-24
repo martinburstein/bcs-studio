@@ -1,0 +1,26 @@
+<section id="audience" class="lab" tabindex="-1">
+<div class="eyebrow">Try it &nbsp; / &nbsp; 100 people</div>
+<h2>Who missed the correction?</h2>
+<p class="dek">A correction can reach more people than the original and still leave some of the first audience unaware. Change the overlap to see which outcomes fit the same totals.</p>
+<div class="chips" id="apresets" role="group" aria-label="Audience examples"><button type="button">Wider update</button><button type="button">Same headcount</button><button type="button">Perfect return</button><button type="button">Digital &amp; TV</button></div>
+<div class="pair">
+<div class="config">
+<p id="scenario-label"></p>
+<label class="slide" for="orig"><span id="alabel">Original</span><output id="oa" for="orig"></output></label>
+<input type="range" id="orig" min="0" max="100" value="60">
+<label class="slide" for="revision"><span id="blabel">Correction</span><output id="ob" for="revision"></output></label>
+<input type="range" id="revision" min="0" max="100" value="80">
+<label class="slide" for="shared">Reached by both <output id="oc" for="shared"></output></label>
+<input type="range" id="shared" min="40" max="60" value="45" aria-describedby="valid">
+<div class="hint" id="valid"></div>
+</div>
+<div class="sample">
+<div class="people" id="dots" aria-hidden="true"></div>
+<div class="key" id="akey"></div>
+</div>
+</div>
+<div class="finding" role="status" id="readout"></div>
+<p class="fine">Each square represents one person. Counts measure unique reach in a fixed population. An impression, an open, understanding and changed behavior are different observations. No individual-level tracking is needed for the example.</p>
+<div class="question"><div><div class="eyebrow">Question for review</div><p id="aask"></p></div><button class="copy" type="button" data-copy="aask">Copy question</button></div>
+<p class="jump"><a href="#reach">Why the denominator matters</a> · <a href="#corrections">The Hawaii timeline</a> · @source(pew,US survey)</p>
+</section>

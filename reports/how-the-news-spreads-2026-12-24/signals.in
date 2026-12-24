@@ -1,0 +1,20 @@
+<section class="lab" id="signals" tabindex="-1">
+<div class="eyebrow">Fictional exercise &nbsp; / &nbsp; Evidence and response</div>
+<h2>What would change your mind?</h2>
+<p class="dek">A report attributes a claim about AI to a laboratory. Someone also mentions trouble with a payment. Change what is known in each column. The records can move independently.</p>
+<div id="signal-presets" class="chips" role="group" aria-label="Fictional situations"></div>
+<div class="signal-input">
+<label for="say">The alleged statement<select id="say"><option>Screenshot only</option><option>Issuer denies posting</option><option>Issuer confirms posting</option></select></label>
+<label for="confirm">Separate expert review<select id="confirm"><option>No independent finding</option><option>Limited finding confirmed</option><option>Claim contradicted</option></select></label>
+<label for="operate">Payment service<select id="operate"><option>Status unknown</option><option>One route paused</option><option>Route reopened</option></select></label>
+<label for="harm">One customer’s outcome<select id="harm"><option>Outcome unknown</option><option>Payment pending</option><option>Loss documented</option><option>Receipt confirmed</option></select></label>
+</div>
+<p class="hint">A limited finding means an independent body confirms a narrow result described in the report. No case supplies evidence connecting the payment to the alleged result or establishing a role for AI in the payment issue.</p>
+<div id="signal-output" aria-live="polite" aria-atomic="true"><div class="observation">
+<div><div class="eyebrow">Attribution and finding</div><p id="known"></p></div>
+<div><div class="eyebrow">Service and customer</div><p id="experienced"></p></div></div>
+<div class="finding"><strong>First priority. </strong><span id="priority"></span></div><p id="challenge"></p>
+</div>
+<div class="question"><div><div class="eyebrow">Review prompt</div><p id="sask"></p></div><button type="button" class="copy" data-copy="sask">Copy question</button></div>
+<p class="jump"><a href="#authority">An unauthorized announcement</a> · <a href="#movement">A disputed inference</a> · <a href="#usdc">When a service recovers</a> · <a href="#retraction">What to correct</a></p>
+</section>

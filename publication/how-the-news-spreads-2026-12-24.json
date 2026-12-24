@@ -1,0 +1,370 @@
+{
+  "edition": "2026-12-24-public-2",
+  "researchAsOf": "2026-12-24",
+  "repository": "martinburstein/bcs-studio",
+  "title": "How the news spreads",
+  "status": "AI-assisted public working paper without external peer review",
+  "methods": "reports/how-the-news-spreads-2026-12-24/evidence/21-method.md",
+  "publicationNotes": "reports/how-the-news-spreads-2026-12-24/SESSION.md",
+  "checks": {
+    "fieldNotes": 21,
+    "channelRoutes": 87,
+    "settings": 11,
+    "sourceRecords": 128,
+    "printReferences": 21,
+    "pdfPagesVisuallyReviewed": 4,
+    "orderedRouteSelections": 7569,
+    "fictionalPaths": 24,
+    "evidenceCombinations": 108,
+    "audienceCombinations": 176851,
+    "restoredFiles": 69
+  },
+  "scope": "Local and offline checks cover references within the edition, arithmetic, navigation, reproduction and recovery. External pages may change.",
+  "files": [
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/Briefing.md",
+      "bytes": 13041,
+      "sha256": "b5f71a9a2c064dc1c4aec28fb6cd36bf44a50786f9dfc6955222e2104bcb4a66"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/Channels.md",
+      "bytes": 77696,
+      "sha256": "826df21a454a8aae0091df5467e10c37dc9211b98cb1b8c25c959b664b063d74"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/Decision-sheet.pdf",
+      "bytes": 148973,
+      "sha256": "b8535565506a357cd538c5d6a8fca263ea01338daa40312af742989d0b61f342"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/README.md",
+      "bytes": 5431,
+      "sha256": "4e0d0d5b44be467ec92c076c4b67af1a2caefbc25ed159d86d3b2cad54d43bd2"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/RECOVERY.txt",
+      "bytes": 3866,
+      "sha256": "a9d16e57ce8066bc64e7475035bac5077d8c9e39dae5a0dc842d295031966a42"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/Review.html",
+      "bytes": 608692,
+      "sha256": "12b3e7d6b6a9ba08f440f700dfe00bd7b84cea6543885be2dc663376ca7425d6"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/SESSION.md",
+      "bytes": 1545,
+      "sha256": "e8748b0275421fb21ae3939ef4f3c5bab38bea5edc1bba48a656e3e75d226c4e"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/atlas.css",
+      "bytes": 2976,
+      "sha256": "3c8b6f7c7ed4171bbd4cdebc51a1cf1825810eed631efd5811e6cfac70171584"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/atlas.in",
+      "bytes": 1843,
+      "sha256": "b8e8cbf28db4f62404c16a6a9a977a4297269bb9034a275dd35def9581a18b15"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/atlas.js",
+      "bytes": 5779,
+      "sha256": "e0ad4a09343ac02fe96529fa808c170a45fd519af31c0ae2be68f3b259f985bc"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/audience.css",
+      "bytes": 2847,
+      "sha256": "fdf7d77e3dabc8b1c7e92c5e569dfe17a9ff621b5f3c60cc3ff3ee22377033e6"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/audience.in",
+      "bytes": 2008,
+      "sha256": "23bcea343ac4159cc0acd99068f1c796d2201bd02a2be2274d55945ef40dc5d4"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/audience.js",
+      "bytes": 2819,
+      "sha256": "7fcf5b79f0d2a1c558e7698665916a4ccc96338466f5161c8caf1a94f6b50a32"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/build.cjs",
+      "bytes": 5436,
+      "sha256": "f5e6963375c7ced0406495df8ef45b14ecf40fad862be064ee5efe1d43c937c4"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/check-backup.py",
+      "bytes": 2947,
+      "sha256": "80325a354862dcb0c0a7e5d1b959f1aa0cd31a7819d699724cb6975a71abf281"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/check-instructions.py",
+      "bytes": 2978,
+      "sha256": "e3e9f1ee037adc9abb8ba24640a0ecbcbbf010938328338ecd12875458ada962"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/checkpoint.py",
+      "bytes": 2512,
+      "sha256": "3fa6309993886bea288908a1ec6eeefeb567cf9f6d6ac9c3f49313f13c07c4bf"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/checks.cjs",
+      "bytes": 4127,
+      "sha256": "f83a87f8410f2f8659b5979deeb5728064f96af046135a672909340d5ec0cf17"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/chronology.css",
+      "bytes": 1741,
+      "sha256": "497b8be0916c2b066d21d26be12685d89d60747397f625f6ef8e7eb79e0d23c8"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/chronology.in",
+      "bytes": 1387,
+      "sha256": "7999a1e185a82b3c36c32657fdc1bf12e2530ea2c2f110e9ccc00b92136253f6"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/chronology.js",
+      "bytes": 3325,
+      "sha256": "9ba3ee22ae064cbb81112fb2e1b23e43202bc6f8912aaf6a14aad5c502d4ab9f"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/comparisons.json",
+      "bytes": 2323,
+      "sha256": "ac7a12934db7578be85991dcc68492b7cec83ad6f39b99b92112a0733c01331e"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/correction.css",
+      "bytes": 859,
+      "sha256": "af36a16b4feb4ac6e19ee27347e6b5b7290e7d0e1baaf1ac0b54232e3f6b290c"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/correction.in",
+      "bytes": 1453,
+      "sha256": "27b9fb716800ab720eb3049c462b641956d03d6601f11d1fb3cc5f848e0de410"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/correction.js",
+      "bytes": 1246,
+      "sha256": "e4987545cb939cf307922878425c8d4fe4980fdc69f6ae16fa49aa1b49f8155b"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/cross.css",
+      "bytes": 2178,
+      "sha256": "40d42956492a76d243f362cbd7db2c9a5ea2a3aade134db052a24e642bafa10a"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/cross.in",
+      "bytes": 1814,
+      "sha256": "72d7a04d64504322ac39d2ffb6745cf041635842f0e9bd5e1f5ab6b78e45a7d6"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/cross.js",
+      "bytes": 11903,
+      "sha256": "829ec6f05992cc3ebb42a4e1edfc1d241a7968a5f2bbf63d84975d95968529b8"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/decision-sheet.py",
+      "bytes": 13188,
+      "sha256": "a10cf70a227b4e2f1dbc2da40acc4eab0f7d239f518e0ee80a5866c8631cf318"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/downloads.css",
+      "bytes": 2111,
+      "sha256": "0e5faafca341bf380fbac21a16a08188908f1ad308ad1f205252bbc434e606e2"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/downloads.in",
+      "bytes": 775,
+      "sha256": "e44aa1cb40a1477fbd78ed455e7140c5d5b8853f4e54e82203029f7e2c6572dc"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/downloads.js",
+      "bytes": 1558,
+      "sha256": "4005b5fe2cfbf619cf96e19c2e9df7c8fbe11adff997ba5d166df732940c192d"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/01-authority.md",
+      "bytes": 4700,
+      "sha256": "f24057ab45c4d2e666f8ea9edda6d6df5837cb69334db77ee55e14fe43cfc85e"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/02-distribution.md",
+      "bytes": 6421,
+      "sha256": "c6f316b4f88c6b4bcf36323b52e01346b1f40d78100073f6afa266571d0a134e"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/03-medium.md",
+      "bytes": 5452,
+      "sha256": "38b0cdf275269187ad88ac562dcbdb0c19463677b9316a40218b589586a94ac7"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/04-reach.md",
+      "bytes": 4450,
+      "sha256": "c3e26bf9cc9e865daa53a1c06a4b17955fcee18fb5ec0e3b86613013dd234085"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/05-corrections.md",
+      "bytes": 3861,
+      "sha256": "a09460df2675939665802a081f895f980ecdbb81f5ccc0bf13491a121f0b581b"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/06-delivery.md",
+      "bytes": 4602,
+      "sha256": "6cd8e2756c1989d426d528e1f08d87ec8a7dcb52e8d93b5b1966a0fee2d22016"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/07-answers.md",
+      "bytes": 5210,
+      "sha256": "1b3debc5869965fcf961ee13b444ec4ccbc3569183be73caa1f595a367bb2bce"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/08-runs.md",
+      "bytes": 5966,
+      "sha256": "3835ecb7d05666edf3c065f42f9ac7bbff7a7bc8b6549d6dfe275336446d18cc"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/09-coinbase.md",
+      "bytes": 5565,
+      "sha256": "6e64fa60a7cc371e7e4b13e1c21745cdf332ea9881cc1211f263eb5465cf2912"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/10-usdc.md",
+      "bytes": 6325,
+      "sha256": "482a2a36d44d3e42b47a1541b1478f88dd19f9748c409b8ea0ba0c8bb8a0b87f"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/11-retraction.md",
+      "bytes": 5445,
+      "sha256": "0b725d71c1d7f8614c47a374c6dd8c176fa8a8b58c797458fbdd3ea27e53192b"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/12-language.md",
+      "bytes": 6607,
+      "sha256": "7af05d43271d49a866a6b56852eb35fb41ecabf4711b705305199e5f6f216f28"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/13-movement.md",
+      "bytes": 3782,
+      "sha256": "51b82f0c42747f5136b33f2a9e4fb6610a50357341d594838e90bef56b530c83"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/14-science.md",
+      "bytes": 5332,
+      "sha256": "bc98c710bd74944209655cb75cfd6cffbdac426058865e26b9c32b9f7f401316"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/15-december.md",
+      "bytes": 7610,
+      "sha256": "2b0583c5f78d9398df82405d4ba68c7a59caeeb35eaa54cee8654678f244adce"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/16-first.md",
+      "bytes": 6248,
+      "sha256": "b917b366e835598df0607b0580ff3f57c743d88df721c6748c269359522e22a5"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/17-privacy.md",
+      "bytes": 4496,
+      "sha256": "87357516b7fa2135c6a9575f37e56815c09ccdad8138cff808da765a28c38f98"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/18-attention.md",
+      "bytes": 4788,
+      "sha256": "3ef3637defffb6261ba7fad687f6d86f9fe934589dc8f097c222b858663ef99e"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/19-private.md",
+      "bytes": 3520,
+      "sha256": "f8d201a709da3c1a5f543205ee9c328107452e94de73c8bee0dd59750595c04d"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/20-outcomes.md",
+      "bytes": 6484,
+      "sha256": "96383b18838e252e1ea67604b5c036d9dfa528b46fc3dca39d86eea68df0fab8"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/evidence/21-method.md",
+      "bytes": 5933,
+      "sha256": "75d4afc131a99451709faab7953f755179325e19b1998f1551cf92c33cee431d"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/extras.cjs",
+      "bytes": 984,
+      "sha256": "ccc629664df4494175f81b22f33b754e87002fe2d5e14628fb3ef07fa0c919b0"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/index.in",
+      "bytes": 2478,
+      "sha256": "2b8b18c8817293b81615fab9c14039d9737d4c30682a86c8f1d89e2793d8d581"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/overlap.js",
+      "bytes": 306,
+      "sha256": "7352b0e40f4a23cb4e4b1bf3101fd788389405837c8179f0036d39d73ea1ecda"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/reader.js",
+      "bytes": 1103,
+      "sha256": "b46f4c66637a812e31049281208d1bf5272e0c8ddd237934e8eb6557e91dbf9a"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/restore.py",
+      "bytes": 3609,
+      "sha256": "e91372a7fcd0d4a782bbdeef8692b30179b8d40f183ded17136353163cc4fa9d"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/routes.json",
+      "bytes": 56324,
+      "sha256": "0227b0a3c873dcac19032757cb92ed8b1e81a77f0b127a7216633bf6ee154661"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/signals.css",
+      "bytes": 847,
+      "sha256": "a340cfeea2cd0fafedec4fe4f29c83c02d61268a490002839237d04b836684ec"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/signals.in",
+      "bytes": 2256,
+      "sha256": "f0189496bf1f62c727ae13804db6c8605ecafd4934d9df80e7e6a86c605e51c4"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/signals.js",
+      "bytes": 4166,
+      "sha256": "7d12e84291fe59ca4fe6fd948ae76b44b065eccf19b4891b8a2d068ae7f45af6"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/sources.json",
+      "bytes": 52134,
+      "sha256": "0f249f2049f4b7e897011162a35da4de46481df551d3b24316396a50536a9f8c"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/style.css",
+      "bytes": 4521,
+      "sha256": "4ebc1fdb422525b4638d8a834e4c4057eb07d7303d0aba090d012b0a121e134e"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/test-more.cjs",
+      "bytes": 5896,
+      "sha256": "b73cd432a039de8ed73fafff2d97dd1bad9f0cfefa315e6b0ce20c1de0b40b26"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/traces.css",
+      "bytes": 2393,
+      "sha256": "71d1a47d6b0232c12affc6f6e4d588ef7a711d52680fc24f261df005cd4aeb70"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/traces.in",
+      "bytes": 4239,
+      "sha256": "f0a509584cc9d87e498daa77de4fad37b12ec98fa6b95e3f33a2e3d3dce42b23"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/traces.js",
+      "bytes": 2755,
+      "sha256": "ba6575b7e535d00b327cdf36baf1320e9d6e1173493da76bc77abfdccd932684"
+    },
+    {
+      "path": "reports/how-the-news-spreads-2026-12-24/verify.cjs",
+      "bytes": 6130,
+      "sha256": "333a3c79d32d201fc48ab0c046197b4f982591bd6cd62d4184bc2fc120e84d24"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<section class="lab" id="atlas" tabindex="-1">
+<div class="eyebrow">Channel atlas &nbsp; / &nbsp; <span id="route-total"></span></div>
+<h2>Where did you hear it?</h2>
+<p class="dek">Choose a route. Keep it alongside another to see what each adds, what it can hide and where a correction needs to go.</p>
+<div id="starter" class="chips" role="group" aria-label="Example comparisons"></div>
+<div class="finder"><label for="filter-channel">Find a route</label><input type="search" id="filter-channel" placeholder="Try wallet, press or chat" autocomplete="off"><span aria-live="polite" id="found-channel"></span></div>
+<div class="catalog">
+<div class="where" id="settings" tabindex="-1"><div class="eyebrow">01 &nbsp; Setting</div><div id="route-family" role="group" aria-label="Channel groups"></div></div>
+<div class="how" id="available-routes" tabindex="-1"><div class="eyebrow">02 &nbsp; Route</div><div id="route-type" role="group" aria-label="Individual routes"></div></div>
+<div><div id="route-answer" tabindex="-1"></div><button type="button" class="pin" id="pin-route">Keep for comparison</button> <a class="other-route" href="#settings">Choose another route ↑</a></div>
+</div>
+<div class="compare" id="compare-routes" hidden><div class="topline"><h3 tabindex="-1" id="compare-title">What changes between routes?</h3><button type="button" id="remove-pin" class="pin">Clear comparison</button></div>
+<div id="compare-body"></div></div>
+<div class="question"><div><div class="eyebrow">Question for review</div><p id="ask-route"></p></div><button class="copy" type="button" data-copy="ask-route">Copy question</button></div>
+<p class="fine">These are possible pathways. The reading links document relevant practices or cases, sometimes from other fields. They do not establish how likely a particular route is to be first.</p>
+</section>

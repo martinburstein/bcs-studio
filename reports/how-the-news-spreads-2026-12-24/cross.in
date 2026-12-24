@@ -1,0 +1,23 @@
+<section class="lab" id="cross" tabindex="-1">
+<div class="eyebrow">One claim &nbsp; / &nbsp; Eight ways in</div>
+<h2>What reaches you first?</h2>
+<p class="dek">Keep the record fixed. Choose a route around the red circle to see which parts stand out and what someone could do next. Each path is an illustration.</p>
+<div class="chips" id="cases" role="group" aria-label="Select a fictional case"></div>
+<div id="fixed" aria-live="polite"><span class="tag">Fictional record</span> <span id="record"></span></div>
+<div class="around"><div id="wheel" role="group" aria-label="Select where you encounter the story">
+<svg viewBox="0 0 480 376" aria-hidden="true" focusable="false" id="rays">
+ <ellipse cx="240" cy="188" rx="169" ry="130" stroke="var(--line)" fill="none" stroke-dasharray="2 7"/>
+ <circle cx="240" cy="188" r="82" fill="none" stroke="#ff766c" stroke-width="2.7"/>
+ <circle cx="240" cy="188" r="75" fill="#ff766c" opacity=".043"/>
+</svg>
+<div id="hub" aria-hidden="true"><span>Claim about AI</span><b id="center"></b></div>
+</div>
+<div id="encounter" tabindex="-1" aria-live="polite" aria-atomic="true">
+<div class="eyebrow" id="via"></div><h3 id="perceive"></h3><p id="visible"></p>
+<div class="tag">What could follow</div><p id="consequence"></p>
+<div class="tag">Where to check</div><p id="recover"></p>
+<div class="jump"><a id="relevant"></a> <a id="open-route" href="#route-answer">Explore this route ↓</a></div>
+</div></div>
+<div class="question"><div><div class="eyebrow">Test the inference</div><p id="ask-fixed"></p></div><button class="copy" type="button" data-copy="ask-fixed">Copy question</button></div>
+<p class="fine">The colors identify routes. They do not rate trust or probability. The three examples are independent. None describes a finding about any actual system.</p>
+</section>
