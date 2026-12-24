@@ -1,0 +1,13 @@
+<section id="catalogue">
+<div class="eyebrow">Source guide</div>
+<h2>Find the original evidence</h2>
+<p class="sub">Choose a section number for the passage or a publisher for the original online. Use the guide filter to trace a printed citation. Counts include links to different pages of the same report. Several sources can describe one event.</p>
+<div class="filter">
+<div><label for="find">Find a source</label><input id="find" type="search" placeholder="Try USDC, recovery or survey" autocomplete="off"></div>
+<div><label for="kind">Type of evidence</label><select id="kind"><option value="">All types</option></select></div>
+<div><label for="print-source">One-page guide</label><select id="print-source"><option value="">All sources</option></select></div>
+<button id="clear">Clear filters</button>
+</div>
+<p aria-live="polite" id="matches"></p>
+<div id="entries" tabindex="0" role="region" aria-label="Matching sources"></div>
+</section>

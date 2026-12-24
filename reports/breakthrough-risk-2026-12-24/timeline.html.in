@@ -1,0 +1,20 @@
+<section id="time">
+<div class="eyebrow">Hypothetical timing</div>
+<h2>What does waiting cost?</h2>
+<p class="sub">Month zero is today. Change the assumptions to compare two separate risks at the same date. Choose “Existing archive” to include earlier records. This exercise does not predict an event date.</p>
+<div id="timepresets" class="presets" role="group" aria-label="Timing examples"></div>
+<div class="timegrid">
+<div id="ranges"></div>
+<div id="chart">
+<div class="between"><strong>Months from today</strong><span id="ready"></span></div>
+<div class="axis"><span>0</span><span id="middle"></span><span id="last"></span></div>
+<div class="tracks"><span id="eventmark"></span>
+<div class="track"><div id="work"></div></div>
+<div class="track"><div id="sensitive"></div></div>
+<div class="track"><div id="contingency"></div></div>
+</div>
+<div class="keys"><span>Migration work</span><span>New groups still sensitive</span><span>Fallback needed</span><span>Assumed event</span></div>
+<div id="result" aria-live="polite"></div>
+</div></div>
+<p class="sub under">Each group represents one month of records. The chart starts today. The count also includes earlier groups if you specify an archive. Sensitivity alone cannot establish whether anyone obtained a copy. <a href="#lifetimes">Read the assumptions</a> · <a href="#ORDERANCHOR">Compare two rollout orders</a></p>
+</section>

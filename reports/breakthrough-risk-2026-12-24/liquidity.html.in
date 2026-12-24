@@ -1,0 +1,14 @@
+<div id="liquidity" role="group" aria-label="Fictional payment schedule">
+<div class="between"><h3>Can all three payments go out on time?</h3><button id="cash-reset">Reset schedule</button></div>
+<div class="cash-inputs">
+<div><label for="cash-time">When can you use the $75m?</label>
+<select id="cash-time"><option value="570">09:30 · As expected</option><option value="690">11:30 · Before noon</option><option value="870" selected>14:30 · After noon</option><option value="960">16:00 · After all deadlines</option></select></div>
+<div><label for="cash-start">Opening cash</label><select id="cash-start"><option value="15">$15 million</option><option value="30" selected>$30 million</option><option value="45">$45 million</option><option value="60">$60 million</option></select></div>
+<div><label for="cash-line">First credit line at opening</label><select id="cash-line"><option value="0" selected>None confirmed</option><option value="30">$30 million</option><option value="45">$45 million</option><option value="75">$75 million</option></select></div>
+<div><label for="cash-more">Another $20m of credit</label><select id="cash-more"><option value="" selected>No extra capacity</option><option value="0">Separate · At opening</option><option value="720">Separate · Usable at noon</option><option value="840">Separate · Usable at 14:00</option></select></div>
+</div>
+<div id="cash-summary" role="status" aria-atomic="true"></div>
+<div class="cash-heading" aria-hidden="true"><span>Deadline</span><span>Still needed</span><span>Available above need</span><span>Margin</span></div>
+<div id="cash-rows"></div>
+<div class="cash-caption">Margin includes opening cash, usable receipts and credit independently available at that deadline, less everything due by that time. A negative amount is a funding gap. Later credit cannot erase a missed cutoff. The second line is separate from the $20m receipt at 16:30.</div>
+</div>

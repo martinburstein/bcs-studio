@@ -1,0 +1,16 @@
+{
+  "Audits and examinations": ["Audit", "Examination", "Inspection observations", "Supervisory review"],
+  "Budgets and proposals": ["Budget proposal", "Budget request", "Consultation", "Legislative proposal", "Impact assessment"],
+  "Contracts and fees": ["Terms", "Filed agreement", "Filed amendment", "Issuer terms", "Fee schedule", "Developer policy"],
+  "Filing": ["Filing"],
+  "Forecasts": ["Forecast"],
+  "Guidance": ["Guidance", "Public guidance", "Operational guidance", "Traveller leaflet", "Product guidance", "Product documentation", "Investor advisory", "Software development guidance"],
+  "Incidents and testimony": ["Incident", "Oral evidence", "Ministerial statement", "Operational account"],
+  "Law and decisions": ["Rule", "Final notice", "Determination", "Stipulated order", "Administrative order", "Case update", "Scheme notice", "Consolidated regulation"],
+  "Plans and announcements": ["Commitment", "Supervisory priorities", "Supervisory remarks", "Announcement", "Transition notice", "Issuer announcement"],
+  "Product and service reports": ["Deployment", "Disclosure", "Issuer fact sheet", "Agency update", "Operational announcement"],
+  "Recovery exercises": ["Exercise"],
+  "Standards and frameworks": ["Standard", "Auditing standard", "Supervisory framework"],
+  "Studies and statistics": ["Study", "Pilot", "Interviews", "Financial Stability Review", "Staff analysis", "Staff study", "Accessible figure description", "Consumer reports"],
+  "Surveys": ["Survey", "Consumer payments survey"]
+}

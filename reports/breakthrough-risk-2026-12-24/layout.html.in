@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>How urgent is the risk of a breakthrough? · BCS Studio</title>
+<style>
+:root{color-scheme:dark;--bg:#13191b;--base:#f4f1e9;--muted:#b4c1c0;--link:#8dd9d2;--line:#354144;--tile:#1a2326;--orange:#ffc583;--red:#ff6d62}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--base);font:16px/1.56 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body,button,select{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main,header,footer{max-width:1210px;margin:auto;padding:0 clamp(18px,5vw,65px)}
+header,footer,.between{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{padding-top:25px;padding-bottom:23px;border-bottom:1px solid var(--line)}
+.brand,.kicker,.num,.eyebrow,summary span{font:600 12px/1.45 ui-monospace,Menlo,monospace;letter-spacing:.105em;text-transform:uppercase}
+.brand{letter-spacing:.18em}.brand:before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:12px}
+.kicker,.eyebrow,summary span{color:var(--link)}
+nav{display:flex;gap:21px}a{color:var(--link);text-underline-offset:3px}nav a, .actions a{text-decoration:none;font-size:14px}
+nav a:hover,.actions a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.22fr 1fr;align-items:center;gap:3vw;padding:57px 0 50px}
+h1,h2,h3,p{margin:0}h1,h2,article h1{font-family:Georgia,serif;font-weight:400;line-height:1.07;letter-spacing:-.034em}
+h1{font-size:clamp(42px,5.3vw,72px);margin:17px 0 20px;text-wrap:balance}h2{font-size:clamp(30px,3.6vw,45px);margin:10px 0 15px}
+.lead{font-size:clamp(17px,1.55vw,20px);line-height:1.52;color:#d8e0de;max-width:60ch}
+.actions,.presets{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.actions{margin-top:25px;gap:22px}.actions .solid{background:var(--link);color:var(--bg);padding:11px 18px;border-radius:5px;font-weight:650}
+.shortcuts{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:16px;font-size:14px}.shortcuts a{padding:5px 0;color:var(--muted)}.shortcuts a:hover{color:var(--link)}
+#print-guides{display:flex;gap:12px 24px;flex-wrap:wrap;align-items:baseline;border-bottom:1px solid var(--line);padding:14px 0;scroll-margin-top:26px;font-size:14px}
+#print-guides:focus-visible{outline:2px solid var(--orange);outline-offset:6px;border-radius:3px}#print-guides div{color:var(--base);font-weight:550;margin-right:auto}
+#print-guides a{text-decoration:none;padding:6px 0}
+#print-guides a:hover{text-decoration:underline}
+#print-guides a span{margin-left:7px;color:var(--orange)}
+@media(max-width:900px){#print-guides div{width:100%}#print-guides{row-gap:4px}}
+@media(max-width:575px){#print-guides a{display:flex;justify-content:space-between;width:100%;padding:7px 0}#print-guides div{margin-bottom:6px}}
+#guide{border-bottom:1px solid var(--line)}
+#show-exercises{display:flex;width:100%;align-items:center;padding:18px 0;gap:14px;text-align:left;border:0;font-weight:550}
+#show-exercises span{font-size:14px;color:var(--muted);font-weight:400;margin-left:auto}
+#show-exercises:after{content:'+';font-size:19px;line-height:1;color:var(--link)}
+#show-exercises[aria-expanded=true]:after{content:'−'}
+#exercises:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:28px 40px;padding:8px 0 22px}
+#exercises a{display:block;font-size:16px;padding:9px 0;line-height:1.4;text-decoration:none}
+#exercises .eyebrow{margin-bottom:5px;color:var(--muted)}
+#exercises a:hover,#exercises a:focus{color:var(--orange);text-decoration:underline}
+.exercise-intro{margin-top:24px;scroll-margin-top:17px;padding-left:17px;border-left:2px solid var(--orange);font-size:15px;line-height:1.45}
+.exercise-intro .case-return{margin:0 0 3px}
+.exercise-intro+section{padding-top:18px}
+@media(max-width:690px){#exercises:not([hidden]){grid-template-columns:1fr}#show-exercises{gap:9px}#show-exercises span{font-size:12px;text-align:right}}
+@media print{.shortcuts,#print-guides,#guide,.exercise-intro{display:none}}
+figure{margin:0}svg{display:block;width:100%;height:auto}svg text{font:500 15px -apple-system,BlinkMacSystemFont,sans-serif;fill:#dbe2e0}svg path{stroke-linecap:round;stroke-linejoin:round;fill:none;stroke-width:5}
+figure a path{pointer-events:bounding-box}figure a{text-decoration:none;cursor:pointer}figure a:hover text,figure a:focus-visible text{fill:var(--ink);text-decoration:underline}figure a:focus-visible{outline:none}figure a:focus-visible rect{stroke:var(--ink);stroke-width:2}figcaption{font-size:14px;color:var(--muted);text-align:center;margin-top:14px}
+article h2[id]{scroll-margin-top:24px}.backtop{font-size:14px;display:inline-block;margin-top:18px}
+svg .inner{font:600 12px Menlo,monospace;letter-spacing:1.5px;fill:#ffaca5}
+.outcome{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding:23px 0;gap:3%}.outcome>div{padding-right:12px}.outcome>div+div{border-left:1px solid var(--line);padding-left:10%}
+.outcome strong{display:block;font-size:18px;line-height:1.3;margin-bottom:7px;font-weight:600}.outcome p,.sub,footer{color:var(--muted);font-size:15px}
+section{padding-top:56px;scroll-margin-top:10px}
+#compact-case{display:none;margin-top:16px}#case-summary{margin:14px 0;font-weight:550;font-size:15px}
+#joint{margin:16px 0 0;border-left:3px solid var(--link);padding:2px 0 2px 18px}
+#joint:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+#joint p{color:#d0d8d7;font-size:15px;line-height:1.45;margin-top:8px;max-width:90ch}
+#joint strong{color:var(--base);font-weight:600;margin-right:8px}
+a.review-together{margin:8px 0 0 15px}
+@media(max-width:720px){a.review-together{display:block;margin:6px 0 0}#joint{padding-left:12px}#joint strong{display:block;margin-bottom:2px}}
+.case-choices[hidden],.review-together[hidden]{display:none}.case-choices{display:inline-block;margin:8px 0 0 15px;font-size:14px}
+@media(max-width:720px){#compact-case{display:block}#presets{display:none}.case-choices{display:block;margin:12px 0 0}#case-list{font-size:16px}}
+.sub{max-width:77ch}.presets{margin:24px 0 16px;gap:8px}
+button,select{font-size:14px;border:1px solid #506163;background:transparent;color:var(--base);border-radius:6px;cursor:pointer;line-height:1.35;padding:10px 13px}
+button:hover,select:hover{border-color:var(--link)}button[aria-pressed="true"]{border-color:var(--link);color:var(--link);background:#213333}
+button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,.table:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.row{display:grid;grid-template-columns:minmax(282px,38%) 1fr;padding:19px 23px;align-items:center;background:var(--tile);gap:5%;border-bottom:1px solid var(--line)}
+.row:first-child{border-radius:10px 10px 0 0}.row:last-child{border-radius:0 0 10px 10px}.row>*{min-width:0}
+label{display:block;font-weight:550;font-size:15px;margin-bottom:8px}select{width:100%;background:#101719;min-height:43px}
+h3{font-size:17px;font-weight:600} .finding h3{color:var(--link)}.finding.hot h3{color:var(--orange)}.finding p{font-size:15px;color:#d0d8d7;max-width:62ch;margin-top:3px}
+.finding a,.case-return{font-size:14px;display:inline-block;line-height:1.4}
+.finding a{padding:5px 0 2px;text-wrap:balance}
+@media(max-width:720px){
+ .finding a.review-together:not([hidden]),.finding a.case-choices:not([hidden]){display:block;width:fit-content;min-height:33px;margin:6px 0 0}
+ .row select{padding-inline:6px}
+}
+@media(max-width:365px){#rows .row{padding-inline:12px}}
+.case-return{margin:4px 0 12px;padding:5px 0}
+.case-return.to-results,.case-return.to-sources{display:block;width:fit-content;margin:6px 0;max-width:100%;font-weight:500}
+#entries a[data-current],#research-results a[data-current]{color:var(--orange);text-decoration:underline}
+@media print{.case-return,.case-return.to-results,.case-return.to-sources{display:none}}
+.prompt{padding:21px 0 0}.prompt p{margin-top:8px;color:var(--muted);max-width:84ch;font-size:15px}
+#library{margin-bottom:52px}#library .sub{margin-bottom:25px}
+details{border-top:1px solid var(--line);scroll-margin-top:10px}details:last-child{border-bottom:1px solid var(--line)}
+summary{padding:19px 0;cursor:pointer;display:flex;align-items:center;font-weight:550;list-style:none;font-size:18px;gap:20px}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:22px;font-weight:400;color:var(--muted);margin-left:auto}
+details[open]>summary:after{content:'−'}summary:hover{color:var(--link)}
+article{padding:14px clamp(0px,3vw,34px) 37px;overflow-wrap:anywhere}
+article h1{font-size:clamp(30px,3.4vw,42px);margin:8px 0 18px}article h2{font-size:clamp(24px,2.8vw,30px);margin:32px 0 13px;line-height:1.22}
+article p,article li{max-width:84ch;margin:12px 0;color:#d7dfdd}article strong{color:var(--base)}
+article ol,article ul{padding-left:1.4em}.table{overflow:auto;margin:21px 0}
+table{width:100%;font-size:15px;line-height:1.5;border-collapse:collapse;text-align:left}td,th{min-width:150px;padding:13px;vertical-align:top;border-bottom:1px solid var(--line)}td{color:#d7dfdd}th{background:#233034}td:first-child{font-weight:550;color:var(--base);width:22%}
+footer{padding-bottom:32px;font-size:13px}
+.table-hint{display:none}
+@media screen and (max-width:720px){
+ .table.narrative{overflow:visible}
+ .narrative table,.narrative tbody,.narrative tr,.narrative td{display:block;width:100%;min-width:0}
+ .narrative thead{position:absolute;height:1px;width:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+ .narrative tbody tr{background:var(--tile);border:1px solid var(--line);margin-block:15px;border-radius:9px;padding:0 16px}
+ .narrative tbody td,.narrative tbody td:first-child{padding:13px 0;width:100%;font-size:15px;line-height:1.55;overflow-wrap:anywhere}
+ .narrative tbody td:first-child{font-size:16px;font-weight:600}
+ .narrative tbody td:last-child{border:0}
+ .narrative td::before{content:attr(data-label);content:attr(data-label) / "";display:block;color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.025em;margin-bottom:4px}
+ .narrative td:first-child::before{color:var(--orange)}
+}
+@media screen{
+ .table-hint:not([hidden]){display:block;font-size:13px;color:var(--link);margin:16px 0 -15px}
+ .quantitative{scrollbar-color:var(--muted) var(--tile)}
+}
+@media(max-width:790px){.hero{grid-template-columns:1fr;gap:16px;padding:35px 0 24px}figure{max-width:430px;margin:auto;width:100%}.outcome{grid-template-columns:1fr;gap:18px}.outcome>div+div{border:0;padding-left:0}.row{grid-template-columns:1fr;gap:14px;padding:18px}article{padding:0 0 26px}nav{gap:15px}header{gap:10px;padding:17px 18px}section{padding-top:36px}summary{gap:12px;font-size:16px}table{font-size:14px}td,th{min-width:140px;padding:10px}.sub{font-size:15px}}
+@media print{body{background:white;color:black;font-size:11pt}header,figure,.actions,.presets,button,.prompt,nav,.backtop,#exercise,footer,summary{display:none}section{padding:0}.hero{display:block;padding:0}article,details{padding:0;break-before:page}details::details-content{display:block;content-visibility:visible}*{color:black!important;background:white!important}.table{overflow:visible}td,th{min-width:0;font-size:10pt}tr,h2{break-inside:avoid}h2{break-after:avoid}}
+/*STYLETIME*/
+/*RESEARCHCSS*/
+/*INDEXCSS*/
+</style>
+</head>
+<body>
+<header id="overview"><div class="brand">BCS Studio</div><nav aria-label="Contents"><a href="#brief">Briefing</a><a href="#exercise">Scenarios</a><a href="#library">Evidence</a><a href="#catalogue">Sources</a></nav></header>
+<main>
+<div class="hero">
+<div><div class="kicker">Public research &nbsp; / &nbsp; 24 Dec 2026</div>
+<h1>How urgent is the risk of a breakthrough?</h1>
+<p class="lead">Cryptographic protection can take years to replace. Prepare for that delay now. A precise date for a breakthrough or a crypto crash remains beyond the evidence.</p>
+<div class="actions"><a class="solid" href="#brief">Read the brief</a><a href="#exercise">Try a scenario ↓</a></div>
+<div class="shortcuts"><a href="#part-warnings-1">Respond to an alert</a><a href="#part-watch-4">Check 2027 dates</a><a href="#print-guides">One-page PDFs</a></div>
+</div>
+<figure>
+<svg viewBox="0 0 460 342" role="group" aria-labelledby="drawing">
+<title id="drawing">Seven perspectives surround a red boundary. The study examines consequences while leaving methods to defeat protections outside its scope.</title>
+<path stroke="#ff625a" stroke-width="6" d="M201 91 C174 97 153 137 154 178 C156 226 177 252 219 255 C272 260 308 229 305 177 C301 131 275 94 231 91 Q203 89 186 102"/>
+<g text-anchor="middle"><text class="inner" x="230" y="157">METHODS TO</text><text class="inner" x="230" y="175">BREAK TRUST</text><text class="inner" x="230" y="201" style="fill:#c4cecb;font-size:10px">OUT OF SCOPE</text></g>
+<a id="direction-1" href="#part-sources-1" aria-label="Forecasts" style="--ink:#c47d42"><rect x="180" y="0" width="94" height="42" rx="6" fill="transparent"/><path stroke="#c47d42" d="M227 37 Q228 51 223 72 M208 56 L223 72 L238 53"/><text text-anchor="middle" x="227" y="24">Forecasts</text></a>
+<a id="direction-2" href="#part-sources-2" aria-label="Technology" style="--ink:#ffbc4f"><rect x="304" y="21" width="116" height="42" rx="6" fill="transparent"/><path stroke="#ffbc4f" d="M335 60 L289 101 M294 79 L289 101 L314 99"/><text text-anchor="middle" x="362" y="48">Technology</text></a>
+<a id="direction-3" href="#part-sources-3" aria-label="Payments" style="--ink:#8e86ff"><rect x="343" y="117" width="108" height="42" rx="6" fill="transparent"/><path stroke="#8e86ff" d="M408 162 Q369 154 327 169 M351 152 L327 169 L352 180"/><text text-anchor="middle" x="397" y="144">Payments</text></a>
+<a id="direction-4" href="#part-sources-4" aria-label="Custody" style="--ink:#55c98d"><rect x="325" y="270" width="104" height="42" rx="6" fill="transparent"/><path stroke="#55c98d" d="M356 275 Q330 249 305 235 M315 257 L305 235 L331 235"/><text text-anchor="middle" x="377" y="297">Custody</text></a>
+<a id="direction-5" href="#part-sources-5" aria-label="Health" style="--ink:#eee9dd"><rect x="147" y="299" width="84" height="42" rx="6" fill="transparent"/><path stroke="#eee9dd" d="M193 302 L201 272 M184 285 L201 272 L211 292"/><text text-anchor="middle" x="189" y="326">Health</text></a>
+<a id="direction-6" href="#part-sources-6" aria-label="Law &amp; insurance" style="--ink:#f16caa"><rect x="0" y="232" width="146" height="54" rx="6" fill="transparent"/><path stroke="#f16caa" d="M76 248 Q103 218 144 212 M119 201 L144 212 L124 229"/><text text-anchor="middle" x="73" y="271">Law &amp; insurance</text></a>
+<a id="direction-7" href="#part-sources-7" aria-label="Public trust" style="--ink:#57c8db"><rect x="4" y="47" width="122" height="42" rx="6" fill="transparent"/><path stroke="#57c8db" d="M67 90 Q85 121 143 134 M129 114 L143 134 L117 140"/><text text-anchor="middle" x="65" y="74">Public trust</text></a>
+</svg><figcaption>Choose an arrow to see findings and what to check next.</figcaption></figure>
+</div>
+<div class="outcome">
+<div><strong>Prepare for a long transition</strong><p>Prioritize critical services, long-lived records and equipment that is hard to replace. <a href="#time">Compare timing</a></p></div>
+<div><strong>Verify the actual harm</strong><p>A price, a balance and an on-time payment answer different questions. <a href="#cases">Historical cases</a></p></div>
+<div><strong>Identify who owes what</strong><p>A shared insurer or a second custodian can leave important gaps. <a href="#claims">Customer claims</a></p></div>
+</div>
+<aside id="print-guides" tabindex="-1" aria-label="Download one-page PDFs">
+ <div>Download a one-page PDF</div>
+ <!--GUIDES-->
+</aside>
+<div id="guide">
+<button type="button" aria-expanded="false" aria-controls="exercises" id="show-exercises">Choose an exercise <span>13 interactive examples</span></button>
+<div id="exercises" hidden>
+ <div><div class="eyebrow">Make a decision</div>
+ <a href="#exercise" data-note="Change one fact at a time. The cases describe hypothetical customers.">Respond to a warning</a>
+ <a href="#time" data-note="Compare how many old records still matter and how long a service may need an alternative.">Compare the cost of waiting</a>
+ <a href="#rollout" data-note="A adds 900 records a month. B adds 100 that matter for 60 months. One switches at month 6 and the other at month 18.">Choose which service to upgrade first</a>
+ <a href="#renewal" data-note="Compare keeping the scheduled date, reserving capacity or finishing early. The three possible outcomes and invented prices are just above.">Decide whether to reserve capacity</a>
+ <a href="#handover" data-note="In this fictional April, a firm can send some payments without receiving a same-day confirmation. Try Gaps overlap, then Separate gaps. Both examples have 11 days without sending and eight without confirmation.">Check whether payment dates line up</a>
+ <a href="#liquidity" data-note="Move a receipt earlier or borrow temporarily. Check every payment deadline and the loan repayment.">Find a cash shortfall before closing</a>
+ <a href="#backlog" data-note="New payment requests keep arriving during recovery. Check how many old and new requests remain at the deadline.">Clear a payment backlog</a>
+ </div>
+ <div><div class="eyebrow">Check a claim</div>
+ <a href="#compare" data-note="Compare the 2020 and 2025 expert panels. Hold either the calendar date or the length of the forecast constant.">Compare two forecasts fairly</a>
+ <a href="#mix" data-note="The app and clinic groups both lose two percentage points. Change the number of app transfers to see what happens to overall coverage.">Test a rising coverage figure</a>
+ <a href="#overlap" data-note="In a US audit, some agencies could face both supplier problems. See how many overlaps fit the published totals.">Separate overlapping survey answers</a>
+ <a href="#privacy-scale" data-note="Compare the reported number affected in two years of US health privacy reports. Remove each year’s largest event and compare again.">Check whether one event drives a trend</a>
+ <a href="#updates" data-note="Choose a date to see what Medibank had announced then. Later information can change the meaning of an early assurance.">Follow a changing privacy notice</a>
+ <a href="#publication" data-note="Review seven delayed US commodity reports in 2023. The first day without a backlog did not end the delay.">Check what markets knew on a given day</a>
+ </div>
+</div>
+</div>
+<section id="exercise">
+<div class="eyebrow">Hypothetical exercise</div>
+<h2>What changed for the customer?</h2>
+<p class="sub">Choose a starting case, then change a fact. Each finding applies only to the scope you select. Keep “A wider outage” and select “Cause confirmed”. Only the cause changes. Then compare “Cause confirmed” with “Payee received funds”. <a href="#approval">What counts as evidence of consent?</a> · <a href="#recovery">Check the backlog after reopening</a> · <a href="#spillover">Compare funding by deadline</a></p>
+<div id="compact-case"><label for="case-list">Starting case</label><select id="case-list"><option value="" disabled>Custom observations</option></select></div>
+<div class="presets" id="presets" role="group" aria-label="Example scenarios"></div>
+<div id="hold-tools">
+ <button id="hold-case" type="button">Keep this case for comparison</button>
+ <button id="restore-case" type="button" hidden>Restore kept case</button>
+ <button id="clear-case" type="button" hidden>End comparison</button>
+ <span id="hold-note">Kept only in this tab until you reload or clear it.</span>
+</div>
+<div id="held-view" hidden>
+ <div id="held-heading" role="status" aria-atomic="true"></div>
+ <div class="held-row" id="held-labels">
+  <strong>Observation</strong>
+  <span><b>Kept</b><span id="held-name"></span></span><span><b>Current</b><span id="current-name"></span></span>
+ </div>
+ <div id="held-differences"></div>
+ <div id="held-same">
+  <button id="show-same" type="button" aria-expanded="false" aria-controls="held-same-list"></button>
+  <div id="held-same-list" hidden></div>
+ </div>
+ <div id="held-warning"></div>
+</div>
+<div id="joint" tabindex="-1" role="region" aria-labelledby="joint-title">
+ <h3 id="joint-title">How the findings fit together</h3>
+ <div id="joint-notes"></div>
+</div>
+<div id="case-summary" aria-live="polite" aria-atomic="true"><a id="case-jump" href="#s0"></a></div>
+<div id="rows"></div>
+<div class="prompt"><div class="between"><h3>Question for the review team</h3><button id="copy">Copy question</button></div><p id="question" aria-live="polite"></p></div>
+</section>
+<!--time-->
+<section id="library"><div class="eyebrow">Research notes</div><h2>Check the evidence</h2>
+<p class="sub">Start with the <a href="#sources">evidence register</a> to see what could change each conclusion. The chapters work offline. <a href="#catalogue">Find a source</a> to open the original publication online.</p>
+<div id="research-search" role="search" aria-label="Research notes">
+<label for="research-query">Search the review</label>
+<div><input id="research-query" type="search" autocomplete="off" maxlength="100" placeholder="Try insurance or 2035"><button id="research-clear">Clear</button></div>
+<label class="research-limit"><input id="findings-only" type="checkbox"> <span>Only search the evidence register <span id="register-size"></span></span></label>
+<p id="research-count" role="status" hidden></p>
+<div id="research-results" hidden></div>
+</div>
+<!--chapters-->
+</section>
+<!--index-->
+</main>
+<footer><span>BCS Studio &nbsp; / &nbsp; Private local edition</span><a href="#">Back to top ↑</a></footer>
+<script>
+/*DATA*/
+const $=s=>document.querySelector(s);
+const evidenceHeadings=Array.from(document.querySelectorAll('#library article>h2'));
+const reading=evidencePaths.map((group,i)=>{
+ if(group.length!==lenses[i][2].length) throw Error('Missing reading for '+lenses[i][0]);
+ return group.map(([label,title])=>{
+  const targets=evidenceHeadings.filter(node=>node.textContent===title);
+  if(targets.length!==1)throw Error('Check reading link for '+title);
+  return {label,href:'#'+targets[0].id};
+ });
+});
+const state={values:[...examples[0][1]],focus:examples[0][2]};
+// Keep the complete observation in the comparison and copied question.
+const shortLabels=new Map([
+ ['Authority confirms a scoped issue','Official finding, limited scope'],
+ ['Named payee received funds on time','Payee got full amount on time'],
+ ['Deadline missed, receipt unresolved','Overdue, receipt unknown'],
+ ['Independent records support approval','Records support approval']
+]);
+const rows=lenses.map(([title,question,values],idx)=>{
+ const row=document.createElement('div');
+ row.className='row';
+ row.innerHTML='<div><label for="s'+idx+'">'+question+'</label><select id="s'+idx+'"></select></div><div class="finding" aria-live="polite"><h3></h3><p></p><a class="case-reading"></a></div>';
+ const select=row.querySelector('select');
+ values.forEach(([fact],i)=>{
+  const option=new Option(fact,i);
+  if(shortLabels.has(fact)) option.label=shortLabels.get(fact);
+  select.add(option);
+ });
+ select.onchange=()=>{state.values[idx]=Number(select.value);state.focus=idx;render()};
+ const back=document.createElement('a');back.href='#presets';back.className='case-choices';
+ back.textContent='← Choose another case';back.hidden=true;
+ const combined=document.createElement('a');combined.href='#joint';combined.className='review-together';combined.hidden=true;
+ combined.textContent='Review together ↑';
+ row.querySelector('.finding').append(combined,back);
+ $('#rows').append(row);return row;
+});
+const picker=$('#case-list');
+function setCase(i){
+ const [,values,focus]=examples[i];
+ state.values=[...values];state.focus=focus;render();
+}
+const buttons=examples.map(([name],i)=>{
+ const b=document.createElement('button');b.textContent=name;
+ picker.add(new Option(name,String(i)));
+ b.onclick=()=>setCase(i);$('#presets').append(b);return b;
+});
+picker.onchange=()=>setCase(Number(picker.value));
+/*PAIRCASES*/
+function render(){
+ pairCases(state.values);
+ const facts=interpret(state.values);
+ const active=examples.findIndex(([,v])=>v.every((x,i)=>state.values[i]===x));
+ picker.value=active<0?'':String(active);
+ const lead=facts[state.focus];
+ $('#joint-notes').replaceChildren(...together(state.values).map(({key,label,body})=>{
+  const p=document.createElement('p'),b=document.createElement('strong');b.textContent=label;
+  p.dataset.check=key;p.append(b,' '+body);return p;
+ }));
+ $('#case-jump').href='#s'+state.focus;
+ $('#case-jump').textContent=lead.name+' · '+lead.headline+' ↓';
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(examples[i][1].every((x,j)=>state.values[j]===x))));
+ rows.forEach((row,i)=>{
+  row.querySelector('.case-choices').hidden=state.focus!==i;
+  row.querySelector('.review-together').hidden=state.focus!==i;
+  row.querySelector('select').value=state.values[i];const f=facts[i];
+  row.querySelector('.finding').classList.toggle('hot',f.flag);
+  row.querySelector('h3').textContent=f.headline;
+  row.querySelector('p').textContent=f.reason;
+  const link=row.querySelector('.case-reading'), read=reading[i][state.values[i]];
+  link.setAttribute('href',read.href);link.textContent=read.label+' →';
+ });
+ const changes=facts.map(f=>f.fact);
+ $('#question').textContent='Review a hypothetical report of a cryptographic incident. Assume only the following observations. '+changes.join('. ')+'. Which harms are supported, what remains unknown, and what independent evidence would change the assessment? Stay within defensive incident response.';
+ $('#copy').textContent='Copy question';
+}
+$('#copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText($('#question').textContent);$('#copy').textContent='Copied'}
+ catch(e){const r=document.createRange();r.selectNodeContents($('#question'));getSelection().removeAllRanges();getSelection().addRange(r);$('#copy').textContent='Text selected for copying'}
+ setTimeout(()=>$('#copy').textContent='Copy question',2100);
+};
+const directory=$('#exercises'),directoryButton=$('#show-exercises');
+function showDirectory(visible){
+ directory.hidden=!visible;directoryButton.setAttribute('aria-expanded',String(visible));
+}
+directoryButton.onclick=()=>showDirectory(directory.hidden);
+directory.onkeydown=e=>{if(e.key==='Escape'){showDirectory(false);directoryButton.focus()}};
+for(const entry of directory.querySelectorAll('a'))entry.id='open-'+entry.hash.slice(1);
+function move(source){
+ document.querySelector('.exercise-intro')?.remove();
+ document.querySelector('.case-return')?.remove();
+ document.querySelectorAll('[data-current]').forEach(n=>n.removeAttribute('data-current'));
+ const target=document.getElementById(location.hash.slice(1));
+ const origin=document.getElementById(typeof source==='string'?source:history.state?.caseField||'');
+ if(target?.matches('figure a')){
+  target.closest('figure').scrollIntoView({block:'center'});target.focus({preventScroll:true});return;
+ }
+ if(target?.matches('#exercises a')){
+  showDirectory(true);target.scrollIntoView({block:'center'});target.focus({preventScroll:true});return;
+ }
+ if(target && origin?.matches('#exercises a')&&origin.hash===location.hash){
+  const parent=target.closest('details');
+  if(parent)parent.open=true;
+  const intro=document.createElement('div'),link=document.createElement('a'),context=document.createElement('div');
+  intro.className='exercise-intro';link.className='case-return';link.href='#'+origin.id;
+  link.textContent='← Return to exercises';
+  context.id='exercise-explainer';context.textContent=origin.dataset.note;
+  link.setAttribute('aria-describedby',context.id);
+  intro.append(link,context);target.before(intro);
+  intro.scrollIntoView({block:'start'});link.focus({preventScroll:true});return;
+ }
+ if(target?.matches('#research-results a,.references a')){
+  target.setAttribute('data-current','');
+  target.scrollIntoView({block:'center',inline:'nearest'});target.focus({preventScroll:true});return;
+ }
+ if(target===$('#joint')){
+  target.scrollIntoView({block:'start'});target.focus({preventScroll:true});return;
+ }
+ if(target===$('#presets')){
+  const control=picker.offsetWidth?picker:buttons.find(b=>b.getAttribute('aria-pressed')==='true')||buttons[0];
+  control.scrollIntoView({block:'center'});control.focus({preventScroll:true});return;
+ }
+ if(target?.matches('#rows select')){
+  target.scrollIntoView({block:'center'});target.focus({preventScroll:true});return;
+ }
+ const section=target?.closest('details');
+ if(!section)return;
+ section.open=true;
+ if(section.id==='reporting')revealNotice(target);
+ if(target.id==='sources'&&$('#topics-sources').hidden)$('#sources .chapter-menu button').click();
+ const id=typeof source==='string'?source:history.state?.caseField;
+ const parent=id && document.getElementById(id);
+ if(parent?.matches('#research-results a,.references a')&&parent.hash===location.hash){
+  const back=document.createElement('a'),catalogueLink=parent.matches('.references a');
+  back.className='case-return '+(catalogueLink?'to-sources':'to-results');
+  back.href='#'+parent.id;
+  back.textContent=catalogueLink?'← Return to this source in the guide':'← Return to this search result';
+  if(target===section)section.querySelector('article').prepend(back);
+  else if(target.matches('tr'))target.cells[0].append(back);
+  else if(target.closest('.nt-table'))target.closest('.nt-table').before(back);
+  else if(target.closest('td,th'))target.closest('td,th').append(back);
+  else (target.closest('li,p')||target).after(back);
+ }
+ if(parent?.matches('a.passage-link')&&parent.hash===location.hash){
+  const back=document.createElement('a');
+  back.className='case-return';back.href='#'+parent.id;
+  const from=parent.closest('details');
+  back.textContent=from.id==='sources'?'← Return to this entry in the evidence register':from.id==='brief'?'← Return to the briefing':'← Return to '+from.querySelector('summary').lastChild.textContent;
+  target.after(back);
+ }
+ if(parent?.matches('#rows select')&&parent.closest('.row').querySelector('a').hash===location.hash){
+  const back=document.createElement('a');
+  back.className='case-return';back.href='#'+id;
+  back.textContent='← Return to the exercise · '+lenses[rows.indexOf(parent.closest('.row'))][0];
+  target.after(back);
+ }
+ target.setAttribute('data-current','');
+ const focus=target===section?section.querySelector('summary'):target;
+ target.scrollIntoView({block:'start'});
+ focus.focus({preventScroll:true});
+}
+window.addEventListener('hashchange',move);
+// Set the fragment and focus together so a delayed hashchange cannot steal the next keypress.
+document.addEventListener('click',e=>{
+ if(e.defaultPrevented||e.button!==0||e.altKey||e.shiftKey||e.ctrlKey||e.metaKey)return;
+ const anchor=e.target.closest('a');
+ const href=anchor?.getAttribute('href');
+ if(!href?.startsWith('#')||(!anchor.matches('.topic-paths a,#exercises a,.case-return,#case-jump,.case-choices,.review-together')&&!document.getElementById(href.slice(1))?.closest('details')))return;
+ const field=anchor.matches('#exercises a,a.passage-link,#research-results a,.references a')?anchor.id:anchor.closest('.row')?.querySelector('select')?.id;
+ const data=field?{caseField:field}:null;
+ try{
+  if(location.hash!==href)history.pushState(data,'',href);
+  else history.replaceState(data,'',href);
+ }catch{return}
+ e.preventDefault();
+ move(field);
+});
+let saved=[];
+window.onbeforeprint=()=>{saved=[...document.querySelectorAll('details:not([open])')];saved.forEach(d=>d.open=true)};
+window.onafterprint=()=>saved.forEach(d=>d.open=false);
+render();
+/*RESEARCHCODE*/
+/*TIMECODE*/
+/*INDEXCODE*/
+if(typeof ResizeObserver==='function'){
+ const fit=new ResizeObserver(entries=>{
+  for(const {target} of entries){
+   if(!target.clientWidth)continue;
+   const wide=target.scrollWidth>target.clientWidth+1;
+   target.previousElementSibling.hidden=!wide;
+   if(wide)target.tabIndex=0;else target.removeAttribute('tabindex');
+  }
+ });
+ for(const region of document.querySelectorAll('.table.quantitative')){
+  const hint=document.createElement('div');
+  hint.className='table-hint';hint.hidden=true;
+  hint.textContent='Scroll sideways for all columns →';
+  region.before(hint);fit.observe(region);
+ }
+}
+move();
+</script>
+</body>
+</html>

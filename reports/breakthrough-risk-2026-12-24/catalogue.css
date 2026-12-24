@@ -1,0 +1,27 @@
+#catalogue{padding-top:8px;margin:0 0 50px}
+.filter{display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,1fr) auto;gap:18px;align-items:end;margin:18px 0}
+#find{height:43px;display:block;width:100%;font:inherit;border:1px solid #506163;border-radius:6px;background:#101719;padding:6px 12px;color:var(--base)}
+#matches{color:var(--muted);font-size:14px;margin:12px 0}
+#entries{max-height:480px;overflow:auto;border-block:1px solid var(--line);scrollbar-color:#506163 #101719}
+.entry{display:grid;grid-template-columns:24% 1fr 104px;align-items:center;gap:20px;padding:12px 8px;border-bottom:1px solid var(--line);font-size:15px}
+.entry p{color:#e2e6e4}.entry small{color:var(--muted)}.entry button{padding:7px 10px}
+#clear{height:43px}#entries a{overflow-wrap:anywhere}
+@media(max-width:790px){.entry{grid-template-columns:1fr auto;gap:6px}.entry>div:nth-child(2){grid-row:2;grid-column:1/-1}.filter{grid-template-columns:1fr auto;gap:10px}.filter>div:first-child{grid-column:1/-1}#entries{max-height:55vh}}
+@media print{#catalogue{display:none}}
+
+.references{display:flex;gap:4px 16px;flex-wrap:wrap;font-size:14px;margin-top:5px}
+.references a{padding:4px 0;line-height:1.45;max-width:100%}
+article a[id]{scroll-margin-top:25vh}
+article a[id][data-current]{color:var(--orange);outline:1px solid var(--orange);outline-offset:2px}
+
+.entry>div:last-child{display:flex;flex-direction:column;gap:6px}
+.entry button{overflow-wrap:anywhere;font-size:13px}
+@media(min-width:791px){.entry{grid-template-columns:23% minmax(0,1fr) 154px}}
+@media(max-width:790px){.entry{grid-template-columns:minmax(0,1fr) minmax(88px,32%)}.filter{grid-template-columns:minmax(0,1fr) auto}.filter>div{min-width:0}}
+
+@media(max-width:410px){.filter{grid-template-columns:minmax(0,1fr)}.filter button{justify-self:start}}
+.printed-citation{display:block;color:var(--link);font-size:14px;line-height:1.45;margin:0 0 6px;font-weight:600}
+.filter>div{min-width:0}
+@media(min-width:980px){.filter{grid-template-columns:minmax(0,1fr) minmax(254px,28%) minmax(222px,24%) auto}}
+@media(min-width:680px) and (max-width:979px){.filter{grid-template-columns:minmax(250px,1fr) minmax(219px,1fr) auto;gap:12px}.filter>div:first-child{grid-column:1/-1}}
+@media(max-width:679px){.filter{grid-template-columns:minmax(0,1fr);gap:11px}.filter button{justify-self:start}}

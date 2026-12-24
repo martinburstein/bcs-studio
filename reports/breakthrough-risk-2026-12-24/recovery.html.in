@@ -1,0 +1,28 @@
+<div id="backlog" class="queuebox" role="group" aria-label="Payment backlog assumptions">
+<div class="between"><h3>Backlog at the deadline</h3><button id="qreset">Reset example</button></div>
+<div id="qinputs"></div>
+<div aria-live="polite" id="qsummary"></div>
+<div class="qgraph" aria-hidden="true"><div id="qdone"></div><div id="qleft"></div></div>
+<div id="qnotes"></div>
+<div class="backup">
+<h4>Plan A · The backup finishes each request</h4>
+<table aria-label="Waiting requests by backup assumption">
+<thead><tr><th scope="col">Requests waiting</th><th scope="col">No backup</th><th scope="col">Your setting</th></tr></thead>
+<tbody><tr><th scope="row">At reopening</th><td id="q-base-open"></td><td id="q-back-open"></td></tr>
+<tr><th scope="row">At deadline</th><td id="q-base-end"></td><td id="q-back-end"></td></tr></tbody>
+</table>
+<p id="q-min" role="status"></p>
+<div class="backup-actions"><button type="button" id="q-use">Try the minimum</button><button type="button" id="q-less">Try one fewer per hour</button></div>
+</div>
+<div class="backup review-load">
+<h4>Plan B · Each backup request needs a later check</h4>
+<p>One unit is the work of processing one regular request. Suppose the same team must also check the backup records by the deadline.</p>
+<label for="q-review">Time per check, relative to one request <output for="q-review" id="q-review-count">50%</output></label>
+<input id="q-review" type="range" min="0" max="100" step="25" value="50">
+<div role="status" aria-atomic="true">
+<p id="review-counts"></p>
+<p id="review-outcome"></p>
+</div>
+<div class="backup-actions"><button type="button" id="q-meet">Try the minimum with checks</button></div>
+</div>
+</div>

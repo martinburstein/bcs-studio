@@ -1,0 +1,55 @@
+BCS Studio / Breakthrough risk / December 24, 2026
+Recover the review on this Mac if the original project directory is gone
+
+This directory holds private snapshots. Each dated .zip has a .sha256 receipt with the same UTC timestamp. Keep both files together. A receipt detects accidental changes. It cannot prove the origin of an archive if both files were replaced. Use this procedure only for trusted local snapshots. These copies share one device and will not survive loss of that device.
+
+The following Terminal commands run in a subshell. They select the newest dated ZIP, check the receipt and use the restore program inside the verified copy. They write into a new private folder on the Desktop. Nothing in an earlier project or snapshot will be overwritten. If either check fails, stop and retain all files. For an earlier copy, replace the archive assignment with the exact quoted ZIP filename from a trusted pair. Very early archives may require restore.py from a newer verified copy.
+
+----- BEGIN TERMINAL -----
+(
+  set -eu
+  umask 077
+  cd "$HOME/Library/Application Support/BCS Studio Backups/breakthrough-risk-2026-12-24"
+  archive="$(find . -maxdepth 1 -type f -name '20*T*Z.zip' -print | LC_ALL=C sort | tail -n 1)"
+  test -n "$archive"
+  receipt="${archive%.zip}.sha256"
+  test -f "$receipt" && test ! -L "$receipt" || exit 1
+  actual="$(shasum -a 256 "${archive#./}")"
+  test -n "$actual" && test "$actual" = "$(cat "$receipt")" || exit 1
+  output="$(mktemp -d "$HOME/Desktop/BCS-Recovery.XXXXXX")"
+  unzip -p "$archive" restore.py > "$output/restore.py"
+  test -s "$output/restore.py"
+  python3 -B "$output/restore.py" "$archive" "$output/breakthrough-risk-2026-12-24"
+  printf 'Verified review at %s\n' "$output/breakthrough-risk-2026-12-24/Review.html"
+)
+----- END TERMINAL -----
+
+After the verified path appears, open the restored Review.html or Decision-sheet.pdf. They can be read offline without rebuilding. The supporting evidence and links are in the same folder. Public source links require internet access. README.md describes optional rebuild checks. Keep the original archive and receipt after recovery.
+
+Read the review without Python 3
+
+The full restore above uses Python 3. If it is unavailable, the independent commands below recover just the self-contained reader from a trusted recent pair using macOS Terminal. The four printable guides are embedded in that reader. Run this only if you trust the snapshot and receipt. Do not use this to override a failed check. If you do not see the final verified path, stop and keep the original files. A successful check covers the ZIP receipt and reader bytes. It does not perform the full restore or rebuild.
+
+----- BEGIN READER -----
+(
+  set -eu
+  umask 077
+  cd "$HOME/Library/Application Support/BCS Studio Backups/breakthrough-risk-2026-12-24"
+  archive="$(find . -maxdepth 1 -type f -name '20*T*Z.zip' -print | LC_ALL=C sort | tail -n 1)"
+  test -n "$archive"
+  receipt="${archive%.zip}.sha256"
+  test -f "$receipt" && test ! -L "$receipt" || exit 1
+  actual="$(shasum -a 256 "${archive#./}")"
+  test -n "$actual" && test "$actual" = "$(cat "$receipt")" || exit 1
+  output="$(mktemp -d "$HOME/Desktop/BCS-Reader.XXXXXX")"
+  unzip -p "$archive" BACKUP-SHA256 > "$output/manifest"
+  unzip -p "$archive" Review.html > "$output/reader.part"
+  cd "$output"
+  test -s reader.part
+  expected="$(grep -E '^[0-9a-f]{64}  Review[.]html$' manifest)"
+  digest="$(shasum -a 256 reader.part)"
+  test "$expected" = "${digest%% *}  Review.html"
+  mv reader.part Review.html
+  printf 'Verified reader at %s\n' "$output/Review.html"
+)
+----- END READER -----

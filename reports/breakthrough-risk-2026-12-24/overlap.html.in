@@ -1,0 +1,11 @@
+<div id="overlap" role="group" aria-labelledby="overlap-title">
+<div class="eyebrow">Possible arrangements · 24 agencies</div>
+<h3 id="overlap-title">Keep the two totals fixed</h3>
+<div class="over-facts">11 cited missing prices &nbsp; · &nbsp; 16 cited early supplier development</div>
+<label for="over-slider">Agencies reporting both <output for="over-slider" id="over-count">3</output></label>
+<input id="over-slider" type="range" min="3" max="11" step="1" value="3" aria-describedby="over-note">
+<div class="over-ends"><span>3 · Least overlap</span><span>11 · Most overlap</span></div>
+<div id="over-tiles" aria-hidden="true"></div>
+<div id="over-text" role="status" aria-atomic="true"></div>
+<div id="over-note">Each square represents one agency in a possible arrangement. Move the slider to change how often the two concerns coincide. No square identifies a particular agency.</div>
+</div>

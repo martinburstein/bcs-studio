@@ -1,0 +1,194 @@
+{
+  "Decision-sheet.pdf": [
+    {
+      "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+      "label": "NIST statement"
+    },
+    {
+      "url": "https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats",
+      "label": "Canadian Cyber Centre advisory"
+    },
+    {
+      "url": "https://www.census.gov/about/history/census-records-family-history/census-records/72-year-rule.html",
+      "label": "US Census Bureau / 72-year rule"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/pdfs/uksi_20170752_en.pdf#page=55",
+      "label": "UK payment rules / 2017 text, reg. 75"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1980994/000143774925024228/bit20250731_424b3.htm",
+      "label": "IBIT / Prospectus"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1980994/000143774926035539/ibit20260930_10q.htm",
+      "label": "Q3 2026 filing"
+    },
+    {
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html",
+      "label": "Federal Reserve / 2023 banking episode"
+    },
+    {
+      "url": "https://www.sec.gov/newsroom/speeches-statements/gensler-x-account",
+      "label": "SEC / False announcement in 2024"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2024/03/never-move-your-money-protect-it-thats-scam",
+      "label": "FTC / Money transfer scams"
+    }
+  ],
+  "Household-guide.pdf": [
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2024/03/never-move-your-money-protect-it-thats-scam",
+      "label": "FTC / Unexpected instructions"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+      "label": "FTC / If you already paid"
+    },
+    {
+      "url": "https://www.ada.gov/resources/effective-communication/",
+      "label": "ADA / Relay calls"
+    },
+    {
+      "url": "https://help.venmo.com/cs/articles/my-outgoing-payment-is-pending-vhel276",
+      "label": "Venmo / Pending payments"
+    },
+    {
+      "url": "https://www.wellsfargo.com/help/online-banking/zelle-faqs/",
+      "label": "Wells Fargo / Zelle"
+    },
+    {
+      "url": "https://www.frbservices.org/financial-services/fedwire-funds-service/fedwire-funds-service-business-continuity-guide/",
+      "label": "Federal Reserve / Bank guidance"
+    },
+    {
+      "url": "https://www.federalreserve.gov/frrs/regulations/section-10056-liability-of-consumer-for-unauthorized-transfers.htm",
+      "label": "Regulation E / Lost cards"
+    },
+    {
+      "url": "https://www.federalreserve.gov/frrs/regulations/section-100511-procedures-for-resolving-errors.htm",
+      "label": "Regulation E / Reporting errors"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/",
+      "label": "CFPB / Payment apps"
+    },
+    {
+      "url": "https://www.federalreserve.gov/frrs/regulations/section-102613-billing-error-resolution.htm",
+      "label": "Regulation Z / Written billing disputes"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-freeze-or-security-freeze-on-my-credit-report-en-1341/",
+      "label": "CFPB / Credit freezes"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/what-know-about-medical-identity-theft",
+      "label": "FTC / Medical identity theft"
+    }
+  ],
+  "Verification-calendar.pdf": [
+    {
+      "url": "https://blog.cloudflare.com/pq-your-domain",
+      "label": "15 January · Cloudflare"
+    },
+    {
+      "url": "https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates",
+      "label": "19 January · Coinbase"
+    },
+    {
+      "url": "https://www.binance.com/en/blog/security/768346706624897972",
+      "label": "31 January · Binance.com"
+    },
+    {
+      "url": "https://solana.com/news/solana-accelerates-post-quantum-roadmap-to-february-including-consensus",
+      "label": "February · Solana"
+    },
+    {
+      "url": "https://letsencrypt.org/2026/10/07/64-day-certs.html",
+      "label": "10 February · Let’s Encrypt"
+    },
+    {
+      "url": "https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md",
+      "label": "23 February · Microsoft"
+    },
+    {
+      "url": "https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates",
+      "label": "End of February · Coinbase"
+    },
+    {
+      "url": "https://knowledge.digicert.com/general-information/99-day-validity-public-tls-certificates-2027",
+      "label": "1 March · DigiCert"
+    },
+    {
+      "url": "https://knowledge.digicert.com/alerts/domain-validation-reuse-changes-2027",
+      "label": "1 March · Reuse"
+    },
+    {
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "label": "15 March · Chrome"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-post-quantum-cryptography",
+      "label": "15 March · Edge"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
+      "label": "During March · AWS"
+    },
+    {
+      "url": "https://www.circle.com/blog/circles-post-quantum-readiness-targets",
+      "label": "31 March · Circle"
+    },
+    {
+      "url": "https://www.bitgo.com/press/bitgo-publishes-post-quantum-security-roadmap-and-sets-2027-milestones/",
+      "label": "First quarter · BitGo"
+    },
+    {
+      "url": "https://www.bitgo.com/resources/blog/bitgo-quantum-readiness-a-dated-roadmap-starting-with-over-115-000-btc-already-migrated/",
+      "label": "By the end of June · BitGo"
+    },
+    {
+      "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+      "label": "First half of 2027 · Meta"
+    },
+    {
+      "url": "https://cabforum.org/working-groups/server/baseline-requirements/requirements/",
+      "label": "CA/Browser Forum / §6.3.2"
+    }
+  ],
+  "Custody-worksheet.pdf": [
+    {
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0",
+      "label": "SEC / Types of custody"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1980994/000143774925024228/bit20250731_424b3.htm",
+      "label": "IBIT / Who can redeem shares"
+    },
+    {
+      "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20250930-updated-guidance-custodial-structures",
+      "label": "New York DFS / Custody records"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-2",
+      "label": "SEC / Reporting brokerage errors"
+    },
+    {
+      "url": "https://help.coinbase.com/en/coinbase/other-topics/account-protection/disclosures",
+      "label": "Coinbase / Limited warranty"
+    },
+    {
+      "url": "https://www.ic3.gov/home/faq",
+      "label": "FBI / Saved complaint"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2025/294/oj/eng",
+      "label": "EU / 2025/294, Articles 4 and 6"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2024/03/never-move-your-money-protect-it-thats-scam",
+      "label": "FTC / Fraud warnings"
+    }
+  ]
+}

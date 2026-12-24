@@ -1,8 +1,8 @@
 {
-  "edition": "2026-11-14-public-1",
+  "edition": "2026-12-24-public-1",
   "repository": "martinburstein/bcs-studio",
-  "researchAsOf": "2026-11-14",
-  "source": "Selected internally reviewed research from the private lab; private history and personal portfolio chapters excluded.",
+  "researchAsOf": "2026-12-24",
+  "source": "Approved Studio release from a verified private checkpoint. November research and evidence are preserved.",
   "documents": {
     "ai-crypto-fragility": {
       "pages": 22,
@@ -21,6 +21,30 @@
       "sha256": "b6ac56e92adca7be9aa4fa55aa8949c73be10bd20b5ec2f95371ea305db75fb4",
       "sourceMarkdownSha256": "fa23550b11a5da6f60dd39c0246c9c7c46080b0ddd10644d83a29de583ce372b",
       "allPagesVisuallyReviewed": true
+    },
+    "custody-worksheet": {
+      "path": "reports/breakthrough-risk-2026-12-24/Custody-worksheet.pdf",
+      "pages": 1,
+      "sha256": "9641514dd547f4550cea190af9a03fb6c108e5d9cd1faef6f8c701237db667da",
+      "allPagesVisuallyReviewed": true
+    },
+    "decision-sheet": {
+      "path": "reports/breakthrough-risk-2026-12-24/Decision-sheet.pdf",
+      "pages": 1,
+      "sha256": "76d281f9ed86b416d68e4d9f89e0ee6c6ecbec3588f4a2809dea6f1626ad8f80",
+      "allPagesVisuallyReviewed": true
+    },
+    "household-guide": {
+      "path": "reports/breakthrough-risk-2026-12-24/Household-guide.pdf",
+      "pages": 1,
+      "sha256": "f56359e43af437dede75d2ba229215702ea42da93ab4a07cde09a40cd9550a75",
+      "allPagesVisuallyReviewed": true
+    },
+    "verification-calendar": {
+      "path": "reports/breakthrough-risk-2026-12-24/Verification-calendar.pdf",
+      "pages": 1,
+      "sha256": "f95dca010ad6c0a8942a3fe8f833a22ebf51642cf24e1e8ee436f163b8202f9a",
+      "allPagesVisuallyReviewed": true
     }
   },
   "files": [
@@ -31,23 +55,23 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 1081,
-      "sha256": "2d838d01725494fbf9a502b53568a763cf2b9129ad39b369e6b3f81528192c4d"
+      "bytes": 1089,
+      "sha256": "63e864871a4ecf3a9e1d4bc0d40634b70d8cbdca9d67d352ee4ea653168e29a9"
     },
     {
       "path": "CONTRIBUTING.md",
-      "bytes": 1226,
-      "sha256": "da4e43568a6d3082d41f25fb33818ccd04d3652c4a05f5b780fdfc6a7dce20d2"
+      "bytes": 1235,
+      "sha256": "13c86290293695828b0b6fc131827d8bac3c0449c52a88e4dc3f1edc4ee7ac2d"
     },
     {
       "path": "README.md",
-      "bytes": 2557,
-      "sha256": "36e1ac0eb88681dbc9ed2e0914a7a60afd5dedae6f16dfc8a45223a0927cb1a8"
+      "bytes": 3656,
+      "sha256": "d9035069b9557372683103c2993bd597510d5541734106f6328c124cf05121f4"
     },
     {
       "path": "REPOSITORIES.json",
-      "bytes": 728,
-      "sha256": "53daf3709c95e7c97c0c884eaf38297416f0b1f6adc272d7b744cd4ddfb9b05f"
+      "bytes": 724,
+      "sha256": "c4d89ce26c66fb799ab6ec4a46425b450b446f5e397a3b860e44482efd9cae3a"
     },
     {
       "path": "evidence/blue-book-sources.json",
@@ -80,6 +104,11 @@
       "sha256": "b6ac56e92adca7be9aa4fa55aa8949c73be10bd20b5ec2f95371ea305db75fb4"
     },
     {
+      "path": "publication/breakthrough-risk-2026-12-24.json",
+      "bytes": 17183,
+      "sha256": "d29a1de8e718c8eedd767845a311905959519edefaec6dad52e5aa88680d40a9"
+    },
+    {
       "path": "publication/qa.json",
       "bytes": 2879,
       "sha256": "6bd8f27ff5dced5acd75bbf6419ab458cfe8ab8ff4c10715336911ff616fc4be"
@@ -98,6 +127,441 @@
       "path": "reports/blue-book.md",
       "bytes": 20124,
       "sha256": "fa23550b11a5da6f60dd39c0246c9c7c46080b0ddd10644d83a29de583ce372b"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/Briefing.md",
+      "bytes": 10376,
+      "sha256": "3e64dc9bdd801e8ea746dd0502fab2cd40704a3925b13dd2a698c5f2b86f09dc"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/Custody-worksheet.pdf",
+      "bytes": 135954,
+      "sha256": "9641514dd547f4550cea190af9a03fb6c108e5d9cd1faef6f8c701237db667da"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/Decision-sheet.pdf",
+      "bytes": 137233,
+      "sha256": "76d281f9ed86b416d68e4d9f89e0ee6c6ecbec3588f4a2809dea6f1626ad8f80"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/Household-guide.pdf",
+      "bytes": 136605,
+      "sha256": "f56359e43af437dede75d2ba229215702ea42da93ab4a07cde09a40cd9550a75"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/README.md",
+      "bytes": 17741,
+      "sha256": "1dd9d58583b5db60c9ceba815509282ae47896ae1827f3c9d61d7cebd88eac30"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/RECOVERY.txt",
+      "bytes": 3622,
+      "sha256": "f5f99df4bc673ec75bcaf9920e18fb88c33a4803fa3ec7cd0b9d2f642d2ff29f"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/Review.html",
+      "bytes": 2052889,
+      "sha256": "20f5f7bfe1a1dc4e813a164cfb258d6c3dfee8aef181fa698608bb930b0f36b7"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/SESSION.md",
+      "bytes": 3670,
+      "sha256": "7a1daf0bfc64cb4250fbf1d84c40b9f5158c230efa0c9c5d92a2c7f3bf52e632"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/Verification-calendar.pdf",
+      "bytes": 139258,
+      "sha256": "f95dca010ad6c0a8942a3fe8f833a22ebf51642cf24e1e8ee436f163b8202f9a"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/build.cjs",
+      "bytes": 13066,
+      "sha256": "2ceb86a91d4dfdc01e47f27975ba5394cfc25fd1181a390b11d551a3a4255674"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/catalogue.css",
+      "bytes": 2334,
+      "sha256": "923f2909cceab5558b117fb509cc29f243f146fc8c4c354c92d6a29a4e5e0cf1"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/catalogue.html.in",
+      "bytes": 945,
+      "sha256": "531959bb2bade39cb42c8322a065823865825bc939fc543cf23575d7c9b5976c"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/catalogue.js",
+      "bytes": 5103,
+      "sha256": "7607115452e6beda683473efc24c013d3681b42ebb665504aee4679f822c7cca"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/check-backup.py",
+      "bytes": 2947,
+      "sha256": "80325a354862dcb0c0a7e5d1b959f1aa0cd31a7819d699724cb6975a71abf281"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/check-evidence.cjs",
+      "bytes": 51320,
+      "sha256": "10a5ff62b73683bdda7611ca386d26a03b85e927ad4e4f5766e2f63446d6346e"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/check-instructions.py",
+      "bytes": 2978,
+      "sha256": "e3e9f1ee037adc9abb8ba24640a0ecbcbbf010938328338ecd12875458ada962"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/check-liquidity.cjs",
+      "bytes": 2282,
+      "sha256": "4b38d96adf5c8e4dce2baccd358b60655641161ea42cb984fe70ce846da2eec2"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/check-panels.py",
+      "bytes": 2930,
+      "sha256": "a5f12ba3cc323710b9af68d91a85800fadc0f77975680e66b8e6852a2b5661aa"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/check-recovery.cjs",
+      "bytes": 4017,
+      "sha256": "2739a8409b0b2417f3542ad5a29c9c135c6e5e59b828ebb056c76d9b44b36753"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/check-timing.cjs",
+      "bytes": 1597,
+      "sha256": "8665a004ce7677d74c2600ead1197a2b8669d57cf7d6294e204d8d0fe33f9d19"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/check-transition.cjs",
+      "bytes": 896,
+      "sha256": "079ff4a46d9033866453f2d78c78777e15513bd623ac2be184200bafb52bff32"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/checkpoint.py",
+      "bytes": 2512,
+      "sha256": "3fa6309993886bea288908a1ec6eeefeb567cf9f6d6ac9c3f49313f13c07c4bf"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/comparison.css",
+      "bytes": 1617,
+      "sha256": "3a877f30dde35fdaec7c20fba0d42f5b2edf71eed85dc44f16f6cc8edaf0b7ee"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/comparison.js",
+      "bytes": 3244,
+      "sha256": "de2d1b65db2195867026a4a6bcb10bfafd3c33966096f6992cf1f5fca100c6ef"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/decision-sheet.py",
+      "bytes": 25449,
+      "sha256": "7c449eec2726a61d9a8d8df70f60809bdb0885d9a5b1b76f1205fef496f4c2a0"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/access.md",
+      "bytes": 33062,
+      "sha256": "6d4351d483444ba8676e62c67924fae8cb15e5c3a8f1add1d0b4e45e41eae474"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/approval.md",
+      "bytes": 28885,
+      "sha256": "7821fe95f54f803e55dfb6a9616a9112be6db56f05aa94af3e488808f4bb05d5"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/categories.json",
+      "bytes": 1522,
+      "sha256": "4851b343cbb9b725a34eb12949449bbd90370404224af0c8668866c71bd52029"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/claims.md",
+      "bytes": 58385,
+      "sha256": "6a069c6e755e6f260bc507fde20423df06224e2b812e3e8a0538e5bc5e69ddd4"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/confirmation.md",
+      "bytes": 15813,
+      "sha256": "7a2e78947c363c9920ed528d4684772c0086c57b37588f7f042736a838caed51"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/contagion.md",
+      "bytes": 46707,
+      "sha256": "fc89480a33ed3faded1ecafcf258d2c626fad2674360ca5ed93811354556e7da"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/decisions.md",
+      "bytes": 15392,
+      "sha256": "5a23177710b9fc6f69c172743a3ff23d052532d2500e35639070efb821de3cb8"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/first-pass.md",
+      "bytes": 66770,
+      "sha256": "ff9e010010fa9b3696a51643f20c1a79571e9168db1be73098ebe8af8b142a8b"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/forecast-check.md",
+      "bytes": 12641,
+      "sha256": "dbf960ae32d60a267e4d0e335dfdf7ce31b8c6e0736d9028e2ad7c4a1f3d264b"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/guide-index.json",
+      "bytes": 7619,
+      "sha256": "fef1485972f21683901af89511cfcb033d10f45d853528349fe2b22368c05b7c"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/harm.md",
+      "bytes": 25161,
+      "sha256": "daae96889193719e6303ffe9bf69ea0de010692faae95281e560a8db5b9686e8"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/incidents.md",
+      "bytes": 9913,
+      "sha256": "34d25ce17d7ec60c310055f36abdfd84b363367ef091eb28d9a258790903c819"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/lifetimes.md",
+      "bytes": 36358,
+      "sha256": "13c0b2d49c191ea313a8a326d106137c1ede287604f3ce3c64bf6f5c073fbb47"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/market-access.md",
+      "bytes": 47209,
+      "sha256": "4348b43a9b4b6bc4f4cd3a6a92692bdbe1d1c1459fc3edd78066bd0c40068b4d"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/readiness.md",
+      "bytes": 54045,
+      "sha256": "64481585d39e938d52e6fc07d6ee56db3cf6c669f62e451d4d1e0e3ca531f121"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/recoveries.md",
+      "bytes": 16620,
+      "sha256": "a7ca336853c502b79f3bf145ef065d010279bf6b010a13ee562b91bdfb03c61a"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/recovery.md",
+      "bytes": 40212,
+      "sha256": "8d854ba9bc1bdd563824d5b50b8724c09d5bdc5c3bfe257f65ecc873fe834d8b"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/reporting.md",
+      "bytes": 29208,
+      "sha256": "25f9e567f71588840041521813d4643db8bdd9f1f34094352dddbc3f09e4f8ec"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/reserves.md",
+      "bytes": 12158,
+      "sha256": "1f8b0edd0d426acb54700dc9d2b81da357ae18e65fe93a8aa67d9db9511e5082"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/scope.md",
+      "bytes": 5437,
+      "sha256": "7ab81f40f1a3559f0ab2426d09176f6ff16a0248ddb14493e0a8627bdf0b745a"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/sources.json",
+      "bytes": 244169,
+      "sha256": "c3001301191a4db5d2bb8d8a1df46df1f1b3980d3ce9a8b807b679bfb91fbd7d"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/timing-and-coverage.md",
+      "bytes": 25958,
+      "sha256": "c357e31f0a16e30e5dd974c0c9db50516708a3108d1a98144c82c02f31ccca63"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/warnings.md",
+      "bytes": 20692,
+      "sha256": "4ec576a0a62323c5f0e11e10bd0a4b3ac05176113c294ffcb818dcfdf3cc8750"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/evidence/watchlist.md",
+      "bytes": 50681,
+      "sha256": "36039b23f31c957dcf5ff0582f9dc4f51b1412d636667fa7da52032861afd0bd"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/forecast.css",
+      "bytes": 1638,
+      "sha256": "53152e94edf7c00503d6d6f80847bf3be74b6797678dd598bdd0846e93bed800"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/forecast.js",
+      "bytes": 2700,
+      "sha256": "bf8a0a7de1c4151e93076f977543295727863d35dce7693292f416f0b6668065"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/layout.html.in",
+      "bytes": 32650,
+      "sha256": "3ac8a4d956327d4ddee08becb428cb41b5bfa843d831e69aa21b0ec68dd163c3"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/liquidity-ui.js",
+      "bytes": 1908,
+      "sha256": "21708caf6a57514beb6e7813cfc8e8e7b87190bc412d0c37078e0a7d9f1ba8fc"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/liquidity.css",
+      "bytes": 1671,
+      "sha256": "862513c94cd1b8c34f3426d9b79cf5f0c911707a73aefd4956b090b1898ea523"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/liquidity.html.in",
+      "bytes": 1927,
+      "sha256": "d08a6db27be8fdb61b5a7e096ad283e41d25c21f9e0521386c9edd7bbe169312"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/liquidity.js",
+      "bytes": 821,
+      "sha256": "6edc557b9612fb9ba738b7ac2b9934ccbdee46ba5dbbd5eafdbee919f8dfeb17"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/mix.css",
+      "bytes": 1070,
+      "sha256": "6bb2b8e05b38feff5e0192dcb57423de153739f773eb93998f0247c91aeb3593"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/mix.js",
+      "bytes": 2324,
+      "sha256": "ee8a2765658f973596bca132b718dc917060cbb2c91568bcc3610e92d27b59a6"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/order.css",
+      "bytes": 1210,
+      "sha256": "329b7df996d7b6ac96fc4a1a3049fefb47fb4b434d0fa186e0e7d62bb52a4b13"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/order.js",
+      "bytes": 2156,
+      "sha256": "462dd0da7a56614eab555755e384bc4cc0bb7f10dd39bfd9f3974c50b2ef1679"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/overlap.css",
+      "bytes": 1512,
+      "sha256": "b404e8558577dbfbf7ce52041e51c4cca18b7e781663aa62038d91e25b18a798"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/overlap.html.in",
+      "bytes": 900,
+      "sha256": "2b8debd452a64ae309c024a705d8753f0a8b39c2c10bf4f0f4c9a52532d26c59"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/overlap.js",
+      "bytes": 1147,
+      "sha256": "8cc184e28df7b2b1cf3259ccee896838db53f760d77e3c484774b6405c06b1bd"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/privacy-scale.css",
+      "bytes": 807,
+      "sha256": "50bf843e3ba471b8be51cbabdc94c0ed2c76878279bdd2d8781cfeb5b1e67d31"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/privacy-scale.js",
+      "bytes": 2579,
+      "sha256": "29d438e632c4e6600d9e078adcb28d4df85f332d287c98753859966a51af3deb"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/publication.css",
+      "bytes": 1758,
+      "sha256": "d80a7c216e12e2c386eba3d7a44cfc314c82b9618f9f5c1cc2049ee6877809dc"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/publication.js",
+      "bytes": 3470,
+      "sha256": "8d7ce63cc0ad93f00dbb47661fb26b52c7d119861755c838f83c6a478dc9d3ba"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/recovery-ui.js",
+      "bytes": 4267,
+      "sha256": "eb18bbf1b7ea43c8f287f8f33222592ad01a30fedeb22b658a493e45fd95c1e2"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/recovery.css",
+      "bytes": 1903,
+      "sha256": "f61361721a4787935e110165fab2da02c67b1f0945d52fb81752f3ec6205148a"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/recovery.html.in",
+      "bytes": 1690,
+      "sha256": "793744e13830dc32c16a2f1dfc1f45babbe56cb7ec663272c58e91ffaee61fc1"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/recovery.js",
+      "bytes": 2104,
+      "sha256": "67f1fa410afe69c98f4dc454430b79666064be3079c2f13c8be8abe08fd7f34b"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/renewal.css",
+      "bytes": 1906,
+      "sha256": "17f7276f21f189fd3c1ae6cf15c835372f3d6c69cb5fa4af13455cc83ab0b675"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/renewal.js",
+      "bytes": 3849,
+      "sha256": "e029457e44e0b0cef57d1500c3d7cbbb8fe0e391ea0c7fb26c2610aaf7d50e6f"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/research-search.css",
+      "bytes": 3336,
+      "sha256": "fee8af441129c5accd741f584b05dec3c4bdd2d34eca508736f09f3fc112c7b7"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/research-search.js",
+      "bytes": 4466,
+      "sha256": "d8a510812248d0b105cc106b56dbf37e81c0332b45b170dfff4fb42505102040"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/restore.py",
+      "bytes": 3609,
+      "sha256": "e91372a7fcd0d4a782bbdeef8692b30179b8d40f183ded17136353163cc4fa9d"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/scenarios.js",
+      "bytes": 13877,
+      "sha256": "b7959e7daad2d0a07a570d3a91d1cc8a075611db0e2f58d5f0b83b3db35f71b2"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/timeline.html.in",
+      "bytes": 1389,
+      "sha256": "235984c50bca6381d8b795ff65c65e391a7e048ad0cb6237377f0528b7699236"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/timing-ui.js",
+      "bytes": 3071,
+      "sha256": "bdf621940959a30c196d22f2267ee4943e34d15bcec05e6720fa44d479982ff6"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/timing.css",
+      "bytes": 1595,
+      "sha256": "65d7ba9971a833684fc238459cb8daa223ea2a32deab0037bc2550ca92f8ac7c"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/timing.js",
+      "bytes": 767,
+      "sha256": "5473114903d8d1e708303722b4993251757ba9fefc794eaf3f322271e77cbf0f"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/transition-days.js",
+      "bytes": 543,
+      "sha256": "58ba0dd65e317772d0fc140fa0d213b0f5993aa7588854e30d5b10f2a72ab854"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/transition-ui.js",
+      "bytes": 4418,
+      "sha256": "932539e5eadedaf33c037029c4027433cdec569a3a3c868f8686d300e43cc7d9"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/transition.css",
+      "bytes": 2327,
+      "sha256": "1267a324f3cf72ef2d0faa6c6e0aee790eff0f93a02bd23cbbadb3990957ef41"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/updates.css",
+      "bytes": 950,
+      "sha256": "6c4f4bdf9109b292c02b08181ebf8d5efa4a30b7cb647a6d83749e6b24f2661d"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/updates.js",
+      "bytes": 2056,
+      "sha256": "2fa5552295af90812eb6dbfd628f7e54cc79ecffdcb3a866272646a30b0eba09"
+    },
+    {
+      "path": "reports/breakthrough-risk-2026-12-24/verify.cjs",
+      "bytes": 64345,
+      "sha256": "64dd084348e8f456c1e06c83610ccc11433325958c1a452d98ad99bf91fd74fe"
     },
     {
       "path": "reproducibility/README.md",
@@ -130,5 +594,11 @@
       "sha256": "e42db44dcd4bda274a0a6bb20cb7a66cc66d1f94e1638ce4b828e7ca54185dae"
     }
   ],
-  "routingRevision": "bcs-lab-studio-2026-11-14"
+  "routingRevision": "studio-only-2026-12-24",
+  "previousEdition": {
+    "edition": "2026-11-14-public-1",
+    "commit": "b3fba93efc8c14e5ccae2af8866b4f4029fb5682",
+    "manifest": "https://github.com/martinburstein/bcs-studio/blob/b3fba93efc8c14e5ccae2af8866b4f4029fb5682/publication/manifest.json"
+  },
+  "releaseManifest": "publication/breakthrough-risk-2026-12-24.json"
 }

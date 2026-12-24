@@ -1,0 +1,13 @@
+#mix{padding:22px 24px;border-radius:10px;background:var(--tile);margin:22px 0;font-variant-numeric:tabular-nums}
+#mix label,.mx-row>div:first-child{display:flex;gap:4px 14px;align-items:baseline;justify-content:space-between;flex-wrap:wrap;margin:0;font-family:inherit;font-size:17px;line-height:1.35}
+#mix label,#mix output,.mx-row b{font-weight:600}
+#mix-app{margin:4px 0;height:36px}#mix-app:focus-visible{outline:3px solid var(--orange);outline-offset:1px}
+.mx-picks{display:flex;gap:6px;flex-wrap:wrap}.mx-picks button{padding:8px 13px}
+#mix-fixed,.mx-count{font-size:14px;line-height:1.35;color:var(--muted)}
+#mix-fixed{margin:12px 0}.mx-row{margin:16px 0}
+.mx-bar{overflow:hidden;background:#34434a;height:12px;margin:5px 0 4px;border-radius:3px}
+.mx-bar i{display:block;background:var(--link);height:100%}
+.mx-row+.mx-row+.mx-row .mx-bar i{background:var(--orange)}
+.mx-result{margin-top:18px;line-height:1.4;font-weight:600}
+@media(max-width:600px){#mix{padding:16px}.mx-picks button{font-size:13px;padding:8px;flex:1 1 auto}}
+@media print{#mix{display:none}}

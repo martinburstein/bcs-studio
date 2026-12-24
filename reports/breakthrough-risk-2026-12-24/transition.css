@@ -1,0 +1,30 @@
+#handover{background:var(--tile);border-radius:10px;padding:22px 24px;margin:20px 0 26px;font-size:16px;line-height:1.45;font-variant-numeric:tabular-nums}
+.hd-title{font-size:21px;line-height:1.2;font-weight:630}
+.hd-note,.hd-range,.hd-key,.hd-marks{font-size:14px;color:var(--muted)}
+.hd-note{margin-top:6px}
+.hd-picks,.hd-key{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.hd-picks{margin:16px 0}
+.hd-picks button{padding:9px 11px}
+.hd-input{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hd-input fieldset{margin:0;border:1px solid var(--line);border-radius:8px;padding:7px 12px 10px;min-width:0}
+.hd-input legend{font-size:16px;font-weight:600;padding:0 6px;margin-left:-6px}
+#handover label{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:400;line-height:1.35;margin:0 0 8px;font-size:14px;color:var(--base)}
+#handover select{padding:6px 9px;min-width:91px;width:auto;min-height:36px;background-color:#151c1f}
+.hd-lanes{margin-top:20px}
+.hd-lane{display:grid;grid-template-columns:180px 1fr;align-items:center;font-size:15px;margin-top:7px}
+.hd-days{display:grid;grid-template-columns:repeat(30,1fr);gap:2px}
+.hd-days i,.hd-key span:before{display:block;height:14px;background:var(--link);border-radius:2px}
+.hd-key{gap:6px 15px;margin:7px 0 16px}
+.hd-key span{display:flex;align-items:center;gap:5px}
+.hd-key span:before{content:'';width:11px;height:11px}
+.hd-days i.hd-dual,.hd-key span:nth-child(2):before{background:repeating-linear-gradient(-45deg,#e1f6f0 0 3px,#458b85 3px 5px)}
+.hd-days i.hd-off,.hd-key span:nth-child(3):before{background:#ec9470}
+.hd-marks{display:grid;grid-template-columns:repeat(3,1fr);margin:3px 0 0 180px;position:relative;font-size:12px}
+.hd-marks span:first-child{position:absolute;left:0}
+.hd-marks span{text-align:right}
+.hd-summary{border-top:1px solid var(--line);padding-top:13px}
+.hd-summary>div{margin-top:6px}
+.hd-summary>div:last-child{color:var(--muted);font-size:15px}
+@media(max-width:850px){.hd-input{grid-template-columns:1fr}.hd-lane{display:block}.hd-marks{margin-left:0}.hd-days{margin-top:4px}}
+@media(max-width:520px){#handover{padding:16px 11px}.hd-days{gap:1px}.hd-picks button{font-size:13px;padding:9px}.hd-input fieldset{padding:7px 9px}.hd-key{gap:5px 10px;font-size:13px}}
+@media print{#handover{display:none}}

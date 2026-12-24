@@ -5,7 +5,7 @@
     "repository": "martinburstein/bcs-lab",
     "url": "https://github.com/martinburstein/bcs-lab",
     "visibility": "private",
-    "purpose": "Research, drafts, experiments, source evidence, personal context and complete history."
+    "purpose": "Historical archive only. Preserve earlier research and branches unchanged."
   },
   "publicStudio": {
     "repository": "martinburstein/bcs-studio",
@@ -13,5 +13,5 @@
     "visibility": "public",
     "purpose": "Curated reports, public references and reproducible publication packages."
   },
-  "workflow": "Work in the private lab. Publish an allowlisted, reviewed export through a separate studio checkout. Never push private history to the studio."
+  "workflow": "Conduct new research in the private Studio workspace. Leave Lab archived. Publish only approved, filtered editions through a separate Studio checkout."
 }
