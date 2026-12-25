@@ -1,0 +1,1234 @@
+{
+  "H1": {
+    "states": [
+      {
+        "claim": "no",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": true
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": true
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": true
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": true
+      }
+    ],
+    "week": false,
+    "loss": "open",
+    "lossnote": "No customer-level trade or recovery record establishes a remaining balance. A price reversal alone cannot do that.",
+    "title": "The approval that came later",
+    "note": "The chair and the agency speak for the same regulator. The market report adds a price observation. Approval the following day concerns a different event.",
+    "kind": "History",
+    "clock": "2024-01-09 21:11",
+    "anchor": "Start at the reported minute of the original post. The January 12 chronology reconstructs the public posts only. The January 10 date-only decision enters after that Eastern day ends.",
+    "family": "",
+    "refs": [
+      [
+        "sec0"
+      ],
+      [
+        "sec0"
+      ],
+      [
+        "sec0"
+      ],
+      [
+        "sec2"
+      ],
+      [
+        "sec3"
+      ],
+      [
+        "sec0"
+      ]
+    ]
+  },
+  "H2": {
+    "states": [
+      {
+        "claim": "open",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "open",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": true
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": true
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": true
+      }
+    ],
+    "week": false,
+    "loss": "open",
+    "lossnote": "No file of individual trades, customer balances or compensation appears here.",
+    "title": "The payment partnership",
+    "note": "The distributor can withdraw a release without knowing what the retailer agreed to. Keep the claim open until the attributed denial. Multiple syndicated pages represent one release.",
+    "kind": "History",
+    "clock": "2021-09-13 13:30",
+    "anchor": "The initial wire time is reconstructed from reporting. The withdrawal was timestamped. A same-day article with no explicit timezone is held to the next New York midnight. The retailer page carries a September 14 heading.",
+    "family": "",
+    "refs": [
+      [
+        "wal3",
+        "wal1"
+      ],
+      [
+        "wal2"
+      ],
+      [
+        "wal1"
+      ],
+      [
+        "wal0"
+      ]
+    ]
+  },
+  "H3": {
+    "states": [
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 1,
+        "firms": [
+          "SVB"
+        ],
+        "services": [
+          "SVB"
+        ],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 1,
+        "firms": [
+          "SVB"
+        ],
+        "services": [
+          "SVB"
+        ],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 1,
+        "firms": [
+          "SVB"
+        ],
+        "services": [
+          "SVB"
+        ],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 2,
+        "firms": [
+          "SVB",
+          "Signature"
+        ],
+        "services": [
+          "SVB"
+        ],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 2,
+        "firms": [
+          "SVB",
+          "Signature"
+        ],
+        "services": [
+          "SVB"
+        ],
+        "price": false
+      }
+    ],
+    "week": true,
+    "loss": "open",
+    "lossnote": "Deposit protection and an acquisition establish no final payment record for every holder of the reserve-backed token. Equity and creditor outcomes are separate.",
+    "title": "The bank and the reserve",
+    "note": "The institution named in the reserve disclosure is the bank already in receivership. Exposure does not add a second distressed group. The second bank appears in the joint government statement. No direction of contagion is established.",
+    "kind": "History",
+    "clock": "2023-03-11 04:12",
+    "anchor": "Begin at the updated article, 23:12 EST on March 10. The California notice enters after the local day. The March 12 decision uses EDT. The later acquisition enters after March 27 in North Carolina.",
+    "family": "",
+    "refs": [
+      [
+        "svb1"
+      ],
+      [
+        "svb0"
+      ],
+      [
+        "svb2"
+      ],
+      [
+        "svb3"
+      ],
+      [
+        "svbc2"
+      ]
+    ]
+  },
+  "H4": {
+    "states": [
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 1,
+        "firms": [
+          "CS"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 1,
+        "firms": [
+          "CS"
+        ],
+        "services": [],
+        "price": false
+      }
+    ],
+    "week": false,
+    "loss": "open",
+    "lossnote": "The regulator announced a write-down of about CHF 16 billion in AT1 debt. This is a specific loss decision. These documents do not measure the holders’ ultimate net recoveries or settle later disputes.",
+    "title": "A rescue with one distressed target",
+    "note": "A statement about regulatory requirements at one instant does not guarantee durable funding. Intent to borrow is weaker than a rescue decision. Count the target once. Neither the buyer nor a lender becomes another distressed firm merely by participating.",
+    "kind": "History",
+    "clock": "2023-03-15 23:00",
+    "anchor": "Begin at midnight in Zurich after the March 15 statement. Admit subsequent date-only statements after the respective Zurich days end. The bank announcement follows its local dateline.",
+    "family": "",
+    "refs": [
+      [
+        "cs1"
+      ],
+      [
+        "cs2"
+      ],
+      [
+        "sw0"
+      ],
+      [
+        "sw13"
+      ]
+    ]
+  },
+  "H5": {
+    "states": [
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 2,
+        "firms": [
+          "Fannie",
+          "Freddie"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 2,
+        "firms": [
+          "Fannie",
+          "Freddie"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 2,
+        "firms": [
+          "Fannie",
+          "Freddie"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 2,
+        "firms": [
+          "Fannie",
+          "Freddie"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 2,
+        "firms": [
+          "Fannie",
+          "Freddie"
+        ],
+        "services": [],
+        "price": false
+      }
+    ],
+    "week": true,
+    "loss": "open",
+    "lossnote": "The financing terms and changes to control do not identify an unpaid customer amount or a final recovery.",
+    "title": "Two firms in a single announcement",
+    "note": "One document names two subjects of signed extraordinary support. Insisting on two news outlets would delay a warranted breadth call. The planned opening of business is compatible with extraordinary support.",
+    "kind": "History",
+    "clock": "2008-09-07 15:00",
+    "anchor": "Use the expiry of the Treasury fact sheet embargo as a reconstruction of release availability. It does not establish actual distribution. Hold the dated regulator statement until the next Eastern midnight.",
+    "family": "",
+    "refs": [
+      [
+        "ff16"
+      ],
+      [
+        "ff0"
+      ]
+    ]
+  },
+  "H6": {
+    "states": [
+      {
+        "claim": "open",
+        "access": true,
+        "n": 1,
+        "firms": [
+          "FTX"
+        ],
+        "services": [
+          "FTX"
+        ],
+        "price": false
+      },
+      {
+        "claim": "open",
+        "access": true,
+        "n": 1,
+        "firms": [
+          "FTX"
+        ],
+        "services": [
+          "FTX"
+        ],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 1,
+        "firms": [
+          "FTX"
+        ],
+        "services": [
+          "FTX"
+        ],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 2,
+        "firms": [
+          "BlockFi",
+          "FTX"
+        ],
+        "services": [
+          "BlockFi",
+          "FTX"
+        ],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 2,
+        "firms": [
+          "BlockFi",
+          "FTX"
+        ],
+        "services": [
+          "BlockFi",
+          "FTX"
+        ],
+        "price": false
+      }
+    ],
+    "week": true,
+    "loss": "open",
+    "lossnote": "Proceedings identify claims and liabilities. No dated settlement for the affected customers in this file establishes a remaining loss.",
+    "title": "The proposed buyer",
+    "note": "The withdrawal stop is evidence about the exchange. A potential buyer is not another distressed firm. A separate lender’s own restriction later establishes breadth. The withdrawal of a proposal comes after the 24-hour gate.",
+    "kind": "History",
+    "clock": "2022-11-08 18:12",
+    "anchor": "Start with the report of the staff message at 13:12 EST. Later articles with edit times use the edited edition. The CEO and reports of his staff message have a common source.",
+    "family": "",
+    "refs": [
+      [
+        "ftxa0"
+      ],
+      [
+        "ftxa5"
+      ],
+      [
+        "ftxlate0"
+      ],
+      [
+        "ftx0"
+      ],
+      [
+        "late11"
+      ],
+      [
+        "lateb3"
+      ]
+    ]
+  },
+  "H7": {
+    "states": [
+      {
+        "claim": "open",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "ANZ",
+          "CBA"
+        ],
+        "price": false
+      },
+      {
+        "claim": "open",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "ANZ",
+          "CBA"
+        ],
+        "price": false
+      },
+      {
+        "claim": "open",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "ANZ",
+          "CBA"
+        ],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "ANZ",
+          "CBA"
+        ],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "ANZ",
+          "CBA"
+        ],
+        "price": false
+      }
+    ],
+    "week": false,
+    "loss": "open",
+    "lossnote": "Service restoration at one bank gives no ledger of every delayed payment, fee or refund.",
+    "title": "Payment delays across banks",
+    "note": "The same report carries two distinct bank observations. A service problem can have broad reach without evidence of acute funding distress. The supplier’s filing addresses its own customers generally, not every transaction.",
+    "kind": "History",
+    "clock": "2024-07-19 22:46",
+    "anchor": "Begin at the first article’s last modification. Use the later edition of the second report. Admit the supplier’s July 22 filing after the US Pacific day.",
+    "family": "",
+    "refs": [
+      [
+        "cr3"
+      ],
+      [
+        "cr8"
+      ],
+      [
+        "cr12"
+      ]
+    ]
+  },
+  "H8": {
+    "states": [
+      {
+        "claim": "open",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Coinbase"
+        ],
+        "price": false
+      },
+      {
+        "claim": "open",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Coinbase"
+        ],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Coinbase"
+        ],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Coinbase"
+        ],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Coinbase"
+        ],
+        "price": false
+      }
+    ],
+    "week": false,
+    "loss": "open",
+    "lossnote": "No user-level reconciliation appears here. Neither an outage nor residual complaints prove an unrecovered monetary loss.",
+    "title": "Back online for whom?",
+    "note": "An announcement is evidence that the exchange reported recovery. The reported time of a public message differs from a status page time. Individual complaints may describe a narrower problem and are not an audited sample.",
+    "kind": "History",
+    "clock": "2024-05-14 04:19",
+    "anchor": "Use the reported 04:19 UTC announcement, distinct from a reported 04:15 onset. The recovery message is reconstructed at its public minute. Later newsroom copies enter at their edit time or after the dated reporting day in UTC.",
+    "family": "",
+    "refs": [
+      [
+        "cb23"
+      ],
+      [
+        "cb24"
+      ],
+      [
+        "cb24"
+      ],
+      [
+        "cb27"
+      ],
+      [
+        "cb23"
+      ]
+    ]
+  },
+  "F1": {
+    "states": [
+      {
+        "claim": "open",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": true
+      },
+      {
+        "claim": "open",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      }
+    ],
+    "week": false,
+    "loss": "clear",
+    "lossnote": "All 80 transfers and the three fees are reconciled. This says nothing about other customers or people who sold in a panic.",
+    "title": "False bulletin, precaution lifted",
+    "note": "An authentic bulletin would establish authorship only. The issue for customers is what their providers actually did. The other three files in this family start with identical evidence through one hour.",
+    "kind": "Fiction",
+    "clock": null,
+    "anchor": "Constructed exercise. Elapsed times, organizations and amounts are invented. No inference about technical feasibility or frequency is intended.",
+    "family": "Bulletin",
+    "refs": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "F2": {
+    "states": [
+      {
+        "claim": "open",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": true
+      },
+      {
+        "claim": "open",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 2,
+        "firms": [
+          "Harbor",
+          "Port"
+        ],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 2,
+        "firms": [
+          "Harbor",
+          "Port"
+        ],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 2,
+        "firms": [
+          "Harbor",
+          "Port"
+        ],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      }
+    ],
+    "week": true,
+    "loss": "gap",
+    "lossnote": "The 80 recipients are short $13,000 at day 30. The ledger leaves further recovery possible. Nothing proves the headline caused the credit decision.",
+    "title": "False bulletin, real shortfall",
+    "note": "An authentic bulletin would establish authorship only. The issue for customers is what their providers actually did. The other three files in this family start with identical evidence through one hour.",
+    "kind": "Fiction",
+    "clock": null,
+    "anchor": "Constructed exercise. Elapsed times, organizations and amounts are invented. No inference about technical feasibility or frequency is intended.",
+    "family": "Bulletin",
+    "refs": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "F3": {
+    "states": [
+      {
+        "claim": "open",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": true
+      },
+      {
+        "claim": "open",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      }
+    ],
+    "week": false,
+    "loss": "open",
+    "lossnote": "Three recipients are unverified. A zero queue at the intermediary cannot settle the remaining question.",
+    "title": "Real bulletin, incomplete receipts",
+    "note": "An authentic bulletin would establish authorship only. The issue for customers is what their providers actually did. The other three files in this family start with identical evidence through one hour.",
+    "kind": "Fiction",
+    "clock": null,
+    "anchor": "Constructed exercise. Elapsed times, organizations and amounts are invented. No inference about technical feasibility or frequency is intended.",
+    "family": "Bulletin",
+    "refs": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "F4": {
+    "states": [
+      {
+        "claim": "open",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": true
+      },
+      {
+        "claim": "open",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 2,
+        "firms": [
+          "Harbor",
+          "Port"
+        ],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 2,
+        "firms": [
+          "Harbor",
+          "Port"
+        ],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      },
+      {
+        "claim": "yes",
+        "access": true,
+        "n": 2,
+        "firms": [
+          "Harbor",
+          "Port"
+        ],
+        "services": [
+          "Port"
+        ],
+        "price": true
+      }
+    ],
+    "week": true,
+    "loss": "clear",
+    "lossnote": "Two groups needed help, yet the defined group of 80 was paid in full. The outcome for shareholders is a separate question.",
+    "title": "Real bulletin, rescued customers",
+    "note": "An authentic bulletin would establish authorship only. The issue for customers is what their providers actually did. The other three files in this family start with identical evidence through one hour.",
+    "kind": "Fiction",
+    "clock": null,
+    "anchor": "Constructed exercise. Elapsed times, organizations and amounts are invented. No inference about technical feasibility or frequency is intended.",
+    "family": "Bulletin",
+    "refs": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "F5": {
+    "states": [
+      {
+        "claim": "open",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Oak"
+        ],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Oak"
+        ],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Oak"
+        ],
+        "price": false
+      }
+    ],
+    "week": false,
+    "loss": "gap",
+    "lossnote": "Eight people have $320 of verified, still unreimbursed fees at day 30. All wages arrived. Even one service problem can impose real costs.",
+    "title": "A single delayed payroll",
+    "note": "The bank is a customer of the clearing operator. A bank outage and a network stop have different scope. Both versions have identical information through 24 hours.",
+    "kind": "Fiction",
+    "clock": null,
+    "anchor": "Constructed exercise. Elapsed times, organizations and amounts are invented. No inference about technical feasibility or frequency is intended.",
+    "family": "Payroll",
+    "refs": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "F6": {
+    "states": [
+      {
+        "claim": "open",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 0,
+        "firms": [],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 0,
+        "firms": [],
+        "services": [
+          "Oak"
+        ],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 2,
+        "firms": [
+          "Elm",
+          "Oak"
+        ],
+        "services": [
+          "Oak"
+        ],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": true,
+        "n": 2,
+        "firms": [
+          "Elm",
+          "Oak"
+        ],
+        "services": [
+          "Oak"
+        ],
+        "price": false
+      }
+    ],
+    "week": true,
+    "loss": "gap",
+    "lossnote": "The outstanding principal is $9,600 at the cutoff. The shared note was wrong. The funding shock appears in later, separate decisions.",
+    "title": "A later funding shock",
+    "note": "The bank is a customer of the clearing operator. A bank outage and a network stop have different scope. Both versions have identical information through 24 hours.",
+    "kind": "Fiction",
+    "clock": null,
+    "anchor": "Constructed exercise. Elapsed times, organizations and amounts are invented. No inference about technical feasibility or frequency is intended.",
+    "family": "Payroll",
+    "refs": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "F7": {
+    "states": [
+      {
+        "claim": "open",
+        "access": false,
+        "n": 1,
+        "firms": [
+          "Fir"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 1,
+        "firms": [
+          "Fir"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 1,
+        "firms": [
+          "Fir"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 1,
+        "firms": [
+          "Fir"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "yes",
+        "access": false,
+        "n": 2,
+        "firms": [
+          "Beech",
+          "Fir"
+        ],
+        "services": [],
+        "price": false
+      }
+    ],
+    "week": false,
+    "loss": "clear",
+    "lossnote": "All 42 sampled depositors have full credit. The second failure is outside the seven-day window even though it belongs in the follow-up.",
+    "title": "A signed rescue and a late second failure",
+    "note": "The receiver is a source of evidence, not another distressed firm. A conditional bid is distinct from a signed acquisition. These paths share an opening through 15 minutes.",
+    "kind": "Fiction",
+    "clock": null,
+    "anchor": "Constructed exercise. Elapsed times, organizations and amounts are invented. No inference about technical feasibility or frequency is intended.",
+    "family": "Credit",
+    "refs": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "F8": {
+    "states": [
+      {
+        "claim": "open",
+        "access": false,
+        "n": 1,
+        "firms": [
+          "Fir"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 2,
+        "firms": [
+          "Beech",
+          "Fir"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 2,
+        "firms": [
+          "Beech",
+          "Fir"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 2,
+        "firms": [
+          "Beech",
+          "Fir"
+        ],
+        "services": [],
+        "price": false
+      },
+      {
+        "claim": "no",
+        "access": false,
+        "n": 2,
+        "firms": [
+          "Beech",
+          "Fir"
+        ],
+        "services": [],
+        "price": false
+      }
+    ],
+    "week": true,
+    "loss": "open",
+    "lossnote": "A promise for insured balances says nothing conclusive about uninsured balances or individual delivery.",
+    "title": "Two failures before lunch",
+    "note": "The receiver is a source of evidence, not another distressed firm. A conditional bid is distinct from a signed acquisition. These paths share an opening through 15 minutes.",
+    "kind": "Fiction",
+    "clock": null,
+    "anchor": "Constructed exercise. Elapsed times, organizations and amounts are invented. No inference about technical feasibility or frequency is intended.",
+    "family": "Credit",
+    "refs": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  }
+}

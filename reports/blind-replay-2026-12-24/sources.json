@@ -1,0 +1,122 @@
+{
+  "cb23": {
+    "title": "Cointelegraph · May 14 reported residual withdrawal complaints",
+    "url": "https://cointelegraph.com/news/coinbase-outage-recovery-issues"
+  },
+  "cb24": {
+    "title": "The Block · May 14 outage and 03:34 EDT recovery message, updated 03:55 EDT",
+    "url": "https://www.theblock.co/news/business/2024-05-14-coinbase-reports-system-wide-outage-ensures-funds-are-safe-294247"
+  },
+  "cb27": {
+    "title": "CoinDesk · May 14 outage timeline, updated 15:05 EDT",
+    "url": "https://www.coindesk.com/business/2024/05/14/coinbase-reports-system-wide-outage"
+  },
+  "cr12": {
+    "title": "CrowdStrike · July 22 Form 8-K, item 8.01",
+    "url": "https://ir.crowdstrike.com/static-files/c307150c-027d-48af-ad1a-30a9cb8c59cb#page=2"
+  },
+  "cr3": {
+    "title": "The Guardian · July 19 Australian bank reports, revised 18:46 EDT",
+    "url": "https://www.theguardian.com/australia-news/article/2024/jul/19/microsoft-outage-australian-airports-banks-and-supermarkets-affected-by-windows-meltdown"
+  },
+  "cr8": {
+    "title": "The Guardian · July 20 Australian recovery, 19:55 EDT on July 19",
+    "url": "https://www.theguardian.com/australia-news/article/2024/jul/20/microsoft-it-outage-australian-airlines-banks-and-supermarkets-begin-return-to-normal-operations"
+  },
+  "cs1": {
+    "title": "FINMA and SNB · March 15 assessment of bank requirements",
+    "url": "https://www.finma.ch/en/news/2023/03/20230315-mm-statement/"
+  },
+  "cs2": {
+    "title": "Credit Suisse · March 16 borrowing intention in Form 6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1159510/000137036823000035/a230316-6k-tenderoffer.htm"
+  },
+  "ff0": {
+    "title": "FHFA · September 7 announcement of both conservatorships",
+    "url": "https://www.fhfa.gov/news/statement/statement-of-fhfa-director-james-b.-lockhart-at-news-conference-announcing-conservatorship-of-fannie"
+  },
+  "ff16": {
+    "title": "US Treasury · September 7 preferred stock fact sheet, embargo until 11:00 EDT",
+    "url": "https://home.treasury.gov/system/files/136/archive-documents/pspa_factsheet_090708-.pdf#page=1"
+  },
+  "ftx0": {
+    "title": "The Block · November 10 BlockFi notice, 21:04 EST",
+    "url": "https://www.theblock.co/news/business/2022-11-10-blockfi-suspends-withdrawals-after-ftx-collapse-185753"
+  },
+  "ftxa0": {
+    "title": "The Block via Reuters · November 8 staff message, 13:12 EST",
+    "url": "https://www.theblock.co/news/markets/2022-11-08-ftx-effectively-paused-withdrawals-ceo-sam-bankman-fried-tells-employees-184315"
+  },
+  "ftxa5": {
+    "title": "The Block · November 8 conditional transaction, updated 19:24 EST",
+    "url": "https://www.theblock.co/news/markets/2022-11-08-ftxs-bankman-fried-gets-binance-bailout-in-stunning-reversal-of-fortune-184423"
+  },
+  "ftxlate0": {
+    "title": "The Block · November 9 withdrawal from deal, updated 16:33 EST",
+    "url": "https://www.theblock.co/news/business/2022-11-09-binance-backs-out-of-ftx-acquisition-deal-184636"
+  },
+  "late11": {
+    "title": "The Guardian · November 11 FTX filing, 12:00 EST edition",
+    "url": "https://www.theguardian.com/technology/2022/nov/11/cryptocurrency-exchange-ftx-files-for-bankruptcy-protection-in-us"
+  },
+  "lateb3": {
+    "title": "The Block · November 28 BlockFi petition and separate dispute",
+    "url": "https://www.theblock.co/news/regulation/2022-11-28-bankman-fried-robinhood-shares-are-the-target-of-a-blockfi-lawsuit-190481"
+  },
+  "sec0": {
+    "title": "SEC · January 12 reconstruction of three public posts on January 9",
+    "url": "https://www.sec.gov/newsroom/speeches-statements/gensler-x-account"
+  },
+  "sec2": {
+    "title": "The Block · January 9 price reversal, 16:48 EST",
+    "url": "https://www.theblock.co/news/ecosystems/2024-01-09-bitcoin-price-spikes-and-dips-following-fake-sec-spot-bitcoin-etf-approval-271380"
+  },
+  "sec3": {
+    "title": "SEC · January 10 decision about listing and trading",
+    "url": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023"
+  },
+  "svb0": {
+    "title": "California DFPI · March 10 possession and receiver appointment",
+    "url": "https://dfpi.ca.gov/press_release/california-financial-regulator-takes-possession-of-silicon-valley-bank/"
+  },
+  "svb1": {
+    "title": "The Block · March 10 reserve disclosure, updated 23:12 EST",
+    "url": "https://www.theblock.co/news/business/2023-03-10-circle-says-3-3-billion-of-usdc-reserves-are-with-silicon-valley-bank-218971"
+  },
+  "svb2": {
+    "title": "US Treasury, Fed and FDIC · March 12 joint statement, 18:15 EDT",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm"
+  },
+  "svb3": {
+    "title": "Federal Reserve · March 12 lending facility, 18:15 EDT",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312a.htm"
+  },
+  "svbc2": {
+    "title": "First Citizens · March 27 purchase and assumed deposits",
+    "url": "https://newsroom.firstcitizens.com/2023-03-27-First-Citizens-Bank-Enters-into-Whole-Bank-Purchase-of-Silicon-Valley-Bridge-Bank%2C-N-A"
+  },
+  "sw0": {
+    "title": "FINMA · March 19 rescue approval and AT1 decision",
+    "url": "https://www.finma.ch/en/news/2023/03/20230319-mm-cs-ubs/"
+  },
+  "sw13": {
+    "title": "Swiss National Bank · March 19 liquidity terms",
+    "url": "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases/2023/pre_20230319_1/publications0_en/pre_20230319.en.pdf#page=1"
+  },
+  "wal0": {
+    "title": "Walmart · denial dated September 14 on a September 13 URL",
+    "url": "https://corporate.walmart.com/news/2021/09/13/walmart-statement-in-response-to-fake-litecoin-press-release"
+  },
+  "wal1": {
+    "title": "BleepingComputer · September 13 account of the release and price jump",
+    "url": "https://www.bleepingcomputer.com/news/cryptocurrency/walmart-press-release-hoax-causes-litecoin-to-spike-34-percent/"
+  },
+  "wal2": {
+    "title": "GlobeNewswire · September 13 withdrawal at 11:18 Eastern",
+    "url": "https://www.globenewswire.com/news-release/2021/09/13/2295959/0/en/NOTICE-TO-DISREGARD-Walmart-Inc.html"
+  },
+  "wal3": {
+    "title": "Bloomberg Línea · September 13 reconstruction of 09:30 New York distribution",
+    "url": "https://www.bloomberglinea.com/2021/09/13/walmart-globenewswire-probe-hoax-tying-retailer-to-crypto-deal/"
+  }
+}

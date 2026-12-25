@@ -1,0 +1,311 @@
+{
+  "edition": "2026-12-24-public-3",
+  "researchAsOf": "2026-12-24",
+  "repository": "martinburstein/bcs-studio",
+  "title": "The Blind Replay",
+  "status": "AI-assisted public working paper without external peer review",
+  "methods": "reports/blind-replay-2026-12-24/DESIGN.md",
+  "publicationNotes": "reports/blind-replay-2026-12-24/SESSION.md",
+  "checks": {
+    "historicalCases": 8,
+    "fictionalCases": 8,
+    "messages": 98,
+    "checkpoints": 80,
+    "publicReferences": 30,
+    "bankCertificates": 570,
+    "closingDates": 265,
+    "weeklyForecastOrigins": 1250,
+    "aggregateFieldsCompared": 171,
+    "viewportWidths": 4,
+    "pythonTests": 11,
+    "editionFiles": 57
+  },
+  "scope": "The reader and study tables rebuild offline. Forecast scores reproduce from aggregates. The original monitor rows are excluded. External references can change.",
+  "files": [
+    {
+      "path": "reports/blind-replay-2026-12-24/.gitattributes",
+      "bytes": 63,
+      "sha256": "b5a5f57ea1adc94387809326363da94bb9d601f506e4a516e4de22a7f597dfb3"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/Briefing.md",
+      "bytes": 9088,
+      "sha256": "cded35b81bd8e2f443c91cfd896c00e1ec6fbf6c20dbf29c24ff7305f70cf448"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/CONTROL.md",
+      "bytes": 2380,
+      "sha256": "50572dfc4c75da2036e34d23a306ed9a90c69e7a4aafeea72a0ccaf975d5cc3c"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/DELIVERY.md",
+      "bytes": 1941,
+      "sha256": "327732fefd22603333d7b0a50a8d67a6bf43623f172a2ef024572c465f8b7dd6"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/DESIGN.md",
+      "bytes": 4890,
+      "sha256": "5905774aa05df22ad69029d11eab662ba6ce7c37273297988fb01d1140ceb46d"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/PAPER.md",
+      "bytes": 1779,
+      "sha256": "092ec93c657013b9a3bb0363482398f57ccd6d401a8b5aab41864aff439a6a5c"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/PLAN.md",
+      "bytes": 3081,
+      "sha256": "c7805cb5afaaf92ba04cbae4c4475a8b0493d4279990d5c168375d7828db2d45"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/README.md",
+      "bytes": 2861,
+      "sha256": "86f31678889cf4b10afbb29159756094858804e088d73205537d21de15af03a2"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/Review.html",
+      "bytes": 172548,
+      "sha256": "ad1c6aa518ce1c2f34a0094f7e271f6006c47855d583baa25ae973e8289b18b3"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/SESSION.md",
+      "bytes": 1972,
+      "sha256": "3d973937d6f39ccf8d40c864237412f9d2e72d6c73d5ca40620713d52d139153"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/Tables.md",
+      "bytes": 5510,
+      "sha256": "4c670afff00f7a09640c5e5cf574225be0b3e19fc44e24a0729046be4869035a"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/app.js",
+      "bytes": 15823,
+      "sha256": "d2c370ce277f794a9f15c2ad7ab9c2c5aa9e83e474fdff63b7b47fcfa63745fa"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/audit_banks.py",
+      "bytes": 3085,
+      "sha256": "6c525ca9bd13f7c91d8d251dffe2ac459fea5281aefec963cac966c2b3f6488d"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/brief.py",
+      "bytes": 9622,
+      "sha256": "ef296e63cb4396f259dd82dd8d66cd5a862849f878a5bff730572a046803e3a2"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/build.py",
+      "bytes": 2043,
+      "sha256": "f70b4881aa4efb2a6e5e84108d34d65c524e968b9f1a1f864919df00eccc774b"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/capture.cjs",
+      "bytes": 933,
+      "sha256": "0b3204ac2cf561315d09f21d686c7519f5321b672616e1c90f0eca44e86d0b2f"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/control.py",
+      "bytes": 3686,
+      "sha256": "67d223f5c22126b44cdcbc67882270f581ac6051e5296f1b3bd353d91f86f193"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/delivery.py",
+      "bytes": 3169,
+      "sha256": "b82b79228bf6feca3d125710d6ee337a8280125ff0fad69f44f2cb66991cb7a9"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/episodes.py",
+      "bytes": 23151,
+      "sha256": "5865496a24af4f00d903ecc037ece90cfff841f0f19ec4ad5b97aaa236943dac"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/forecast.py",
+      "bytes": 2498,
+      "sha256": "2b6ce9cbb110df599663907b7659e4584af8332fcfb3e15d406afd255e366c7f"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/fridays.py",
+      "bytes": 1865,
+      "sha256": "d62ac5c797c5bbc17920591422334b7c732018aed52e60de4309117458f8286c"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/index.in",
+      "bytes": 2309,
+      "sha256": "fb6dc3cc54b7e7bfac7810afee13913a431da9589204f2a2cf61ca538724616b"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/monitor_audit.py",
+      "bytes": 1641,
+      "sha256": "640e76df1de434ce8228b748b0d34c2e304c0f578498d71a86db79756c8b3320"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/provenance.py",
+      "bytes": 3878,
+      "sha256": "3974c6529b9b466ac0ca3da8722a62239830855bb62c7e84c53fa76bae460c37"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/public-data/bankfind.json",
+      "bytes": 68581,
+      "sha256": "338b6afd556af228aa43de189429527192cc8d3c9e1e0691d35d90edebbef205"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/public-data/banks.csv",
+      "bytes": 46400,
+      "sha256": "61166c936ac1a07631ec3241e845ddc27f7cf300aad2796659a257275fea915e"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/public-data/monitor-aggregates.json",
+      "bytes": 3323,
+      "sha256": "29eb6d14aaf7c543c0f5fe24af44c33f06754693b8d6c6c90f6782cccbf38d69"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/public-data/retrieved.utc",
+      "bytes": 21,
+      "sha256": "506139717841bfb30a2827c69a676bb747232b9f6ee0c91e67b776d24c473e24"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/report.js",
+      "bytes": 31023,
+      "sha256": "4acfb0e28fcc3d73b7c504a412e28992e1b6aa2420774faaedb0dfd8e1865cb2"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/alternative-calls.csv",
+      "bytes": 3658,
+      "sha256": "d1c07970142eb6b93082f7a93b48aa11c3b234feec39523fa0181fc408b4028e"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/alternative-keys.csv",
+      "bytes": 631,
+      "sha256": "e7deeea1099352bae2b3c72aec246d83203f1fc5a85ef976c748486459b6f1b5"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/bank-dates.csv",
+      "bytes": 7825,
+      "sha256": "1512f9cb3996ddbfb070e27a6e6bfad20f1b164b8b9a2ccce396f1621c3b020d"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/bank-summary.csv",
+      "bytes": 863,
+      "sha256": "3f46662d7f7f3be5db6bb7430b1baa6460a419a8511aebd72e37b7208422fc8d"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/bank-years.csv",
+      "bytes": 328,
+      "sha256": "7873332b93cd6c26202b8c01e936178fcedbf8282d23cb46c0bdad26c6ec89d1"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/checkpoints.csv",
+      "bytes": 3691,
+      "sha256": "a5da92df8200315f942e8ec5fda90061c14e7f6885ed97ff36658d0ed4732a52"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/delivery.csv",
+      "bytes": 890,
+      "sha256": "65c584e236e454ca438cf1c472763260314ef598ac4e2ebd4b543f520d95f2b3"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/forward.csv",
+      "bytes": 1704,
+      "sha256": "67a12363d021455c521ac0c2a955ed776c89ad1d4aa3d5bdf8ea91800f7a21eb"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/friday-summary.csv",
+      "bytes": 362,
+      "sha256": "48953d01d9720266a3bc81079d4d89ab80a7ac7514af5a94d7a18c6363c86621"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/friday-years.csv",
+      "bytes": 396,
+      "sha256": "d27b6eae874bedbde2151bdc55e5b3cb901b47d34bf0d54f50a9d80f07d621bb"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/fridays.csv",
+      "bytes": 26083,
+      "sha256": "e4b16add9376bcabb413e2a604418256b25f75ff57d568198aac23d4fecc2410"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/key.json",
+      "bytes": 28340,
+      "sha256": "8f22844e2e96e47ac7e82101b9354e1c4101da60a9daaad1e646ad618ea7cd93"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/matched.csv",
+      "bytes": 486,
+      "sha256": "3e10206a5a0cc3f319bf8853610ead5bd6c34e98d112abd84ba21ef60f5e4bd2"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/monitor-hours.csv",
+      "bytes": 284,
+      "sha256": "592c5f522255bbed850d0fc90d1433934de83adf1a6f20d5da704ba67c1241d7"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/monitor-offsets.csv",
+      "bytes": 1171,
+      "sha256": "b07eaad60b0053271ebe28cc1903725ce7f442b48da2150586ad3b9d06e2be11"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/monitor-spaced-day.csv",
+      "bytes": 126,
+      "sha256": "0a9b4f3f775094f868c42b184b41be806d5202ae507be6ead7254b5bd2e9c336"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/monitor-stages.csv",
+      "bytes": 295,
+      "sha256": "ceffda13e7b654edf0aa566ed41c6c57fcd6c48279b5a3249c708ca29ca5fb1a"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/packets.json",
+      "bytes": 22604,
+      "sha256": "64ccc46a50a464fe327fb3281853f9589990da392267261d9f352ef4ba47db08"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/review-intervals.csv",
+      "bytes": 1335,
+      "sha256": "7704db27d877084df92e5d75b3fd4389a49b009c3c31f2db0d1fec5d16204722"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/timing.csv",
+      "bytes": 4604,
+      "sha256": "5e013305d983ce64fc9f1df4705ad21191fbaab3c89539a9416f872dd954ce30"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/weekly-errors.csv",
+      "bytes": 2207,
+      "sha256": "74382f9cfcf99e1381ce470f585eabb250b6a8d77e76db65605467423577432c"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/results/weekly-forecasts.csv",
+      "bytes": 218978,
+      "sha256": "0c0927327da6288763f5ddb95c67a18102b74a42635e47d5a7d3f11bd5d958ed"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/scores.py",
+      "bytes": 6353,
+      "sha256": "695aff68e8681b10de0ed6bb1b5f7e184a660cf30ea316a21382f2b1c935f6e1"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/sensitivity.py",
+      "bytes": 2727,
+      "sha256": "5a2903eedd8f9f985fcae058b2936b704d0309d56dc27a3a0ef83b84462bf7ad"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/skin.css",
+      "bytes": 9007,
+      "sha256": "b20929872f3b4b59828be0707da3b9e68848e3b560933e2ed9e0417647448673"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/sources.json",
+      "bytes": 6407,
+      "sha256": "74f2c9454943212fea10e3ba56894d291b75cb18b71ca251f1acf3cf2735175b"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/verify.cjs",
+      "bytes": 7679,
+      "sha256": "479b653f791250850e12098e68af0f909552240c1001a4cc96342063de947baf"
+    },
+    {
+      "path": "reports/blind-replay-2026-12-24/verify.py",
+      "bytes": 6846,
+      "sha256": "42f545d143ec93201acc873330fa0d0ebd542e827ed80ffa6db45957d219d792"
+    }
+  ]
+}

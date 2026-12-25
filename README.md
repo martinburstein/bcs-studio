@@ -4,6 +4,14 @@ The public home of **The Big Crypto Short**.
 
 Public research on incentives, crypto-related corporate exposure, and the gap between a technical capability and an economic loss. This is the publication repository: selected reports, source-reading records and reproducible finite-model checks.
 
+## The Blind Replay
+
+**December 24, 2026** · [Start the exercise](reports/blind-replay-2026-12-24/) · [Research brief with answers](reports/blind-replay-2026-12-24/Briefing.md) · [Methods and tables](reports/blind-replay-2026-12-24/Tables.md)
+
+Can a desk distinguish a false announcement, a service interruption and financial distress before it knows the ending? Work through five checkpoints in each of eight historical and eight fictional cases. Download [Review.html](reports/blind-replay-2026-12-24/Review.html) and open the saved file offline to play before seeing the evidence register.
+
+This AI-assisted working paper has no external peer review. The price forecast audit is separate from the exercise. [Publication notes](reports/blind-replay-2026-12-24/SESSION.md) · [Release manifest](publication/blind-replay-2026-12-24.json)
+
 ## How the news spreads
 
 **December 24, 2026** · [Decision brief](reports/how-the-news-spreads-2026-12-24/Briefing.md) · [Four-page guide and worksheet](reports/how-the-news-spreads-2026-12-24/Decision-sheet.pdf) · [Interactive reader and source files](reports/how-the-news-spreads-2026-12-24/)

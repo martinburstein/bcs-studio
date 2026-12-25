@@ -1,0 +1,174 @@
+{
+  "benchmark": {
+    "n": 718,
+    "drops": 64,
+    "gaps": 1,
+    "bars": 720
+  },
+  "hour": {
+    "total": 131,
+    "pending": 0,
+    "missed": 0,
+    "events": 6,
+    "sumPercent": 854,
+    "sumSquaredPercent": 7984,
+    "sumPercentOnEvents": 30
+  },
+  "offsets": [
+    {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 1,
+      "sumPercent": 67,
+      "sumSquaredPercent": 431,
+      "sumPercentOnEvents": 5
+    },
+    {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 0,
+      "sumPercent": 60,
+      "sumSquaredPercent": 350,
+      "sumPercentOnEvents": 0
+    },
+    {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 0,
+      "sumPercent": 61,
+      "sumSquaredPercent": 353,
+      "sumPercentOnEvents": 0
+    },
+    {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 0,
+      "sumPercent": 106,
+      "sumSquaredPercent": 2828,
+      "sumPercentOnEvents": 0
+    },
+    {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 0,
+      "sumPercent": 66,
+      "sumSquaredPercent": 428,
+      "sumPercentOnEvents": 0
+    },
+    {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 0,
+      "sumPercent": 72,
+      "sumSquaredPercent": 506,
+      "sumPercentOnEvents": 0
+    },
+    {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 1,
+      "sumPercent": 78,
+      "sumSquaredPercent": 622,
+      "sumPercentOnEvents": 5
+    },
+    {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 1,
+      "sumPercent": 62,
+      "sumSquaredPercent": 422,
+      "sumPercentOnEvents": 5
+    },
+    {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 1,
+      "sumPercent": 68,
+      "sumSquaredPercent": 464,
+      "sumPercentOnEvents": 5
+    },
+    {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 1,
+      "sumPercent": 71,
+      "sumSquaredPercent": 521,
+      "sumPercentOnEvents": 5
+    },
+    {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 1,
+      "sumPercent": 69,
+      "sumSquaredPercent": 467,
+      "sumPercentOnEvents": 5
+    },
+    {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 0,
+      "sumPercent": 79,
+      "sumSquaredPercent": 617,
+      "sumPercentOnEvents": 0
+    }
+  ],
+  "stages": {
+    "opening": {
+      "total": 11,
+      "pending": 11,
+      "missed": 0,
+      "events": 0,
+      "sumPercent": 0,
+      "sumSquaredPercent": 0,
+      "sumPercentOnEvents": 0
+    },
+    "quarter": {
+      "total": 11,
+      "pending": 10,
+      "missed": 0,
+      "events": 0,
+      "sumPercent": 15,
+      "sumSquaredPercent": 225,
+      "sumPercentOnEvents": 0
+    },
+    "hour": {
+      "total": 11,
+      "pending": 1,
+      "missed": 0,
+      "events": 0,
+      "sumPercent": 147,
+      "sumSquaredPercent": 2169,
+      "sumPercentOnEvents": 0
+    },
+    "closing": {
+      "total": 11,
+      "pending": 0,
+      "missed": 0,
+      "events": 0,
+      "sumPercent": 162,
+      "sumSquaredPercent": 2394,
+      "sumPercentOnEvents": 0
+    }
+  },
+  "spaced": {
+    "total": 1,
+    "pending": 0,
+    "missed": 0,
+    "events": 0,
+    "sumPercent": 15,
+    "sumSquaredPercent": 225,
+    "sumPercentOnEvents": 0
+  }
+}

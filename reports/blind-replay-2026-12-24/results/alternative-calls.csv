@@ -1,0 +1,81 @@
+mode,gate,rule,empty,targetFlips,n,tp,fp,fn,tn,equal,costlyMiss,costlyFalse
+As written,15,price,0,0,8,2,2,1,3,3,5,7
+As written,15,one,0,0,8,3,0,0,5,0,0,0
+As written,15,two,0,0,8,1,0,2,5,2,6,2
+As written,15,union,0,0,8,3,2,0,3,2,2,6
+As written,60,price,0,0,8,2,3,1,2,4,6,10
+As written,60,one,0,0,8,3,0,0,5,0,0,0
+As written,60,two,0,0,8,1,0,2,5,2,6,2
+As written,60,union,0,0,8,3,3,0,2,3,3,9
+As written,1440,price,0,0,8,2,4,1,1,5,7,13
+As written,1440,one,0,0,8,3,0,0,5,0,0,0
+As written,1440,two,0,0,8,1,0,2,5,2,6,2
+As written,1440,union,0,0,8,3,4,0,1,4,4,12
+As written,10080,price,0,0,8,2,4,1,1,5,7,13
+As written,10080,one,0,0,8,3,1,0,4,1,1,3
+As written,10080,two,0,0,8,3,0,0,5,0,0,0
+As written,10080,union,0,0,8,3,5,0,0,5,5,15
+Document clock,15,price,4,0,8,2,1,1,4,2,4,4
+Document clock,15,one,4,0,8,2,0,1,5,1,3,1
+Document clock,15,two,4,0,8,0,0,3,5,3,9,3
+Document clock,15,union,4,0,8,2,1,1,4,2,4,4
+Document clock,60,price,3,0,8,2,2,1,3,3,5,7
+Document clock,60,one,3,0,8,2,0,1,5,1,3,1
+Document clock,60,two,3,0,8,0,0,3,5,3,9,3
+Document clock,60,union,3,0,8,2,2,1,3,3,5,7
+Document clock,1440,price,0,0,8,2,4,1,1,5,7,13
+Document clock,1440,one,0,0,8,3,0,0,5,0,0,0
+Document clock,1440,two,0,0,8,1,0,2,5,2,6,2
+Document clock,1440,union,0,0,8,3,4,0,1,4,4,12
+Document clock,10080,price,0,0,8,2,4,1,1,5,7,13
+Document clock,10080,one,0,0,8,3,1,0,4,1,1,3
+Document clock,10080,two,0,0,8,3,0,0,5,0,0,0
+Document clock,10080,union,0,0,8,3,5,0,0,5,5,15
+Narrow service,15,price,0,0,8,1,2,2,3,4,8,8
+Narrow service,15,one,0,0,8,3,0,0,5,0,0,0
+Narrow service,15,two,0,0,8,1,0,2,5,2,6,2
+Narrow service,15,union,0,0,8,3,2,0,3,2,2,6
+Narrow service,60,price,0,0,8,1,3,2,2,5,9,11
+Narrow service,60,one,0,0,8,3,0,0,5,0,0,0
+Narrow service,60,two,0,0,8,1,0,2,5,2,6,2
+Narrow service,60,union,0,0,8,3,3,0,2,3,3,9
+Narrow service,1440,price,0,0,8,1,4,2,1,6,10,14
+Narrow service,1440,one,0,0,8,3,0,0,5,0,0,0
+Narrow service,1440,two,0,0,8,1,0,2,5,2,6,2
+Narrow service,1440,union,0,0,8,3,4,0,1,4,4,12
+Narrow service,10080,price,0,0,8,1,4,2,1,6,10,14
+Narrow service,10080,one,0,0,8,3,1,0,4,1,1,3
+Narrow service,10080,two,0,0,8,3,0,0,5,0,0,0
+Narrow service,10080,union,0,0,8,3,5,0,0,5,5,15
+Formal actions,15,price,0,1,8,2,2,1,3,3,5,7
+Formal actions,15,one,0,1,8,2,0,1,5,1,3,1
+Formal actions,15,two,0,1,8,1,0,2,5,2,6,2
+Formal actions,15,union,0,1,8,3,2,0,3,2,2,6
+Formal actions,60,price,0,1,8,2,3,1,2,4,6,10
+Formal actions,60,one,0,1,8,2,0,1,5,1,3,1
+Formal actions,60,two,0,1,8,1,0,2,5,2,6,2
+Formal actions,60,union,0,1,8,3,3,0,2,3,3,9
+Formal actions,1440,price,0,1,8,2,4,1,1,5,7,13
+Formal actions,1440,one,0,1,8,2,0,1,5,1,3,1
+Formal actions,1440,two,0,1,8,1,0,2,5,2,6,2
+Formal actions,1440,union,0,1,8,3,4,0,1,4,4,12
+Formal actions,10080,price,0,1,8,2,4,1,1,5,7,13
+Formal actions,10080,one,0,1,8,3,1,0,4,1,1,3
+Formal actions,10080,two,0,1,8,2,0,1,5,1,3,1
+Formal actions,10080,union,0,1,8,3,5,0,0,5,5,15
+Include loan intent,15,price,0,0,8,2,2,1,3,3,5,7
+Include loan intent,15,one,0,0,8,3,0,0,5,0,0,0
+Include loan intent,15,two,0,0,8,1,0,2,5,2,6,2
+Include loan intent,15,union,0,0,8,3,2,0,3,2,2,6
+Include loan intent,60,price,0,0,8,2,3,1,2,4,6,10
+Include loan intent,60,one,0,0,8,3,0,0,5,0,0,0
+Include loan intent,60,two,0,0,8,1,0,2,5,2,6,2
+Include loan intent,60,union,0,0,8,3,3,0,2,3,3,9
+Include loan intent,1440,price,0,0,8,2,4,1,1,5,7,13
+Include loan intent,1440,one,0,0,8,3,1,0,4,1,1,3
+Include loan intent,1440,two,0,0,8,1,0,2,5,2,6,2
+Include loan intent,1440,union,0,0,8,3,5,0,0,5,5,15
+Include loan intent,10080,price,0,0,8,2,4,1,1,5,7,13
+Include loan intent,10080,one,0,0,8,3,1,0,4,1,1,3
+Include loan intent,10080,two,0,0,8,3,0,0,5,0,0,0
+Include loan intent,10080,union,0,0,8,3,5,0,0,5,5,15

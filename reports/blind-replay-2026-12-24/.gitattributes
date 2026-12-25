@@ -1,0 +1,2 @@
+* text eol=lf
+public-data/banks.csv -text whitespace=cr-at-eol

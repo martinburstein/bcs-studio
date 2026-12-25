@@ -1,0 +1,81 @@
+case,kind,elapsedMinutes,newCards,claim,service,distressedGroups,groupIDs,weekKey,price,one,two,union,always,never,lossKey
+H1,History,15,2,no,0,0,,0,0,0,0,0,1,0,
+H1,History,60,2,no,0,0,,0,1,0,0,1,1,0,
+H1,History,1440,0,no,0,0,,0,1,0,0,1,1,0,
+H1,History,10080,2,no,0,0,,0,1,0,0,1,1,0,
+H1,History,43200,0,no,0,0,,0,,,,,,,open
+H2,History,15,1,open,0,0,,0,0,0,0,0,1,0,
+H2,History,60,0,open,0,0,,0,0,0,0,0,1,0,
+H2,History,1440,2,no,0,0,,0,1,0,0,1,1,0,
+H2,History,10080,1,no,0,0,,0,1,0,0,1,1,0,
+H2,History,43200,0,no,0,0,,0,,,,,,,open
+H3,History,15,1,yes,1,1,SVB,1,1,1,0,1,1,0,
+H3,History,60,0,yes,1,1,SVB,1,1,1,0,1,1,0,
+H3,History,1440,1,yes,1,1,SVB,1,1,1,0,1,1,0,
+H3,History,10080,2,yes,1,2,SVB Signature,1,1,1,1,1,1,0,
+H3,History,43200,1,yes,1,2,SVB Signature,1,,,,,,,open
+H4,History,15,1,yes,0,0,,0,0,0,0,0,1,0,
+H4,History,60,0,yes,0,0,,0,0,0,0,0,1,0,
+H4,History,1440,1,yes,0,0,,0,0,0,0,0,1,0,
+H4,History,10080,2,yes,0,1,CS,0,0,1,0,1,1,0,
+H4,History,43200,0,yes,0,1,CS,0,,,,,,,open
+H5,History,15,1,yes,0,2,Fannie Freddie,1,0,1,1,1,1,0,
+H5,History,60,0,yes,0,2,Fannie Freddie,1,0,1,1,1,1,0,
+H5,History,1440,1,yes,0,2,Fannie Freddie,1,0,1,1,1,1,0,
+H5,History,10080,0,yes,0,2,Fannie Freddie,1,0,1,1,1,1,0,
+H5,History,43200,0,yes,0,2,Fannie Freddie,1,,,,,,,open
+H6,History,15,1,open,1,1,FTX,1,1,1,0,1,1,0,
+H6,History,60,0,open,1,1,FTX,1,1,1,0,1,1,0,
+H6,History,1440,1,no,1,1,FTX,1,1,1,0,1,1,0,
+H6,History,10080,3,no,1,2,BlockFi FTX,1,1,1,1,1,1,0,
+H6,History,43200,1,no,1,2,BlockFi FTX,1,,,,,,,open
+H7,History,15,1,open,1,0,,0,1,0,0,1,1,0,
+H7,History,60,0,open,1,0,,0,1,0,0,1,1,0,
+H7,History,1440,1,open,1,0,,0,1,0,0,1,1,0,
+H7,History,10080,1,yes,1,0,,0,1,0,0,1,1,0,
+H7,History,43200,0,yes,1,0,,0,,,,,,,open
+H8,History,15,1,open,1,0,,0,1,0,0,1,1,0,
+H8,History,60,0,open,1,0,,0,1,0,0,1,1,0,
+H8,History,1440,4,yes,1,0,,0,1,0,0,1,1,0,
+H8,History,10080,0,yes,1,0,,0,1,0,0,1,1,0,
+H8,History,43200,0,yes,1,0,,0,,,,,,,open
+F1,Fiction,15,3,open,0,0,,0,1,0,0,1,1,0,
+F1,Fiction,60,1,open,1,0,,0,1,0,0,1,1,0,
+F1,Fiction,1440,3,no,1,0,,0,1,0,0,1,1,0,
+F1,Fiction,10080,1,no,1,0,,0,1,0,0,1,1,0,
+F1,Fiction,43200,1,no,1,0,,0,,,,,,,clear
+F2,Fiction,15,3,open,0,0,,1,1,0,0,1,1,0,
+F2,Fiction,60,1,open,1,0,,1,1,0,0,1,1,0,
+F2,Fiction,1440,3,no,1,2,Harbor Port,1,1,1,1,1,1,0,
+F2,Fiction,10080,1,no,1,2,Harbor Port,1,1,1,1,1,1,0,
+F2,Fiction,43200,1,no,1,2,Harbor Port,1,,,,,,,gap
+F3,Fiction,15,3,open,0,0,,0,1,0,0,1,1,0,
+F3,Fiction,60,1,open,1,0,,0,1,0,0,1,1,0,
+F3,Fiction,1440,3,yes,1,0,,0,1,0,0,1,1,0,
+F3,Fiction,10080,1,yes,1,0,,0,1,0,0,1,1,0,
+F3,Fiction,43200,1,yes,1,0,,0,,,,,,,open
+F4,Fiction,15,3,open,0,0,,1,1,0,0,1,1,0,
+F4,Fiction,60,1,open,1,0,,1,1,0,0,1,1,0,
+F4,Fiction,1440,3,yes,1,2,Harbor Port,1,1,1,1,1,1,0,
+F4,Fiction,10080,1,yes,1,2,Harbor Port,1,1,1,1,1,1,0,
+F4,Fiction,43200,1,yes,1,2,Harbor Port,1,,,,,,,clear
+F5,Fiction,15,2,open,0,0,,0,0,0,0,0,1,0,
+F5,Fiction,60,1,no,0,0,,0,0,0,0,0,1,0,
+F5,Fiction,1440,2,no,1,0,,0,1,0,0,1,1,0,
+F5,Fiction,10080,1,no,1,0,,0,1,0,0,1,1,0,
+F5,Fiction,43200,1,no,1,0,,0,,,,,,,gap
+F6,Fiction,15,2,open,0,0,,1,0,0,0,0,1,0,
+F6,Fiction,60,1,no,0,0,,1,0,0,0,0,1,0,
+F6,Fiction,1440,2,no,1,0,,1,1,0,0,1,1,0,
+F6,Fiction,10080,2,no,1,2,Elm Oak,1,1,1,1,1,1,0,
+F6,Fiction,43200,1,no,1,2,Elm Oak,1,,,,,,,gap
+F7,Fiction,15,2,open,0,1,Fir,0,0,1,0,1,1,0,
+F7,Fiction,60,1,yes,0,1,Fir,0,0,1,0,1,1,0,
+F7,Fiction,1440,1,yes,0,1,Fir,0,0,1,0,1,1,0,
+F7,Fiction,10080,0,yes,0,1,Fir,0,0,1,0,1,1,0,
+F7,Fiction,43200,2,yes,0,2,Beech Fir,0,,,,,,,clear
+F8,Fiction,15,2,open,0,1,Fir,1,0,1,0,1,1,0,
+F8,Fiction,60,2,no,0,2,Beech Fir,1,0,1,1,1,1,0,
+F8,Fiction,1440,0,no,0,2,Beech Fir,1,0,1,1,1,1,0,
+F8,Fiction,10080,1,no,0,2,Beech Fir,1,0,1,1,1,1,0,
+F8,Fiction,43200,1,no,0,2,Beech Fir,1,,,,,,,open

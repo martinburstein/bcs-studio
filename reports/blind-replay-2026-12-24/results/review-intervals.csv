@@ -1,0 +1,31 @@
+kind,field,review,n,meanMinutes,medianMinutes,maxMinutes
+History,claim,On arrival,8,0.0,0.0,0
+History,claim,Every 15 min,8,0.5,0.0,3
+History,claim,Hourly,8,26.75,37.5,48
+History,claim,Daily,8,656.75,758.0,1425
+History,claim,Five gates,8,1024.25,292.5,5266
+History,both,On arrival,3,0.0,0,0
+History,both,Every 15 min,3,6.666666666666667,8,12
+History,both,Hourly,3,21.666666666666668,8,57
+History,both,Daily,3,441.6666666666667,357,968
+History,both,Five gates,3,4766.666666666667,6728,7557
+History,service,On arrival,4,0.0,0.0,0
+History,service,Every 15 min,4,0.0,0.0,0
+History,service,Hourly,4,0.0,0.0,0
+History,service,Daily,4,0.0,0.0,0
+History,service,Five gates,4,15.0,15.0,15
+Fiction,claim,On arrival,8,0.0,0.0,0
+Fiction,claim,Every 15 min,8,4.375,2.5,11
+Fiction,claim,Hourly,8,19.375,21.0,31
+Fiction,claim,Daily,8,1369.375,1367.5,1391
+Fiction,claim,Five gates,8,679.375,681.0,1351
+Fiction,both,On arrival,4,0.0,0.0,0
+Fiction,both,Every 15 min,4,4.5,2.5,13
+Fiction,both,Hourly,4,8.25,2.5,28
+Fiction,both,Daily,4,683.25,660.0,1408
+Fiction,both,Five gates,4,338.25,344.0,660
+Fiction,service,On arrival,6,0.0,0.0,0
+Fiction,service,Every 15 min,6,2.6666666666666665,4.0,4
+Fiction,service,Hourly,6,12.666666666666666,19.0,19
+Fiction,service,Daily,6,1352.6666666666667,1399.0,1399
+Fiction,service,Five gates,6,432.6666666666667,19.0,1260

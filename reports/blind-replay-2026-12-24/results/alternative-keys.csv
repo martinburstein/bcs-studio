@@ -1,0 +1,15 @@
+mode,case,gate,claimBefore,claimAfter,serviceBefore,serviceAfter,groupsBefore,groupsAfter
+Document clock,H1,15,no,open,0,0,0,0
+Document clock,H5,15,yes,open,0,0,2,0
+Document clock,H8,15,open,open,1,0,0,0
+Document clock,H5,60,yes,open,0,0,2,0
+Document clock,H8,60,open,open,1,0,0,0
+Narrow service,H3,15,yes,yes,1,0,1,1
+Narrow service,H3,60,yes,yes,1,0,1,1
+Narrow service,H3,1440,yes,yes,1,0,1,1
+Narrow service,H3,10080,yes,yes,1,0,2,2
+Formal actions,H6,15,open,open,1,1,1,0
+Formal actions,H6,60,open,open,1,1,1,0
+Formal actions,H6,1440,no,no,1,1,1,0
+Formal actions,H6,10080,no,no,1,1,2,1
+Include loan intent,H4,1440,yes,yes,0,0,0,1

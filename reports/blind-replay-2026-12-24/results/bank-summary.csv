@@ -1,0 +1,13 @@
+group,n,same,friday,six,seven,inclusive,rule,tp,fp,fn,tn,equal,costlyMiss,costlyFalse
+All dates,265,115,245,15,140,169,Every date,140,125,0,0,125,125,375
+All dates,265,115,245,15,140,169,Prior 28 days,126,84,14,41,98,126,266
+All dates,265,115,245,15,140,169,No dates,0,0,140,125,140,420,140
+2008–12,170,106,164,8,116,140,Every date,116,54,0,0,54,54,162
+2008–12,170,106,164,8,116,140,Prior 28 days,113,50,3,4,53,59,153
+2008–12,170,106,164,8,116,140,No dates,0,0,116,54,116,348,116
+Other years,95,9,81,7,24,29,Every date,24,71,0,0,71,71,213
+Other years,95,9,81,7,24,29,Prior 28 days,13,34,11,37,45,67,113
+Other years,95,9,81,7,24,29,No dates,0,0,24,71,24,72,24
+Spaced dates,173,73,162,11,90,107,Every date,90,83,0,0,83,83,249
+Spaced dates,173,73,162,11,90,107,Prior 28 days,76,42,14,41,56,84,140
+Spaced dates,173,73,162,11,90,107,No dates,0,0,90,83,90,270,90

@@ -1,0 +1,4099 @@
+{
+ "source": "https://api.fdic.gov/banks/failures?fields=CERT,FAILDATE,FAILYR,RESTYPE&limit=10000",
+ "meta": {
+  "total": 4120,
+  "parameters": {
+   "filters": "",
+   "fields": "CERT,FAILDATE,FAILYR,RESTYPE",
+   "limit": "10000"
+  },
+  "index": {
+   "name": "failures_1796671769087",
+   "createTimestamp": "2026-12-07T19:29:29Z"
+  }
+ },
+ "filter": "2001 to 2025 inclusive",
+ "rows": [
+  {
+   "FAILDATE": "2/2/2001",
+   "CERT": 34264,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2001",
+   "ID": "3531"
+  },
+  {
+   "FAILDATE": "5/3/2001",
+   "CERT": 6629,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2001",
+   "ID": "3532"
+  },
+  {
+   "FAILDATE": "7/27/2001",
+   "CERT": 32646,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2001",
+   "ID": "3533"
+  },
+  {
+   "FAILDATE": "9/7/2001",
+   "CERT": 34248,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2001",
+   "ID": "3534"
+  },
+  {
+   "FAILDATE": "1/11/2002",
+   "CERT": 24382,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2002",
+   "ID": "3535"
+  },
+  {
+   "FAILDATE": "1/18/2002",
+   "CERT": 22002,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2002",
+   "ID": "3536"
+  },
+  {
+   "FAILDATE": "2/1/2002",
+   "CERT": 8966,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2002",
+   "ID": "3537"
+  },
+  {
+   "FAILDATE": "2/7/2002",
+   "CERT": 22314,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2002",
+   "ID": "3538"
+  },
+  {
+   "FAILDATE": "3/1/2002",
+   "CERT": 26652,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2002",
+   "ID": "3539"
+  },
+  {
+   "FAILDATE": "3/28/2002",
+   "CERT": 34979,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2002",
+   "ID": "3540"
+  },
+  {
+   "FAILDATE": "6/26/2002",
+   "CERT": 19183,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2002",
+   "ID": "3541"
+  },
+  {
+   "FAILDATE": "6/27/2002",
+   "CERT": 29355,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2002",
+   "ID": "3542"
+  },
+  {
+   "FAILDATE": "9/30/2002",
+   "CERT": 33784,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2002",
+   "ID": "3543"
+  },
+  {
+   "FAILDATE": "11/8/2002",
+   "CERT": 9961,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2002",
+   "ID": "3544"
+  },
+  {
+   "FAILDATE": "12/17/2002",
+   "CERT": 16445,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2002",
+   "ID": "3545"
+  },
+  {
+   "FAILDATE": "2/7/2003",
+   "CERT": 27094,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2003",
+   "ID": "3546"
+  },
+  {
+   "FAILDATE": "5/9/2003",
+   "CERT": 11639,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2003",
+   "ID": "3547"
+  },
+  {
+   "FAILDATE": "11/14/2003",
+   "CERT": 27203,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2003",
+   "ID": "3548"
+  },
+  {
+   "FAILDATE": "2/14/2004",
+   "CERT": 31330,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2004",
+   "ID": "3549"
+  },
+  {
+   "FAILDATE": "3/12/2004",
+   "CERT": 26838,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2004",
+   "ID": "3550"
+  },
+  {
+   "FAILDATE": "3/19/2004",
+   "CERT": 26778,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2004",
+   "ID": "3551"
+  },
+  {
+   "FAILDATE": "6/25/2004",
+   "CERT": 1249,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2004",
+   "ID": "3552"
+  },
+  {
+   "FAILDATE": "2/2/2007",
+   "CERT": 35353,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2007",
+   "ID": "3553"
+  },
+  {
+   "FAILDATE": "9/28/2007",
+   "CERT": 32575,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2007",
+   "ID": "3554"
+  },
+  {
+   "FAILDATE": "10/4/2007",
+   "CERT": 16848,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2007",
+   "ID": "3555"
+  },
+  {
+   "FAILDATE": "1/25/2008",
+   "CERT": 24660,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3556"
+  },
+  {
+   "FAILDATE": "3/7/2008",
+   "CERT": 1971,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3557"
+  },
+  {
+   "FAILDATE": "5/9/2008",
+   "CERT": 33901,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3558"
+  },
+  {
+   "FAILDATE": "5/30/2008",
+   "CERT": 12736,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3559"
+  },
+  {
+   "FAILDATE": "7/11/2008",
+   "CERT": 29730,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3560"
+  },
+  {
+   "FAILDATE": "7/25/2008",
+   "CERT": 27011,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3561"
+  },
+  {
+   "FAILDATE": "7/25/2008",
+   "CERT": 57961,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3562"
+  },
+  {
+   "FAILDATE": "8/1/2008",
+   "CERT": 57523,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3563"
+  },
+  {
+   "FAILDATE": "8/22/2008",
+   "CERT": 22728,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3564"
+  },
+  {
+   "FAILDATE": "8/29/2008",
+   "CERT": 35469,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3565"
+  },
+  {
+   "FAILDATE": "9/5/2008",
+   "CERT": 34194,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3566"
+  },
+  {
+   "FAILDATE": "9/19/2008",
+   "CERT": 6782,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3567"
+  },
+  {
+   "FAILDATE": "9/25/2008",
+   "CERT": 32633,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3568"
+  },
+  {
+   "FAILDATE": "10/10/2008",
+   "CERT": 13789,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3569"
+  },
+  {
+   "FAILDATE": "10/10/2008",
+   "CERT": 57654,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3570"
+  },
+  {
+   "FAILDATE": "10/24/2008",
+   "CERT": 58241,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3571"
+  },
+  {
+   "FAILDATE": "10/31/2008",
+   "CERT": 57930,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3572"
+  },
+  {
+   "FAILDATE": "11/7/2008",
+   "CERT": 23595,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3573"
+  },
+  {
+   "FAILDATE": "11/7/2008",
+   "CERT": 26870,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3574"
+  },
+  {
+   "FAILDATE": "11/21/2008",
+   "CERT": 16490,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3575"
+  },
+  {
+   "FAILDATE": "11/21/2008",
+   "CERT": 28344,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3576"
+  },
+  {
+   "FAILDATE": "11/21/2008",
+   "CERT": 30968,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3577"
+  },
+  {
+   "FAILDATE": "11/23/2008",
+   "CERT": 7213,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2008",
+   "ID": "3578"
+  },
+  {
+   "FAILDATE": "11/23/2008",
+   "CERT": 18708,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2008",
+   "ID": "3579"
+  },
+  {
+   "FAILDATE": "11/23/2008",
+   "CERT": 18923,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2008",
+   "ID": "3580"
+  },
+  {
+   "FAILDATE": "11/23/2008",
+   "CERT": 23360,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2008",
+   "ID": "3581"
+  },
+  {
+   "FAILDATE": "11/23/2008",
+   "CERT": 58180,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2008",
+   "ID": "3582"
+  },
+  {
+   "FAILDATE": "12/5/2008",
+   "CERT": 34301,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3583"
+  },
+  {
+   "FAILDATE": "12/12/2008",
+   "CERT": 11568,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3584"
+  },
+  {
+   "FAILDATE": "12/12/2008",
+   "CERT": 35379,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2008",
+   "ID": "3585"
+  },
+  {
+   "FAILDATE": "1/16/2009",
+   "CERT": 3510,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2009",
+   "ID": "3586"
+  },
+  {
+   "FAILDATE": "1/16/2009",
+   "CERT": 19733,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3587"
+  },
+  {
+   "FAILDATE": "1/16/2009",
+   "CERT": 25178,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2009",
+   "ID": "3588"
+  },
+  {
+   "FAILDATE": "1/16/2009",
+   "CERT": 27374,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2009",
+   "ID": "3589"
+  },
+  {
+   "FAILDATE": "1/16/2009",
+   "CERT": 33143,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2009",
+   "ID": "3590"
+  },
+  {
+   "FAILDATE": "1/16/2009",
+   "CERT": 33318,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2009",
+   "ID": "3591"
+  },
+  {
+   "FAILDATE": "1/16/2009",
+   "CERT": 34571,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2009",
+   "ID": "3592"
+  },
+  {
+   "FAILDATE": "1/16/2009",
+   "CERT": 34959,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3593"
+  },
+  {
+   "FAILDATE": "1/16/2009",
+   "CERT": 35453,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2009",
+   "ID": "3594"
+  },
+  {
+   "FAILDATE": "1/16/2009",
+   "CERT": 58032,
+   "RESTYPE": "ASSISTANCE",
+   "FAILYR": "2009",
+   "ID": "3595"
+  },
+  {
+   "FAILDATE": "1/23/2009",
+   "CERT": 33025,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3596"
+  },
+  {
+   "FAILDATE": "1/30/2009",
+   "CERT": 26538,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3597"
+  },
+  {
+   "FAILDATE": "1/30/2009",
+   "CERT": 30763,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3598"
+  },
+  {
+   "FAILDATE": "1/30/2009",
+   "CERT": 58001,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3599"
+  },
+  {
+   "FAILDATE": "2/6/2009",
+   "CERT": 22574,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3600"
+  },
+  {
+   "FAILDATE": "2/6/2009",
+   "CERT": 23124,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3601"
+  },
+  {
+   "FAILDATE": "2/6/2009",
+   "CERT": 57017,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3602"
+  },
+  {
+   "FAILDATE": "2/13/2009",
+   "CERT": 5431,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3603"
+  },
+  {
+   "FAILDATE": "2/13/2009",
+   "CERT": 16500,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3604"
+  },
+  {
+   "FAILDATE": "2/13/2009",
+   "CERT": 34563,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3605"
+  },
+  {
+   "FAILDATE": "2/13/2009",
+   "CERT": 57342,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3606"
+  },
+  {
+   "FAILDATE": "2/20/2009",
+   "CERT": 35399,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3607"
+  },
+  {
+   "FAILDATE": "2/27/2009",
+   "CERT": 20078,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3608"
+  },
+  {
+   "FAILDATE": "2/27/2009",
+   "CERT": 34820,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3609"
+  },
+  {
+   "FAILDATE": "3/6/2009",
+   "CERT": 57558,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3610"
+  },
+  {
+   "FAILDATE": "3/20/2009",
+   "CERT": 4754,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3611"
+  },
+  {
+   "FAILDATE": "3/20/2009",
+   "CERT": 18243,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3612"
+  },
+  {
+   "FAILDATE": "3/20/2009",
+   "CERT": 18896,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3613"
+  },
+  {
+   "FAILDATE": "3/27/2009",
+   "CERT": 22238,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3614"
+  },
+  {
+   "FAILDATE": "4/10/2009",
+   "CERT": 34639,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3615"
+  },
+  {
+   "FAILDATE": "4/10/2009",
+   "CERT": 34881,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3616"
+  },
+  {
+   "FAILDATE": "4/17/2009",
+   "CERT": 8266,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3617"
+  },
+  {
+   "FAILDATE": "4/17/2009",
+   "CERT": 33824,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3618"
+  },
+  {
+   "FAILDATE": "4/24/2009",
+   "CERT": 32069,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3619"
+  },
+  {
+   "FAILDATE": "4/24/2009",
+   "CERT": 34369,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3620"
+  },
+  {
+   "FAILDATE": "4/24/2009",
+   "CERT": 34396,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3621"
+  },
+  {
+   "FAILDATE": "4/24/2009",
+   "CERT": 57943,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3622"
+  },
+  {
+   "FAILDATE": "5/1/2009",
+   "CERT": 26535,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3623"
+  },
+  {
+   "FAILDATE": "5/1/2009",
+   "CERT": 35461,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3624"
+  },
+  {
+   "FAILDATE": "5/1/2009",
+   "CERT": 57563,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3625"
+  },
+  {
+   "FAILDATE": "5/8/2009",
+   "CERT": 34843,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3626"
+  },
+  {
+   "FAILDATE": "5/21/2009",
+   "CERT": 32247,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3627"
+  },
+  {
+   "FAILDATE": "5/22/2009",
+   "CERT": 5757,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3628"
+  },
+  {
+   "FAILDATE": "5/22/2009",
+   "CERT": 35175,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3629"
+  },
+  {
+   "FAILDATE": "6/5/2009",
+   "CERT": 17309,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3630"
+  },
+  {
+   "FAILDATE": "6/19/2009",
+   "CERT": 4614,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3631"
+  },
+  {
+   "FAILDATE": "6/19/2009",
+   "CERT": 27837,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3632"
+  },
+  {
+   "FAILDATE": "6/19/2009",
+   "CERT": 35251,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3633"
+  },
+  {
+   "FAILDATE": "6/26/2009",
+   "CERT": 9744,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3634"
+  },
+  {
+   "FAILDATE": "6/26/2009",
+   "CERT": 35285,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3635"
+  },
+  {
+   "FAILDATE": "6/26/2009",
+   "CERT": 57332,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3636"
+  },
+  {
+   "FAILDATE": "6/26/2009",
+   "CERT": 57436,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3637"
+  },
+  {
+   "FAILDATE": "6/26/2009",
+   "CERT": 57893,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3638"
+  },
+  {
+   "FAILDATE": "7/2/2009",
+   "CERT": 3644,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3639"
+  },
+  {
+   "FAILDATE": "7/2/2009",
+   "CERT": 9262,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3640"
+  },
+  {
+   "FAILDATE": "7/2/2009",
+   "CERT": 11710,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3641"
+  },
+  {
+   "FAILDATE": "7/2/2009",
+   "CERT": 12093,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3642"
+  },
+  {
+   "FAILDATE": "7/2/2009",
+   "CERT": 15302,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3643"
+  },
+  {
+   "FAILDATE": "7/2/2009",
+   "CERT": 18390,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3644"
+  },
+  {
+   "FAILDATE": "7/2/2009",
+   "CERT": 57667,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3645"
+  },
+  {
+   "FAILDATE": "7/10/2009",
+   "CERT": 22754,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3646"
+  },
+  {
+   "FAILDATE": "7/17/2009",
+   "CERT": 23556,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3647"
+  },
+  {
+   "FAILDATE": "7/17/2009",
+   "CERT": 34103,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3648"
+  },
+  {
+   "FAILDATE": "7/17/2009",
+   "CERT": 34341,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3649"
+  },
+  {
+   "FAILDATE": "7/17/2009",
+   "CERT": 34594,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3650"
+  },
+  {
+   "FAILDATE": "7/24/2009",
+   "CERT": 8486,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3651"
+  },
+  {
+   "FAILDATE": "7/24/2009",
+   "CERT": 27048,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3652"
+  },
+  {
+   "FAILDATE": "7/24/2009",
+   "CERT": 27367,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3653"
+  },
+  {
+   "FAILDATE": "7/24/2009",
+   "CERT": 57105,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3654"
+  },
+  {
+   "FAILDATE": "7/24/2009",
+   "CERT": 57346,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3655"
+  },
+  {
+   "FAILDATE": "7/24/2009",
+   "CERT": 57430,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3656"
+  },
+  {
+   "FAILDATE": "7/24/2009",
+   "CERT": 58065,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3657"
+  },
+  {
+   "FAILDATE": "7/31/2009",
+   "CERT": 9873,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3658"
+  },
+  {
+   "FAILDATE": "7/31/2009",
+   "CERT": 18659,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3659"
+  },
+  {
+   "FAILDATE": "7/31/2009",
+   "CERT": 32288,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3660"
+  },
+  {
+   "FAILDATE": "7/31/2009",
+   "CERT": 34270,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3661"
+  },
+  {
+   "FAILDATE": "7/31/2009",
+   "CERT": 57604,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3662"
+  },
+  {
+   "FAILDATE": "8/7/2009",
+   "CERT": 23268,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3663"
+  },
+  {
+   "FAILDATE": "8/7/2009",
+   "CERT": 27183,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3664"
+  },
+  {
+   "FAILDATE": "8/7/2009",
+   "CERT": 27364,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3665"
+  },
+  {
+   "FAILDATE": "8/14/2009",
+   "CERT": 9609,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3666"
+  },
+  {
+   "FAILDATE": "8/14/2009",
+   "CERT": 31559,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3667"
+  },
+  {
+   "FAILDATE": "8/14/2009",
+   "CERT": 34043,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3668"
+  },
+  {
+   "FAILDATE": "8/14/2009",
+   "CERT": 34485,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3669"
+  },
+  {
+   "FAILDATE": "8/14/2009",
+   "CERT": 57645,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3670"
+  },
+  {
+   "FAILDATE": "8/21/2009",
+   "CERT": 22130,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3671"
+  },
+  {
+   "FAILDATE": "8/21/2009",
+   "CERT": 32618,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3672"
+  },
+  {
+   "FAILDATE": "8/21/2009",
+   "CERT": 34682,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3673"
+  },
+  {
+   "FAILDATE": "8/21/2009",
+   "CERT": 57702,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3674"
+  },
+  {
+   "FAILDATE": "8/28/2009",
+   "CERT": 1909,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3675"
+  },
+  {
+   "FAILDATE": "8/28/2009",
+   "CERT": 27197,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3676"
+  },
+  {
+   "FAILDATE": "8/28/2009",
+   "CERT": 28312,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3677"
+  },
+  {
+   "FAILDATE": "9/4/2009",
+   "CERT": 20203,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3678"
+  },
+  {
+   "FAILDATE": "9/4/2009",
+   "CERT": 25231,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3679"
+  },
+  {
+   "FAILDATE": "9/4/2009",
+   "CERT": 27732,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3680"
+  },
+  {
+   "FAILDATE": "9/4/2009",
+   "CERT": 34875,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3681"
+  },
+  {
+   "FAILDATE": "9/4/2009",
+   "CERT": 35030,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3682"
+  },
+  {
+   "FAILDATE": "9/11/2009",
+   "CERT": 13693,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3683"
+  },
+  {
+   "FAILDATE": "9/11/2009",
+   "CERT": 22868,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3684"
+  },
+  {
+   "FAILDATE": "9/11/2009",
+   "CERT": 57736,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3685"
+  },
+  {
+   "FAILDATE": "9/18/2009",
+   "CERT": 10100,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3686"
+  },
+  {
+   "FAILDATE": "9/18/2009",
+   "CERT": 57068,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3687"
+  },
+  {
+   "FAILDATE": "9/25/2009",
+   "CERT": 57151,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3688"
+  },
+  {
+   "FAILDATE": "10/2/2009",
+   "CERT": 11416,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3689"
+  },
+  {
+   "FAILDATE": "10/2/2009",
+   "CERT": 34824,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3690"
+  },
+  {
+   "FAILDATE": "10/2/2009",
+   "CERT": 57263,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3691"
+  },
+  {
+   "FAILDATE": "10/16/2009",
+   "CERT": 23266,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3692"
+  },
+  {
+   "FAILDATE": "10/23/2009",
+   "CERT": 18321,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3693"
+  },
+  {
+   "FAILDATE": "10/23/2009",
+   "CERT": 35038,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3694"
+  },
+  {
+   "FAILDATE": "10/23/2009",
+   "CERT": 35044,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3695"
+  },
+  {
+   "FAILDATE": "10/23/2009",
+   "CERT": 57525,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3696"
+  },
+  {
+   "FAILDATE": "10/23/2009",
+   "CERT": 57794,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3697"
+  },
+  {
+   "FAILDATE": "10/23/2009",
+   "CERT": 57959,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3698"
+  },
+  {
+   "FAILDATE": "10/23/2009",
+   "CERT": 58336,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3699"
+  },
+  {
+   "FAILDATE": "10/30/2009",
+   "CERT": 11677,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3700"
+  },
+  {
+   "FAILDATE": "10/30/2009",
+   "CERT": 18776,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3701"
+  },
+  {
+   "FAILDATE": "10/30/2009",
+   "CERT": 23594,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3702"
+  },
+  {
+   "FAILDATE": "10/30/2009",
+   "CERT": 25222,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3703"
+  },
+  {
+   "FAILDATE": "10/30/2009",
+   "CERT": 30006,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3704"
+  },
+  {
+   "FAILDATE": "10/30/2009",
+   "CERT": 32218,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3705"
+  },
+  {
+   "FAILDATE": "10/30/2009",
+   "CERT": 33782,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3706"
+  },
+  {
+   "FAILDATE": "10/30/2009",
+   "CERT": 34659,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3707"
+  },
+  {
+   "FAILDATE": "10/30/2009",
+   "CERT": 35291,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3708"
+  },
+  {
+   "FAILDATE": "11/6/2009",
+   "CERT": 19450,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3709"
+  },
+  {
+   "FAILDATE": "11/6/2009",
+   "CERT": 22286,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3710"
+  },
+  {
+   "FAILDATE": "11/6/2009",
+   "CERT": 30329,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3711"
+  },
+  {
+   "FAILDATE": "11/6/2009",
+   "CERT": 32469,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3712"
+  },
+  {
+   "FAILDATE": "11/6/2009",
+   "CERT": 35074,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3713"
+  },
+  {
+   "FAILDATE": "11/13/2009",
+   "CERT": 22427,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3714"
+  },
+  {
+   "FAILDATE": "11/13/2009",
+   "CERT": 32267,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3715"
+  },
+  {
+   "FAILDATE": "11/13/2009",
+   "CERT": 57914,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3716"
+  },
+  {
+   "FAILDATE": "11/20/2009",
+   "CERT": 58016,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3717"
+  },
+  {
+   "FAILDATE": "12/4/2009",
+   "CERT": 10440,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3718"
+  },
+  {
+   "FAILDATE": "12/4/2009",
+   "CERT": 12080,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3719"
+  },
+  {
+   "FAILDATE": "12/4/2009",
+   "CERT": 26290,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3720"
+  },
+  {
+   "FAILDATE": "12/4/2009",
+   "CERT": 29776,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3721"
+  },
+  {
+   "FAILDATE": "12/4/2009",
+   "CERT": 32583,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3722"
+  },
+  {
+   "FAILDATE": "12/4/2009",
+   "CERT": 34663,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3723"
+  },
+  {
+   "FAILDATE": "12/11/2009",
+   "CERT": 4731,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3724"
+  },
+  {
+   "FAILDATE": "12/11/2009",
+   "CERT": 22846,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3725"
+  },
+  {
+   "FAILDATE": "12/11/2009",
+   "CERT": 58399,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3726"
+  },
+  {
+   "FAILDATE": "12/18/2009",
+   "CERT": 1006,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3727"
+  },
+  {
+   "FAILDATE": "12/18/2009",
+   "CERT": 26348,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3728"
+  },
+  {
+   "FAILDATE": "12/18/2009",
+   "CERT": 26820,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3729"
+  },
+  {
+   "FAILDATE": "12/18/2009",
+   "CERT": 28536,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3730"
+  },
+  {
+   "FAILDATE": "12/18/2009",
+   "CERT": 32167,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3731"
+  },
+  {
+   "FAILDATE": "12/18/2009",
+   "CERT": 32276,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3732"
+  },
+  {
+   "FAILDATE": "12/18/2009",
+   "CERT": 58315,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2009",
+   "ID": "3733"
+  },
+  {
+   "FAILDATE": "1/8/2010",
+   "CERT": 22977,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3734"
+  },
+  {
+   "FAILDATE": "1/15/2010",
+   "CERT": 1252,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3735"
+  },
+  {
+   "FAILDATE": "1/15/2010",
+   "CERT": 17522,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3736"
+  },
+  {
+   "FAILDATE": "1/15/2010",
+   "CERT": 34705,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3737"
+  },
+  {
+   "FAILDATE": "1/22/2010",
+   "CERT": 8265,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3738"
+  },
+  {
+   "FAILDATE": "1/22/2010",
+   "CERT": 20501,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3739"
+  },
+  {
+   "FAILDATE": "1/22/2010",
+   "CERT": 22469,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3740"
+  },
+  {
+   "FAILDATE": "1/22/2010",
+   "CERT": 32498,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3741"
+  },
+  {
+   "FAILDATE": "1/22/2010",
+   "CERT": 57147,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3742"
+  },
+  {
+   "FAILDATE": "1/29/2010",
+   "CERT": 5672,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3743"
+  },
+  {
+   "FAILDATE": "1/29/2010",
+   "CERT": 5702,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3744"
+  },
+  {
+   "FAILDATE": "1/29/2010",
+   "CERT": 16133,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3745"
+  },
+  {
+   "FAILDATE": "1/29/2010",
+   "CERT": 16480,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3746"
+  },
+  {
+   "FAILDATE": "1/29/2010",
+   "CERT": 16730,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3747"
+  },
+  {
+   "FAILDATE": "1/29/2010",
+   "CERT": 23011,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3748"
+  },
+  {
+   "FAILDATE": "2/5/2010",
+   "CERT": 15448,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3749"
+  },
+  {
+   "FAILDATE": "2/19/2010",
+   "CERT": 3287,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3750"
+  },
+  {
+   "FAILDATE": "2/19/2010",
+   "CERT": 29952,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3751"
+  },
+  {
+   "FAILDATE": "2/19/2010",
+   "CERT": 32423,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3752"
+  },
+  {
+   "FAILDATE": "2/19/2010",
+   "CERT": 57586,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3753"
+  },
+  {
+   "FAILDATE": "2/26/2010",
+   "CERT": 38129,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3754"
+  },
+  {
+   "FAILDATE": "2/26/2010",
+   "CERT": 58352,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3755"
+  },
+  {
+   "FAILDATE": "3/5/2010",
+   "CERT": 9268,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3756"
+  },
+  {
+   "FAILDATE": "3/5/2010",
+   "CERT": 27126,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3757"
+  },
+  {
+   "FAILDATE": "3/5/2010",
+   "CERT": 34430,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3758"
+  },
+  {
+   "FAILDATE": "3/5/2010",
+   "CERT": 34976,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3759"
+  },
+  {
+   "FAILDATE": "3/11/2010",
+   "CERT": 58071,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3760"
+  },
+  {
+   "FAILDATE": "3/12/2010",
+   "CERT": 27096,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3761"
+  },
+  {
+   "FAILDATE": "3/12/2010",
+   "CERT": 29561,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3762"
+  },
+  {
+   "FAILDATE": "3/12/2010",
+   "CERT": 58182,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3763"
+  },
+  {
+   "FAILDATE": "3/19/2010",
+   "CERT": 8221,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3764"
+  },
+  {
+   "FAILDATE": "3/19/2010",
+   "CERT": 10054,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3765"
+  },
+  {
+   "FAILDATE": "3/19/2010",
+   "CERT": 18806,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3766"
+  },
+  {
+   "FAILDATE": "3/19/2010",
+   "CERT": 24957,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3767"
+  },
+  {
+   "FAILDATE": "3/19/2010",
+   "CERT": 33535,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3768"
+  },
+  {
+   "FAILDATE": "3/19/2010",
+   "CERT": 33989,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3769"
+  },
+  {
+   "FAILDATE": "3/19/2010",
+   "CERT": 58104,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3770"
+  },
+  {
+   "FAILDATE": "3/26/2010",
+   "CERT": 34678,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3771"
+  },
+  {
+   "FAILDATE": "3/26/2010",
+   "CERT": 34684,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3772"
+  },
+  {
+   "FAILDATE": "3/26/2010",
+   "CERT": 57060,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3773"
+  },
+  {
+   "FAILDATE": "3/26/2010",
+   "CERT": 57399,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3774"
+  },
+  {
+   "FAILDATE": "4/9/2010",
+   "CERT": 34242,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3775"
+  },
+  {
+   "FAILDATE": "4/16/2010",
+   "CERT": 21521,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3776"
+  },
+  {
+   "FAILDATE": "4/16/2010",
+   "CERT": 23876,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3777"
+  },
+  {
+   "FAILDATE": "4/16/2010",
+   "CERT": 24067,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3778"
+  },
+  {
+   "FAILDATE": "4/16/2010",
+   "CERT": 26619,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3779"
+  },
+  {
+   "FAILDATE": "4/16/2010",
+   "CERT": 28886,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3780"
+  },
+  {
+   "FAILDATE": "4/16/2010",
+   "CERT": 33493,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3781"
+  },
+  {
+   "FAILDATE": "4/16/2010",
+   "CERT": 34878,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3782"
+  },
+  {
+   "FAILDATE": "4/16/2010",
+   "CERT": 57724,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3783"
+  },
+  {
+   "FAILDATE": "4/23/2010",
+   "CERT": 3735,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3784"
+  },
+  {
+   "FAILDATE": "4/23/2010",
+   "CERT": 10888,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3785"
+  },
+  {
+   "FAILDATE": "4/23/2010",
+   "CERT": 22853,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3786"
+  },
+  {
+   "FAILDATE": "4/23/2010",
+   "CERT": 30600,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3787"
+  },
+  {
+   "FAILDATE": "4/23/2010",
+   "CERT": 34658,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3788"
+  },
+  {
+   "FAILDATE": "4/23/2010",
+   "CERT": 34821,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3789"
+  },
+  {
+   "FAILDATE": "4/23/2010",
+   "CERT": 58429,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3790"
+  },
+  {
+   "FAILDATE": "4/30/2010",
+   "CERT": 17792,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3791"
+  },
+  {
+   "FAILDATE": "4/30/2010",
+   "CERT": 22710,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3792"
+  },
+  {
+   "FAILDATE": "4/30/2010",
+   "CERT": 27150,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3793"
+  },
+  {
+   "FAILDATE": "4/30/2010",
+   "CERT": 30005,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3794"
+  },
+  {
+   "FAILDATE": "4/30/2010",
+   "CERT": 31027,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3795"
+  },
+  {
+   "FAILDATE": "4/30/2010",
+   "CERT": 32185,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3796"
+  },
+  {
+   "FAILDATE": "4/30/2010",
+   "CERT": 58362,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3797"
+  },
+  {
+   "FAILDATE": "5/7/2010",
+   "CERT": 14246,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3798"
+  },
+  {
+   "FAILDATE": "5/7/2010",
+   "CERT": 16476,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3799"
+  },
+  {
+   "FAILDATE": "5/7/2010",
+   "CERT": 35517,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3800"
+  },
+  {
+   "FAILDATE": "5/7/2010",
+   "CERT": 57697,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3801"
+  },
+  {
+   "FAILDATE": "5/14/2010",
+   "CERT": 18117,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3802"
+  },
+  {
+   "FAILDATE": "5/14/2010",
+   "CERT": 34255,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3803"
+  },
+  {
+   "FAILDATE": "5/14/2010",
+   "CERT": 35114,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3804"
+  },
+  {
+   "FAILDATE": "5/14/2010",
+   "CERT": 35586,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3805"
+  },
+  {
+   "FAILDATE": "5/21/2010",
+   "CERT": 57735,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3806"
+  },
+  {
+   "FAILDATE": "5/28/2010",
+   "CERT": 34785,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3807"
+  },
+  {
+   "FAILDATE": "5/28/2010",
+   "CERT": 35106,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3808"
+  },
+  {
+   "FAILDATE": "5/28/2010",
+   "CERT": 57315,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3809"
+  },
+  {
+   "FAILDATE": "5/28/2010",
+   "CERT": 57360,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3810"
+  },
+  {
+   "FAILDATE": "5/28/2010",
+   "CERT": 57814,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3811"
+  },
+  {
+   "FAILDATE": "6/4/2010",
+   "CERT": 15814,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3812"
+  },
+  {
+   "FAILDATE": "6/4/2010",
+   "CERT": 29341,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3813"
+  },
+  {
+   "FAILDATE": "6/4/2010",
+   "CERT": 31813,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3814"
+  },
+  {
+   "FAILDATE": "6/11/2010",
+   "CERT": 32955,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3815"
+  },
+  {
+   "FAILDATE": "6/18/2010",
+   "CERT": 57110,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3816"
+  },
+  {
+   "FAILDATE": "6/25/2010",
+   "CERT": 26563,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3817"
+  },
+  {
+   "FAILDATE": "6/25/2010",
+   "CERT": 34152,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3818"
+  },
+  {
+   "FAILDATE": "6/25/2010",
+   "CERT": 35279,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3819"
+  },
+  {
+   "FAILDATE": "7/9/2010",
+   "CERT": 11636,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3820"
+  },
+  {
+   "FAILDATE": "7/9/2010",
+   "CERT": 32456,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3821"
+  },
+  {
+   "FAILDATE": "7/9/2010",
+   "CERT": 35462,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3822"
+  },
+  {
+   "FAILDATE": "7/9/2010",
+   "CERT": 58072,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3823"
+  },
+  {
+   "FAILDATE": "7/16/2010",
+   "CERT": 25172,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3824"
+  },
+  {
+   "FAILDATE": "7/16/2010",
+   "CERT": 28136,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3825"
+  },
+  {
+   "FAILDATE": "7/16/2010",
+   "CERT": 28864,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3826"
+  },
+  {
+   "FAILDATE": "7/16/2010",
+   "CERT": 32280,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3827"
+  },
+  {
+   "FAILDATE": "7/16/2010",
+   "CERT": 32571,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3828"
+  },
+  {
+   "FAILDATE": "7/16/2010",
+   "CERT": 35383,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3829"
+  },
+  {
+   "FAILDATE": "7/23/2010",
+   "CERT": 10506,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3830"
+  },
+  {
+   "FAILDATE": "7/23/2010",
+   "CERT": 17837,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3831"
+  },
+  {
+   "FAILDATE": "7/23/2010",
+   "CERT": 23181,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3832"
+  },
+  {
+   "FAILDATE": "7/23/2010",
+   "CERT": 27559,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3833"
+  },
+  {
+   "FAILDATE": "7/23/2010",
+   "CERT": 32536,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3834"
+  },
+  {
+   "FAILDATE": "7/23/2010",
+   "CERT": 34486,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3835"
+  },
+  {
+   "FAILDATE": "7/23/2010",
+   "CERT": 35434,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3836"
+  },
+  {
+   "FAILDATE": "7/30/2010",
+   "CERT": 9619,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3837"
+  },
+  {
+   "FAILDATE": "7/30/2010",
+   "CERT": 22643,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3838"
+  },
+  {
+   "FAILDATE": "7/30/2010",
+   "CERT": 31964,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3839"
+  },
+  {
+   "FAILDATE": "7/30/2010",
+   "CERT": 57658,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3840"
+  },
+  {
+   "FAILDATE": "7/30/2010",
+   "CERT": 57669,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3841"
+  },
+  {
+   "FAILDATE": "8/6/2010",
+   "CERT": 34231,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3842"
+  },
+  {
+   "FAILDATE": "8/13/2010",
+   "CERT": 17599,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3843"
+  },
+  {
+   "FAILDATE": "8/20/2010",
+   "CERT": 15640,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3844"
+  },
+  {
+   "FAILDATE": "8/20/2010",
+   "CERT": 25266,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3845"
+  },
+  {
+   "FAILDATE": "8/20/2010",
+   "CERT": 27090,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3846"
+  },
+  {
+   "FAILDATE": "8/20/2010",
+   "CERT": 27259,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3847"
+  },
+  {
+   "FAILDATE": "8/20/2010",
+   "CERT": 27344,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3848"
+  },
+  {
+   "FAILDATE": "8/20/2010",
+   "CERT": 31623,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3849"
+  },
+  {
+   "FAILDATE": "8/20/2010",
+   "CERT": 32165,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3850"
+  },
+  {
+   "FAILDATE": "8/20/2010",
+   "CERT": 33219,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3851"
+  },
+  {
+   "FAILDATE": "9/10/2010",
+   "CERT": 35061,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3852"
+  },
+  {
+   "FAILDATE": "9/17/2010",
+   "CERT": 182,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3853"
+  },
+  {
+   "FAILDATE": "9/17/2010",
+   "CERT": 27808,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3854"
+  },
+  {
+   "FAILDATE": "9/17/2010",
+   "CERT": 28612,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3855"
+  },
+  {
+   "FAILDATE": "9/17/2010",
+   "CERT": 57107,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3856"
+  },
+  {
+   "FAILDATE": "9/17/2010",
+   "CERT": 57448,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3857"
+  },
+  {
+   "FAILDATE": "9/17/2010",
+   "CERT": 58197,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3858"
+  },
+  {
+   "FAILDATE": "9/24/2010",
+   "CERT": 35053,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3859"
+  },
+  {
+   "FAILDATE": "9/24/2010",
+   "CERT": 58308,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3860"
+  },
+  {
+   "FAILDATE": "10/1/2010",
+   "CERT": 21777,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3861"
+  },
+  {
+   "FAILDATE": "10/1/2010",
+   "CERT": 35250,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3862"
+  },
+  {
+   "FAILDATE": "10/15/2010",
+   "CERT": 30898,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3863"
+  },
+  {
+   "FAILDATE": "10/15/2010",
+   "CERT": 34016,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3864"
+  },
+  {
+   "FAILDATE": "10/15/2010",
+   "CERT": 58205,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3865"
+  },
+  {
+   "FAILDATE": "10/22/2010",
+   "CERT": 2119,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3866"
+  },
+  {
+   "FAILDATE": "10/22/2010",
+   "CERT": 16089,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3867"
+  },
+  {
+   "FAILDATE": "10/22/2010",
+   "CERT": 22173,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3868"
+  },
+  {
+   "FAILDATE": "10/22/2010",
+   "CERT": 27573,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3869"
+  },
+  {
+   "FAILDATE": "10/22/2010",
+   "CERT": 32251,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3870"
+  },
+  {
+   "FAILDATE": "10/22/2010",
+   "CERT": 32582,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3871"
+  },
+  {
+   "FAILDATE": "10/22/2010",
+   "CERT": 33904,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3872"
+  },
+  {
+   "FAILDATE": "11/5/2010",
+   "CERT": 31263,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3873"
+  },
+  {
+   "FAILDATE": "11/5/2010",
+   "CERT": 34411,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3874"
+  },
+  {
+   "FAILDATE": "11/5/2010",
+   "CERT": 57885,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3875"
+  },
+  {
+   "FAILDATE": "11/5/2010",
+   "CERT": 58087,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3876"
+  },
+  {
+   "FAILDATE": "11/12/2010",
+   "CERT": 14580,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3877"
+  },
+  {
+   "FAILDATE": "11/12/2010",
+   "CERT": 35463,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3878"
+  },
+  {
+   "FAILDATE": "11/12/2010",
+   "CERT": 57831,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3879"
+  },
+  {
+   "FAILDATE": "11/19/2010",
+   "CERT": 5287,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3880"
+  },
+  {
+   "FAILDATE": "11/19/2010",
+   "CERT": 20340,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3881"
+  },
+  {
+   "FAILDATE": "11/19/2010",
+   "CERT": 35078,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3882"
+  },
+  {
+   "FAILDATE": "12/10/2010",
+   "CERT": 34673,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3883"
+  },
+  {
+   "FAILDATE": "12/10/2010",
+   "CERT": 35561,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3884"
+  },
+  {
+   "FAILDATE": "12/17/2010",
+   "CERT": 19040,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3885"
+  },
+  {
+   "FAILDATE": "12/17/2010",
+   "CERT": 23306,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3886"
+  },
+  {
+   "FAILDATE": "12/17/2010",
+   "CERT": 34578,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3887"
+  },
+  {
+   "FAILDATE": "12/17/2010",
+   "CERT": 35065,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3888"
+  },
+  {
+   "FAILDATE": "12/17/2010",
+   "CERT": 58052,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3889"
+  },
+  {
+   "FAILDATE": "12/17/2010",
+   "CERT": 58495,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2010",
+   "ID": "3890"
+  },
+  {
+   "FAILDATE": "1/7/2011",
+   "CERT": 34965,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3891"
+  },
+  {
+   "FAILDATE": "1/7/2011",
+   "CERT": 57820,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3892"
+  },
+  {
+   "FAILDATE": "1/14/2011",
+   "CERT": 57440,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3893"
+  },
+  {
+   "FAILDATE": "1/21/2011",
+   "CERT": 19758,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3894"
+  },
+  {
+   "FAILDATE": "1/21/2011",
+   "CERT": 31293,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3895"
+  },
+  {
+   "FAILDATE": "1/21/2011",
+   "CERT": 34516,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3896"
+  },
+  {
+   "FAILDATE": "1/21/2011",
+   "CERT": 57868,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3897"
+  },
+  {
+   "FAILDATE": "1/28/2011",
+   "CERT": 2303,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3898"
+  },
+  {
+   "FAILDATE": "1/28/2011",
+   "CERT": 5328,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3899"
+  },
+  {
+   "FAILDATE": "1/28/2011",
+   "CERT": 12261,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3900"
+  },
+  {
+   "FAILDATE": "1/28/2011",
+   "CERT": 57646,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3901"
+  },
+  {
+   "FAILDATE": "2/4/2011",
+   "CERT": 35242,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3902"
+  },
+  {
+   "FAILDATE": "2/4/2011",
+   "CERT": 57432,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3903"
+  },
+  {
+   "FAILDATE": "2/4/2011",
+   "CERT": 57948,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3904"
+  },
+  {
+   "FAILDATE": "2/11/2011",
+   "CERT": 13272,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3905"
+  },
+  {
+   "FAILDATE": "2/11/2011",
+   "CERT": 14939,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3906"
+  },
+  {
+   "FAILDATE": "2/11/2011",
+   "CERT": 34692,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3907"
+  },
+  {
+   "FAILDATE": "2/11/2011",
+   "CERT": 35478,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3908"
+  },
+  {
+   "FAILDATE": "2/18/2011",
+   "CERT": 151,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3909"
+  },
+  {
+   "FAILDATE": "2/18/2011",
+   "CERT": 34601,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3910"
+  },
+  {
+   "FAILDATE": "2/18/2011",
+   "CERT": 34783,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3911"
+  },
+  {
+   "FAILDATE": "2/18/2011",
+   "CERT": 57855,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3912"
+  },
+  {
+   "FAILDATE": "2/25/2011",
+   "CERT": 34187,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3913"
+  },
+  {
+   "FAILDATE": "3/11/2011",
+   "CERT": 4077,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3914"
+  },
+  {
+   "FAILDATE": "3/11/2011",
+   "CERT": 34818,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3915"
+  },
+  {
+   "FAILDATE": "3/25/2011",
+   "CERT": 34292,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3916"
+  },
+  {
+   "FAILDATE": "4/8/2011",
+   "CERT": 10086,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3917"
+  },
+  {
+   "FAILDATE": "4/8/2011",
+   "CERT": 35418,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3918"
+  },
+  {
+   "FAILDATE": "4/15/2011",
+   "CERT": 14273,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3919"
+  },
+  {
+   "FAILDATE": "4/15/2011",
+   "CERT": 17750,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3920"
+  },
+  {
+   "FAILDATE": "4/15/2011",
+   "CERT": 19794,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3921"
+  },
+  {
+   "FAILDATE": "4/15/2011",
+   "CERT": 21495,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3922"
+  },
+  {
+   "FAILDATE": "4/15/2011",
+   "CERT": 24099,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3923"
+  },
+  {
+   "FAILDATE": "4/15/2011",
+   "CERT": 57705,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3924"
+  },
+  {
+   "FAILDATE": "4/29/2011",
+   "CERT": 19797,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3925"
+  },
+  {
+   "FAILDATE": "4/29/2011",
+   "CERT": 26297,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3926"
+  },
+  {
+   "FAILDATE": "4/29/2011",
+   "CERT": 34234,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3927"
+  },
+  {
+   "FAILDATE": "4/29/2011",
+   "CERT": 57625,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3928"
+  },
+  {
+   "FAILDATE": "4/29/2011",
+   "CERT": 58539,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3929"
+  },
+  {
+   "FAILDATE": "5/6/2011",
+   "CERT": 34898,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3930"
+  },
+  {
+   "FAILDATE": "5/20/2011",
+   "CERT": 513,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3931"
+  },
+  {
+   "FAILDATE": "5/20/2011",
+   "CERT": 57213,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3932"
+  },
+  {
+   "FAILDATE": "5/20/2011",
+   "CERT": 57647,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3933"
+  },
+  {
+   "FAILDATE": "5/27/2011",
+   "CERT": 23626,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3934"
+  },
+  {
+   "FAILDATE": "6/3/2011",
+   "CERT": 58420,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3935"
+  },
+  {
+   "FAILDATE": "6/17/2011",
+   "CERT": 19237,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3936"
+  },
+  {
+   "FAILDATE": "6/17/2011",
+   "CERT": 27583,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3937"
+  },
+  {
+   "FAILDATE": "6/24/2011",
+   "CERT": 57593,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3938"
+  },
+  {
+   "FAILDATE": "7/8/2011",
+   "CERT": 27935,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3939"
+  },
+  {
+   "FAILDATE": "7/8/2011",
+   "CERT": 34522,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3940"
+  },
+  {
+   "FAILDATE": "7/8/2011",
+   "CERT": 57835,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3941"
+  },
+  {
+   "FAILDATE": "7/15/2011",
+   "CERT": 19554,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3942"
+  },
+  {
+   "FAILDATE": "7/15/2011",
+   "CERT": 34870,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3943"
+  },
+  {
+   "FAILDATE": "7/15/2011",
+   "CERT": 57442,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3944"
+  },
+  {
+   "FAILDATE": "7/15/2011",
+   "CERT": 58238,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3945"
+  },
+  {
+   "FAILDATE": "7/22/2011",
+   "CERT": 2994,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3946"
+  },
+  {
+   "FAILDATE": "7/22/2011",
+   "CERT": 35244,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3947"
+  },
+  {
+   "FAILDATE": "7/22/2011",
+   "CERT": 58056,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3948"
+  },
+  {
+   "FAILDATE": "7/29/2011",
+   "CERT": 4392,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3949"
+  },
+  {
+   "FAILDATE": "7/29/2011",
+   "CERT": 58222,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3950"
+  },
+  {
+   "FAILDATE": "7/29/2011",
+   "CERT": 58283,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3951"
+  },
+  {
+   "FAILDATE": "8/5/2011",
+   "CERT": 22528,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3952"
+  },
+  {
+   "FAILDATE": "8/5/2011",
+   "CERT": 22637,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3953"
+  },
+  {
+   "FAILDATE": "8/12/2011",
+   "CERT": 4744,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3954"
+  },
+  {
+   "FAILDATE": "8/18/2011",
+   "CERT": 34130,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3955"
+  },
+  {
+   "FAILDATE": "8/19/2011",
+   "CERT": 35356,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3956"
+  },
+  {
+   "FAILDATE": "8/19/2011",
+   "CERT": 57212,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3957"
+  },
+  {
+   "FAILDATE": "8/19/2011",
+   "CERT": 57239,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3958"
+  },
+  {
+   "FAILDATE": "9/2/2011",
+   "CERT": 58226,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3959"
+  },
+  {
+   "FAILDATE": "9/2/2011",
+   "CERT": 58273,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3960"
+  },
+  {
+   "FAILDATE": "9/9/2011",
+   "CERT": 25155,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3961"
+  },
+  {
+   "FAILDATE": "9/23/2011",
+   "CERT": 20408,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3962"
+  },
+  {
+   "FAILDATE": "9/23/2011",
+   "CERT": 33983,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3963"
+  },
+  {
+   "FAILDATE": "9/30/2011",
+   "CERT": 33513,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3964"
+  },
+  {
+   "FAILDATE": "10/7/2011",
+   "CERT": 10216,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3965"
+  },
+  {
+   "FAILDATE": "10/7/2011",
+   "CERT": 20115,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3966"
+  },
+  {
+   "FAILDATE": "10/14/2011",
+   "CERT": 32347,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3967"
+  },
+  {
+   "FAILDATE": "10/14/2011",
+   "CERT": 35395,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3968"
+  },
+  {
+   "FAILDATE": "10/14/2011",
+   "CERT": 57256,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3969"
+  },
+  {
+   "FAILDATE": "10/14/2011",
+   "CERT": 58046,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3970"
+  },
+  {
+   "FAILDATE": "10/21/2011",
+   "CERT": 21132,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3971"
+  },
+  {
+   "FAILDATE": "10/21/2011",
+   "CERT": 34392,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3972"
+  },
+  {
+   "FAILDATE": "10/21/2011",
+   "CERT": 57036,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3973"
+  },
+  {
+   "FAILDATE": "10/21/2011",
+   "CERT": 57537,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3974"
+  },
+  {
+   "FAILDATE": "10/28/2011",
+   "CERT": 57759,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3975"
+  },
+  {
+   "FAILDATE": "11/4/2011",
+   "CERT": 19397,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3976"
+  },
+  {
+   "FAILDATE": "11/4/2011",
+   "CERT": 57087,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3977"
+  },
+  {
+   "FAILDATE": "11/10/2011",
+   "CERT": 57860,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3978"
+  },
+  {
+   "FAILDATE": "11/18/2011",
+   "CERT": 14194,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3979"
+  },
+  {
+   "FAILDATE": "11/18/2011",
+   "CERT": 19657,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3980"
+  },
+  {
+   "FAILDATE": "12/16/2011",
+   "CERT": 57917,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3981"
+  },
+  {
+   "FAILDATE": "12/16/2011",
+   "CERT": 58343,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2011",
+   "ID": "3982"
+  },
+  {
+   "FAILDATE": "1/20/2012",
+   "CERT": 19252,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3983"
+  },
+  {
+   "FAILDATE": "1/20/2012",
+   "CERT": 31581,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3984"
+  },
+  {
+   "FAILDATE": "1/20/2012",
+   "CERT": 57186,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3985"
+  },
+  {
+   "FAILDATE": "1/27/2012",
+   "CERT": 16579,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3986"
+  },
+  {
+   "FAILDATE": "1/27/2012",
+   "CERT": 19869,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3987"
+  },
+  {
+   "FAILDATE": "1/27/2012",
+   "CERT": 34823,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3988"
+  },
+  {
+   "FAILDATE": "1/27/2012",
+   "CERT": 35296,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3989"
+  },
+  {
+   "FAILDATE": "2/10/2012",
+   "CERT": 23187,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3990"
+  },
+  {
+   "FAILDATE": "2/10/2012",
+   "CERT": 29761,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3991"
+  },
+  {
+   "FAILDATE": "2/24/2012",
+   "CERT": 5687,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3992"
+  },
+  {
+   "FAILDATE": "2/24/2012",
+   "CERT": 29178,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3993"
+  },
+  {
+   "FAILDATE": "3/2/2012",
+   "CERT": 34046,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3994"
+  },
+  {
+   "FAILDATE": "3/9/2012",
+   "CERT": 57597,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3995"
+  },
+  {
+   "FAILDATE": "3/23/2012",
+   "CERT": 35419,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3996"
+  },
+  {
+   "FAILDATE": "3/23/2012",
+   "CERT": 58068,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3997"
+  },
+  {
+   "FAILDATE": "3/30/2012",
+   "CERT": 33883,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3998"
+  },
+  {
+   "FAILDATE": "4/20/2012",
+   "CERT": 35527,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "3999"
+  },
+  {
+   "FAILDATE": "4/27/2012",
+   "CERT": 23632,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4000"
+  },
+  {
+   "FAILDATE": "4/27/2012",
+   "CERT": 26759,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4001"
+  },
+  {
+   "FAILDATE": "4/27/2012",
+   "CERT": 31495,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4002"
+  },
+  {
+   "FAILDATE": "4/27/2012",
+   "CERT": 32503,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4003"
+  },
+  {
+   "FAILDATE": "4/27/2012",
+   "CERT": 57766,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4004"
+  },
+  {
+   "FAILDATE": "5/4/2012",
+   "CERT": 23156,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4005"
+  },
+  {
+   "FAILDATE": "5/18/2012",
+   "CERT": 35224,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4006"
+  },
+  {
+   "FAILDATE": "6/8/2012",
+   "CERT": 416,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4007"
+  },
+  {
+   "FAILDATE": "6/8/2012",
+   "CERT": 9257,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4008"
+  },
+  {
+   "FAILDATE": "6/8/2012",
+   "CERT": 34515,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4009"
+  },
+  {
+   "FAILDATE": "6/8/2012",
+   "CERT": 35372,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4010"
+  },
+  {
+   "FAILDATE": "6/15/2012",
+   "CERT": 1690,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4011"
+  },
+  {
+   "FAILDATE": "6/15/2012",
+   "CERT": 27405,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4012"
+  },
+  {
+   "FAILDATE": "6/15/2012",
+   "CERT": 35299,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4013"
+  },
+  {
+   "FAILDATE": "7/6/2012",
+   "CERT": 19498,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4014"
+  },
+  {
+   "FAILDATE": "7/13/2012",
+   "CERT": 1056,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4015"
+  },
+  {
+   "FAILDATE": "7/20/2012",
+   "CERT": 1361,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4016"
+  },
+  {
+   "FAILDATE": "7/20/2012",
+   "CERT": 27986,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4017"
+  },
+  {
+   "FAILDATE": "7/20/2012",
+   "CERT": 32711,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4018"
+  },
+  {
+   "FAILDATE": "7/20/2012",
+   "CERT": 57096,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4019"
+  },
+  {
+   "FAILDATE": "7/20/2012",
+   "CERT": 57847,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4020"
+  },
+  {
+   "FAILDATE": "7/27/2012",
+   "CERT": 16240,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4021"
+  },
+  {
+   "FAILDATE": "8/3/2012",
+   "CERT": 28243,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4022"
+  },
+  {
+   "FAILDATE": "9/7/2012",
+   "CERT": 35246,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4023"
+  },
+  {
+   "FAILDATE": "9/14/2012",
+   "CERT": 27316,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4024"
+  },
+  {
+   "FAILDATE": "9/28/2012",
+   "CERT": 20685,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4025"
+  },
+  {
+   "FAILDATE": "10/19/2012",
+   "CERT": 19189,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4026"
+  },
+  {
+   "FAILDATE": "10/19/2012",
+   "CERT": 28144,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4027"
+  },
+  {
+   "FAILDATE": "10/19/2012",
+   "CERT": 58073,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4028"
+  },
+  {
+   "FAILDATE": "10/26/2012",
+   "CERT": 27148,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4029"
+  },
+  {
+   "FAILDATE": "11/2/2012",
+   "CERT": 3731,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4030"
+  },
+  {
+   "FAILDATE": "11/2/2012",
+   "CERT": 35009,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4031"
+  },
+  {
+   "FAILDATE": "11/16/2012",
+   "CERT": 57928,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4032"
+  },
+  {
+   "FAILDATE": "12/14/2012",
+   "CERT": 27331,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2012",
+   "ID": "4033"
+  },
+  {
+   "FAILDATE": "1/11/2013",
+   "CERT": 33997,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4034"
+  },
+  {
+   "FAILDATE": "1/18/2013",
+   "CERT": 57157,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4035"
+  },
+  {
+   "FAILDATE": "2/15/2013",
+   "CERT": 22476,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4036"
+  },
+  {
+   "FAILDATE": "3/8/2013",
+   "CERT": 16431,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4037"
+  },
+  {
+   "FAILDATE": "4/5/2013",
+   "CERT": 58066,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4038"
+  },
+  {
+   "FAILDATE": "4/19/2013",
+   "CERT": 26680,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4039"
+  },
+  {
+   "FAILDATE": "4/19/2013",
+   "CERT": 29594,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4040"
+  },
+  {
+   "FAILDATE": "4/19/2013",
+   "CERT": 58034,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4041"
+  },
+  {
+   "FAILDATE": "4/26/2013",
+   "CERT": 21649,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4042"
+  },
+  {
+   "FAILDATE": "4/26/2013",
+   "CERT": 57158,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4043"
+  },
+  {
+   "FAILDATE": "5/10/2013",
+   "CERT": 58185,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4044"
+  },
+  {
+   "FAILDATE": "5/10/2013",
+   "CERT": 58701,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4045"
+  },
+  {
+   "FAILDATE": "5/14/2013",
+   "CERT": 34527,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4046"
+  },
+  {
+   "FAILDATE": "5/31/2013",
+   "CERT": 35386,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4047"
+  },
+  {
+   "FAILDATE": "6/6/2013",
+   "CERT": 58358,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4048"
+  },
+  {
+   "FAILDATE": "6/7/2013",
+   "CERT": 34789,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4049"
+  },
+  {
+   "FAILDATE": "8/2/2013",
+   "CERT": 34943,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4050"
+  },
+  {
+   "FAILDATE": "8/9/2013",
+   "CERT": 35016,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4051"
+  },
+  {
+   "FAILDATE": "8/23/2013",
+   "CERT": 19849,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4052"
+  },
+  {
+   "FAILDATE": "8/23/2013",
+   "CERT": 34707,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4053"
+  },
+  {
+   "FAILDATE": "9/13/2013",
+   "CERT": 14318,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4054"
+  },
+  {
+   "FAILDATE": "9/13/2013",
+   "CERT": 57041,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4055"
+  },
+  {
+   "FAILDATE": "10/30/2013",
+   "CERT": 14794,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4056"
+  },
+  {
+   "FAILDATE": "12/13/2013",
+   "CERT": 57431,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2013",
+   "ID": "4057"
+  },
+  {
+   "FAILDATE": "1/17/2014",
+   "CERT": 5732,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4058"
+  },
+  {
+   "FAILDATE": "1/24/2014",
+   "CERT": 17967,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4059"
+  },
+  {
+   "FAILDATE": "1/31/2014",
+   "CERT": 34296,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4060"
+  },
+  {
+   "FAILDATE": "2/28/2014",
+   "CERT": 35096,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4061"
+  },
+  {
+   "FAILDATE": "2/28/2014",
+   "CERT": 58531,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4062"
+  },
+  {
+   "FAILDATE": "4/25/2014",
+   "CERT": 15062,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4063"
+  },
+  {
+   "FAILDATE": "5/16/2014",
+   "CERT": 57866,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4064"
+  },
+  {
+   "FAILDATE": "5/23/2014",
+   "CERT": 32284,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4065"
+  },
+  {
+   "FAILDATE": "5/30/2014",
+   "CERT": 32368,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4066"
+  },
+  {
+   "FAILDATE": "6/20/2014",
+   "CERT": 10450,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4067"
+  },
+  {
+   "FAILDATE": "6/20/2014",
+   "CERT": 21793,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4068"
+  },
+  {
+   "FAILDATE": "6/27/2014",
+   "CERT": 12483,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4069"
+  },
+  {
+   "FAILDATE": "7/18/2014",
+   "CERT": 58125,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4070"
+  },
+  {
+   "FAILDATE": "7/25/2014",
+   "CERT": 28462,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4071"
+  },
+  {
+   "FAILDATE": "10/17/2014",
+   "CERT": 4862,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4072"
+  },
+  {
+   "FAILDATE": "10/24/2014",
+   "CERT": 916,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4073"
+  },
+  {
+   "FAILDATE": "11/7/2014",
+   "CERT": 34738,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4074"
+  },
+  {
+   "FAILDATE": "12/19/2014",
+   "CERT": 34983,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2014",
+   "ID": "4075"
+  },
+  {
+   "FAILDATE": "1/16/2015",
+   "CERT": 17557,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2015",
+   "ID": "4076"
+  },
+  {
+   "FAILDATE": "1/23/2015",
+   "CERT": 20290,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2015",
+   "ID": "4077"
+  },
+  {
+   "FAILDATE": "2/13/2015",
+   "CERT": 33938,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2015",
+   "ID": "4078"
+  },
+  {
+   "FAILDATE": "2/27/2015",
+   "CERT": 32102,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2015",
+   "ID": "4079"
+  },
+  {
+   "FAILDATE": "5/8/2015",
+   "CERT": 57772,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2015",
+   "ID": "4080"
+  },
+  {
+   "FAILDATE": "7/10/2015",
+   "CERT": 34112,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2015",
+   "ID": "4081"
+  },
+  {
+   "FAILDATE": "10/2/2015",
+   "CERT": 35156,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2015",
+   "ID": "4082"
+  },
+  {
+   "FAILDATE": "10/2/2015",
+   "CERT": 35259,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2015",
+   "ID": "4083"
+  },
+  {
+   "FAILDATE": "3/11/2016",
+   "CERT": 20364,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2016",
+   "ID": "4084"
+  },
+  {
+   "FAILDATE": "4/29/2016",
+   "CERT": 9956,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2016",
+   "ID": "4085"
+  },
+  {
+   "FAILDATE": "5/6/2016",
+   "CERT": 35312,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2016",
+   "ID": "4086"
+  },
+  {
+   "FAILDATE": "8/19/2016",
+   "CERT": 11297,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2016",
+   "ID": "4087"
+  },
+  {
+   "FAILDATE": "9/23/2016",
+   "CERT": 91,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2016",
+   "ID": "4088"
+  },
+  {
+   "FAILDATE": "1/13/2017",
+   "CERT": 34951,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2017",
+   "ID": "4089"
+  },
+  {
+   "FAILDATE": "1/27/2017",
+   "CERT": 19328,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2017",
+   "ID": "4090"
+  },
+  {
+   "FAILDATE": "3/3/2017",
+   "CERT": 35495,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2017",
+   "ID": "4091"
+  },
+  {
+   "FAILDATE": "4/28/2017",
+   "CERT": 58302,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2017",
+   "ID": "4092"
+  },
+  {
+   "FAILDATE": "5/5/2017",
+   "CERT": 30003,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2017",
+   "ID": "4093"
+  },
+  {
+   "FAILDATE": "5/26/2017",
+   "CERT": 1802,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2017",
+   "ID": "4094"
+  },
+  {
+   "FAILDATE": "10/13/2017",
+   "CERT": 17719,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2017",
+   "ID": "4095"
+  },
+  {
+   "FAILDATE": "12/15/2017",
+   "CERT": 30570,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2017",
+   "ID": "4096"
+  },
+  {
+   "FAILDATE": "5/31/2019",
+   "CERT": 10716,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2019",
+   "ID": "4097"
+  },
+  {
+   "FAILDATE": "10/25/2019",
+   "CERT": 58112,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2019",
+   "ID": "4098"
+  },
+  {
+   "FAILDATE": "10/25/2019",
+   "CERT": 58317,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2019",
+   "ID": "4099"
+  },
+  {
+   "FAILDATE": "11/1/2019",
+   "CERT": 21111,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2019",
+   "ID": "4100"
+  },
+  {
+   "FAILDATE": "2/14/2020",
+   "CERT": 18265,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2020",
+   "ID": "4101"
+  },
+  {
+   "FAILDATE": "4/3/2020",
+   "CERT": 14361,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2020",
+   "ID": "4102"
+  },
+  {
+   "FAILDATE": "10/16/2020",
+   "CERT": 16748,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2020",
+   "ID": "4103"
+  },
+  {
+   "FAILDATE": "10/23/2020",
+   "CERT": 15426,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2020",
+   "ID": "4104"
+  },
+  {
+   "FAILDATE": "3/10/2023",
+   "CERT": 24735,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2023",
+   "ID": "4105"
+  },
+  {
+   "FAILDATE": "3/12/2023",
+   "CERT": 57053,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2023",
+   "ID": "4106"
+  },
+  {
+   "FAILDATE": "5/1/2023",
+   "CERT": 59017,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2023",
+   "ID": "4107"
+  },
+  {
+   "FAILDATE": "7/28/2023",
+   "CERT": 25851,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2023",
+   "ID": "4108"
+  },
+  {
+   "FAILDATE": "11/3/2023",
+   "CERT": 8758,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2023",
+   "ID": "4109"
+  },
+  {
+   "FAILDATE": "4/26/2024",
+   "CERT": 27332,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2024",
+   "ID": "4110"
+  },
+  {
+   "FAILDATE": "10/18/2024",
+   "CERT": 4134,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2024",
+   "ID": "4111"
+  },
+  {
+   "FAILDATE": "1/17/2025",
+   "CERT": 28611,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2025",
+   "ID": "4112"
+  },
+  {
+   "FAILDATE": "6/27/2025",
+   "CERT": 5520,
+   "RESTYPE": "FAILURE",
+   "FAILYR": "2025",
+   "ID": "4113"
+  }
+ ]
+}

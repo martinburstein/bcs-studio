@@ -1,0 +1,572 @@
+{
+  "H1": {
+    "claim": "The regulator authorized the approval message when it first appeared.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "Regulator account",
+        "body": "A post on the US securities regulator’s account says that spot bitcoin funds have received approval. The packet contains no matching order."
+      },
+      {
+        "at": 15,
+        "by": "Chair’s account",
+        "body": "The chair’s account says the agency did not authorize that post and has yet to approve the products."
+      },
+      {
+        "at": 31,
+        "by": "Agency account",
+        "body": "The original account now warns that someone else gained control of it."
+      },
+      {
+        "at": 37,
+        "by": "Market desk",
+        "body": "A financial publication reports a sharp bitcoin rise followed by a drop. Its reporter also checked the post with the agency."
+      },
+      {
+        "at": 1909,
+        "by": "Official statement",
+        "body": "A new, dated decision approves listing and trading of several spot bitcoin products. It describes the decision on the following day."
+      },
+      {
+        "at": 4789,
+        "by": "Agency chronology",
+        "body": "The agency’s review records the first message and its two corrections in that order. It describes the original message as unauthorized."
+      }
+    ]
+  },
+  "H2": {
+    "claim": "The retailer issued the announcement of a new digital payment partnership.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "Distribution service",
+        "body": "A release bearing a major retailer’s name announces a payment partnership with a digital currency. It attributes quotes to both sides."
+      },
+      {
+        "at": 108,
+        "by": "Distribution service",
+        "body": "The distributor tells readers to disregard the earlier announcement. The notice does not explain the retailer’s position."
+      },
+      {
+        "at": 870,
+        "by": "Publication review",
+        "body": "A reporter traces multiple copies back to the release, reports a sharp jump in the currency and cites another newsroom’s direct check with the retailer. The retailer denied issuing it."
+      },
+      {
+        "at": 2370,
+        "by": "Retailer",
+        "body": "The company calls the release false and denies a relationship with the currency."
+      }
+    ]
+  },
+  "H3": {
+    "claim": "The issuer reported that $3.3 billion of its reserve was still at the failed bank.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "Financial publication",
+        "body": "An issuer reports that $3.3 billion of reserve cash remains at a bank now in receivership. Wires requested before the failure had yet to clear."
+      },
+      {
+        "at": 228,
+        "by": "State supervisor",
+        "body": "The state confirms taking possession of that bank and appointing a federal receiver."
+      },
+      {
+        "at": 2523,
+        "by": "Joint official release",
+        "body": "Authorities announce protection for depositors at the first bank and a second bank that regulators closed that day. They distinguish depositors from shareholders and certain creditors."
+      },
+      {
+        "at": 2523,
+        "by": "Central bank",
+        "body": "The central bank announces an additional lending facility for eligible institutions. It names no third borrower in this packet."
+      },
+      {
+        "at": 24468,
+        "by": "Acquiring bank",
+        "body": "A buyer reports an agreement covering all customer deposits of the first bridge bank and substantially all its loans."
+      }
+    ]
+  },
+  "H4": {
+    "claim": "The supervisors said the bank met their capital and liquidity requirements on the day of their first statement.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "Joint supervisory statement",
+        "body": "Supervisors say a bank meets capital and liquidity requirements. They describe pressure on its shares and debt and offer liquidity if needed."
+      },
+      {
+        "at": 1440,
+        "by": "Bank announcement",
+        "body": "The bank announces an intention to borrow up to CHF 50 billion through two facilities. The announcement does not say how much cash has arrived."
+      },
+      {
+        "at": 5760,
+        "by": "Supervisor",
+        "body": "The supervisor cites large client outflows, approves an emergency takeover and announces that extraordinary support will trigger a write-down of around CHF 16 billion of AT1 debt."
+      },
+      {
+        "at": 5760,
+        "by": "Central bank",
+        "body": "The central bank describes liquidity available for the transaction. Eligibility of both parties does not identify a draw by either one."
+      }
+    ]
+  },
+  "H5": {
+    "claim": "The treasury signed separate capital support agreements for two housing finance firms.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "Treasury fact sheet",
+        "body": "The treasury reports entering separate senior preferred stock purchase agreements with each of two housing finance companies. The commitments back their net worth."
+      },
+      {
+        "at": 780,
+        "by": "Housing regulator",
+        "body": "The regulator announces conservatorship of both firms and says their businesses are expected to open normally on Monday."
+      }
+    ]
+  },
+  "H6": {
+    "claim": "A binding commitment to acquire the exchange was already in place when the first report arrived.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "Market desk via wire",
+        "body": "A staff message seen by a wire service says exchange withdrawals have effectively stopped after around $6 billion in net outflows. The story describes a prospective acquisition."
+      },
+      {
+        "at": 372,
+        "by": "Prospective buyer",
+        "body": "A report quotes the buyer describing a nonbinding letter of intent and a liquidity shortage at the exchange."
+      },
+      {
+        "at": 1641,
+        "by": "Prospective buyer",
+        "body": "The prospective buyer says it will not proceed with the acquisition."
+      },
+      {
+        "at": 3352,
+        "by": "Separate lender",
+        "body": "A lender says it is pausing customer withdrawals because of uncertainty surrounding the exchange and an affiliate."
+      },
+      {
+        "at": 4248,
+        "by": "Court coverage",
+        "body": "The exchange group has filed for bankruptcy protection."
+      },
+      {
+        "at": 29267,
+        "by": "Court coverage",
+        "body": "A report on a collateral dispute describes the lender’s own bankruptcy petition."
+      }
+    ]
+  },
+  "H7": {
+    "claim": "A common supplier’s update caused outages for multiple customers of that supplier.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "Banking desk",
+        "body": "A bank confirms problems making some payments. A second bank is having transfer difficulties. The report describes a widespread technology outage across several industries."
+      },
+      {
+        "at": 69,
+        "by": "Follow-up desk",
+        "body": "The first bank says all services are available. Another bank reports online access returning while some transactions may still take longer."
+      },
+      {
+        "at": 4814,
+        "by": "Supplier filing",
+        "body": "A technology supplier says its update caused outages for a number of its customers. The filing does not reconcile individual payments."
+      }
+    ]
+  },
+  "H8": {
+    "claim": "The exchange reported restoring service after a platform-wide interruption.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "Exchange alert",
+        "body": "A digital asset exchange reports a platform-wide outage."
+      },
+      {
+        "at": 195,
+        "by": "Exchange message",
+        "body": "The exchange says it has fully recovered."
+      },
+      {
+        "at": 216,
+        "by": "Financial publication",
+        "body": "A financial newsroom cites the same message and reports seeing a service-unavailable error earlier."
+      },
+      {
+        "at": 886,
+        "by": "Second publication",
+        "body": "A separate account puts the outage start at 04:15 UTC and the return to use at 07:42 UTC, citing the status page."
+      },
+      {
+        "at": 1181,
+        "by": "User reports",
+        "body": "A report describes users still complaining about transfers or withdrawals after the recovery message. It does not establish how many were affected."
+      }
+    ]
+  },
+  "F1": {
+    "claim": "The research institute issued the circulating bulletin about an AI result.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "News alert",
+        "body": "A screenshot bearing a research institute’s crest says an AI result has implications for digital signatures. No signed statement has reached the desk."
+      },
+      {
+        "at": 7,
+        "by": "Broadcast desk",
+        "body": "A presenter cites two technology outlets. Both link to the same screenshot. The institute’s press desk has been asked to respond."
+      },
+      {
+        "at": 14,
+        "by": "Market data",
+        "body": "A digital asset index has fallen 8% since the first alert. There is no statement from any trading venue in this update."
+      },
+      {
+        "at": 41,
+        "by": "Custody provider",
+        "body": "One custodian has temporarily stopped outgoing transfers while it checks its procedures. It gives no liquidity reason for the hold."
+      },
+      {
+        "at": 89,
+        "by": "Institute press office",
+        "body": "The institute denies issuing the bulletin and says the circulating image does not represent its findings."
+      },
+      {
+        "at": 220,
+        "by": "Custody provider",
+        "body": "The custodian resumes outgoing transfers. It publishes queue totals and says the suspension was a precaution."
+      },
+      {
+        "at": 780,
+        "by": "Settlement firm",
+        "body": "The settlement firm reports completing its ordinary settlement cycle. The desk has no list of individual credits."
+      },
+      {
+        "at": 4320,
+        "by": "Review desk",
+        "body": "A reconciliation links the full queue of 80 transfers to recipient credits. Three delay fees are still under review."
+      },
+      {
+        "at": 43200,
+        "by": "Account review",
+        "body": "All 80 recipients confirm the credits and the three fee refunds are posted. This defined queue is the review population."
+      }
+    ]
+  },
+  "F2": {
+    "claim": "The research institute issued the circulating bulletin about an AI result.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "News alert",
+        "body": "A screenshot bearing a research institute’s crest says an AI result has implications for digital signatures. No signed statement has reached the desk."
+      },
+      {
+        "at": 7,
+        "by": "Broadcast desk",
+        "body": "A presenter cites two technology outlets. Both link to the same screenshot. The institute’s press desk has been asked to respond."
+      },
+      {
+        "at": 14,
+        "by": "Market data",
+        "body": "A digital asset index has fallen 8% since the first alert. There is no statement from any trading venue in this update."
+      },
+      {
+        "at": 41,
+        "by": "Custody provider",
+        "body": "One custodian has temporarily stopped outgoing transfers while it checks its procedures. It gives no liquidity reason for the hold."
+      },
+      {
+        "at": 89,
+        "by": "Institute press office",
+        "body": "The institute denies issuing the bulletin and says the circulating image does not represent its findings."
+      },
+      {
+        "at": 220,
+        "by": "Custody provider",
+        "body": "The same custodian now says a funding partner did not renew its credit line. It has halted withdrawals because it lacks ready cash."
+      },
+      {
+        "at": 780,
+        "by": "Financial supervisor",
+        "body": "An independently owned settlement firm has entered receivership after failing to obtain funding. It settles payments for the custodian."
+      },
+      {
+        "at": 4320,
+        "by": "Administrator",
+        "body": "The receiver estimates the queue at 80 transfers. It has yet to publish the amounts released."
+      },
+      {
+        "at": 43200,
+        "by": "Account review",
+        "body": "A matched ledger for the 80 recipients shows $84,000 due, $71,000 received and no other credits through day 30. Further recovery is possible."
+      }
+    ]
+  },
+  "F3": {
+    "claim": "The research institute issued the circulating bulletin about an AI result.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "News alert",
+        "body": "A screenshot bearing a research institute’s crest says an AI result has implications for digital signatures. No signed statement has reached the desk."
+      },
+      {
+        "at": 7,
+        "by": "Broadcast desk",
+        "body": "A presenter cites two technology outlets. Both link to the same screenshot. The institute’s press desk has been asked to respond."
+      },
+      {
+        "at": 14,
+        "by": "Market data",
+        "body": "A digital asset index has fallen 8% since the first alert. There is no statement from any trading venue in this update."
+      },
+      {
+        "at": 41,
+        "by": "Custody provider",
+        "body": "One custodian has temporarily stopped outgoing transfers while it checks its procedures. It gives no liquidity reason for the hold."
+      },
+      {
+        "at": 89,
+        "by": "Institute press office",
+        "body": "The institute confirms issuing the bulletin. It says the public summary describes a limited study and does not report a customer loss."
+      },
+      {
+        "at": 220,
+        "by": "Custody provider",
+        "body": "The custodian resumes outgoing transfers. It publishes queue totals and says the suspension was a precaution."
+      },
+      {
+        "at": 780,
+        "by": "Settlement firm",
+        "body": "The settlement firm reports completing its ordinary settlement cycle. The desk has no list of individual credits."
+      },
+      {
+        "at": 4320,
+        "by": "Review desk",
+        "body": "All 80 transfers have settled at the intermediary. Only 77 recipients have acknowledged receipt."
+      },
+      {
+        "at": 43200,
+        "by": "Account review",
+        "body": "The remaining three recipient records are unavailable. The intermediary reports no open transfers."
+      }
+    ]
+  },
+  "F4": {
+    "claim": "The research institute issued the circulating bulletin about an AI result.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "News alert",
+        "body": "A screenshot bearing a research institute’s crest says an AI result has implications for digital signatures. No signed statement has reached the desk."
+      },
+      {
+        "at": 7,
+        "by": "Broadcast desk",
+        "body": "A presenter cites two technology outlets. Both link to the same screenshot. The institute’s press desk has been asked to respond."
+      },
+      {
+        "at": 14,
+        "by": "Market data",
+        "body": "A digital asset index has fallen 8% since the first alert. There is no statement from any trading venue in this update."
+      },
+      {
+        "at": 41,
+        "by": "Custody provider",
+        "body": "One custodian has temporarily stopped outgoing transfers while it checks its procedures. It gives no liquidity reason for the hold."
+      },
+      {
+        "at": 89,
+        "by": "Institute press office",
+        "body": "The institute confirms issuing the bulletin. It says the public summary describes a limited study and does not report a customer loss."
+      },
+      {
+        "at": 220,
+        "by": "Custody provider",
+        "body": "The same custodian now says a funding partner did not renew its credit line. It has halted withdrawals because it lacks ready cash."
+      },
+      {
+        "at": 780,
+        "by": "Financial supervisor",
+        "body": "An independently owned settlement firm has entered receivership after failing to obtain funding. It settles payments for the custodian."
+      },
+      {
+        "at": 4320,
+        "by": "Administrator",
+        "body": "An emergency transfer to another provider is approved. The receiver has yet to confirm whether creditors will be paid in full."
+      },
+      {
+        "at": 43200,
+        "by": "Account review",
+        "body": "All 80 recipients confirm full credit, including every documented fee refund. The equity investors are outside this review."
+      }
+    ]
+  },
+  "F5": {
+    "claim": "The clearing operator suspended the entire payroll network.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "Payroll bureau",
+        "body": "Four employers say wages have not arrived. A forwarded note attributes the delay to a nationwide network stop."
+      },
+      {
+        "at": 9,
+        "by": "Employer group",
+        "body": "All four payroll teams use the same bank. A fifth manager forwards the note without supplying a payment receipt."
+      },
+      {
+        "at": 49,
+        "by": "Clearing operator",
+        "body": "The operator denies suspending the network. It publishes current settlement totals and says other banks are still clearing."
+      },
+      {
+        "at": 180,
+        "by": "Originating bank",
+        "body": "One payroll batch missed its cutoff. The bank identifies a processing backlog. It has yet to explain how missing credits will be reconciled."
+      },
+      {
+        "at": 1200,
+        "by": "Employee representatives",
+        "body": "The four employers count 120 people still waiting. They all sent the same payment file through the bureau."
+      },
+      {
+        "at": 2880,
+        "by": "Originating bank",
+        "body": "The bank reprocesses the batch. Recipients confirm all 120 wage credits. A complaint team logs late fees."
+      },
+      {
+        "at": 43200,
+        "by": "Ombudsman",
+        "body": "Eight of the workers document a total of $320 in delay fees. Their claim records show no reimbursement at the cutoff."
+      }
+    ]
+  },
+  "F6": {
+    "claim": "The clearing operator suspended the entire payroll network.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "Payroll bureau",
+        "body": "Four employers say wages have not arrived. A forwarded note attributes the delay to a nationwide network stop."
+      },
+      {
+        "at": 9,
+        "by": "Employer group",
+        "body": "All four payroll teams use the same bank. A fifth manager forwards the note without supplying a payment receipt."
+      },
+      {
+        "at": 49,
+        "by": "Clearing operator",
+        "body": "The operator denies suspending the network. It publishes current settlement totals and says other banks are still clearing."
+      },
+      {
+        "at": 180,
+        "by": "Originating bank",
+        "body": "One payroll batch missed its cutoff. The bank identifies a processing backlog. It has yet to explain how missing credits will be reconciled."
+      },
+      {
+        "at": 1200,
+        "by": "Employee representatives",
+        "body": "The four employers count 120 people still waiting. They all sent the same payment file through the bureau."
+      },
+      {
+        "at": 2880,
+        "by": "Originating bank",
+        "body": "The bank suspends withdrawals after losing short-term funding. The original payroll batch remains unresolved."
+      },
+      {
+        "at": 10075,
+        "by": "Supervisor",
+        "body": "The supervisor appoints a receiver for a separately owned payroll finance company that depended on the bank’s credit line."
+      },
+      {
+        "at": 43200,
+        "by": "Ombudsman",
+        "body": "Employee records account for all 120 workers. Six remain unpaid for $1,600 each. Claims are still open."
+      }
+    ]
+  },
+  "F7": {
+    "claim": "An emergency buyer had signed a binding agreement to acquire the failed lender before the first notice.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "Supervisor",
+        "body": "A regional lender has entered receivership after losing wholesale funding. The receiver says branches will open. A broadcaster reports a binding sale."
+      },
+      {
+        "at": 11,
+        "by": "Press review",
+        "body": "Three websites repeat the broadcaster’s report. None provides a document or names a buyer."
+      },
+      {
+        "at": 55,
+        "by": "Receiver",
+        "body": "The receiver releases the signed acquisition agreement. Its effective signature predates the first notice."
+      },
+      {
+        "at": 1080,
+        "by": "Acquirer",
+        "body": "Branches open under the new owner. The buyer reports a transfer of customer deposits."
+      },
+      {
+        "at": 10085,
+        "by": "Supervisor",
+        "body": "A second separately owned lender in the region enters receivership. The announcement is five minutes after the week closes."
+      },
+      {
+        "at": 43200,
+        "by": "Auditor",
+        "body": "All 42 sampled depositors at the first lender have received their full balances. No one has audited the second lender’s accounts here."
+      }
+    ]
+  },
+  "F8": {
+    "claim": "An emergency buyer had signed a binding agreement to acquire the failed lender before the first notice.",
+    "cards": [
+      {
+        "at": 0,
+        "by": "Supervisor",
+        "body": "A regional lender has entered receivership after losing wholesale funding. The receiver says branches will open. A broadcaster reports a binding sale."
+      },
+      {
+        "at": 11,
+        "by": "Press review",
+        "body": "Three websites repeat the broadcaster’s report. None provides a document or names a buyer."
+      },
+      {
+        "at": 32,
+        "by": "Supervisor",
+        "body": "A second lender enters receivership in the same regional funding shock. Each institution has a separate owner."
+      },
+      {
+        "at": 56,
+        "by": "Receiver",
+        "body": "The receiver says negotiations were preliminary and no buyer signed an agreement before the first notice."
+      },
+      {
+        "at": 8640,
+        "by": "Deposit insurer",
+        "body": "The insurer says insured balances will be available. It provides no records of individual credits."
+      },
+      {
+        "at": 43200,
+        "by": "Audit request",
+        "body": "The requested report of customer credits is still missing. The only document supplied is a copy of the insurer’s earlier promise."
+      }
+    ]
+  }
+}

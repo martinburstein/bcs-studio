@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'">
+<title>The Blind Replay · BCS Studio</title><style>/*CSS*/</style></head>
+<body>
+<a class="skip" href="#main">Skip to the case</a>
+<header><div class="wrap mast"><span class="seal" aria-hidden="true">B</span><strong>BCS Studio</strong><span class="division">Research desk</span>
+<span class="edition">24 DEC 2026 &nbsp; / &nbsp; WORKING PAPER</span></div></header>
+<main class="wrap" id="main" tabindex="-1"><noscript>Open Briefing.md for a text summary. This offline exercise needs JavaScript.</noscript></main>
+<footer class="wrap"><span>THE BLIND REPLAY &nbsp; / &nbsp; 01</span><span>Stored on this device · No live feeds</span></footer>
+<script>
+'use strict';
+const DATA=/*DATA*/;
+const $=selector=>document.querySelector(selector), $$=selector=>[...document.querySelectorAll(selector)];
+const main=$('#main'), {gates,names,deck,keys,sources,study,control,fridays,audit,monitor}=DATA;
+const h=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const pct=x=>x==null?'—':(100*x).toFixed(1)+'%';
+const dec=x=>x==null?'—':x.toFixed(5);
+const avg=xs=>xs.length?xs.reduce((a,b)=>a+b,0)/xs.length:null;
+const link=(url,label)=>`<a target="_blank" rel="noreferrer noopener" href="${h(url)}">${h(label)} ↗</a>`;
+const clock=m=>m==null?'—':!m?'Intake':[[Math.floor(m/1440),'d'],[Math.floor(m%1440/60),'h'],[m%60,'m']].filter(x=>x[0]).map(x=>x.join('')).join(' ');
+const grid=(heads,rows,label='Comparison')=>`<div class="scroll" tabindex="0" role="region" aria-label="${h(label)}"><table><thead><tr>${heads.map(x=>'<th scope="col">'+h(x)+'</th>').join('')}</tr></thead><tbody>${rows.map(xs=>'<tr>'+xs.map((x,i)=>i?'<td>'+h(x)+'</td>':'<th scope="row">'+h(x)+'</th>').join('')+'</tr>').join('')}</tbody></table></div>`;
+function paint(content){main.innerHTML=content;main.focus({preventScroll:true});scrollTo(0,0)}
+/*APP*/
+/*REPORT*/
+home();
+</script></body></html>

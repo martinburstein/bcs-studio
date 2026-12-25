@@ -1,0 +1,21 @@
+profile,case,fullWeek,visibleGroups,claim,claimGate,service,serviceGate,both,bothGate
+Complete file,F1,0,0,89,1440,41,60,,
+Complete file,F2,1,2,89,1440,41,60,780,1440
+Complete file,F3,0,0,89,1440,41,60,,
+Complete file,F4,1,2,89,1440,41,60,780,1440
+News summary,F1,0,0,119,1440,,,,
+News summary,F2,1,1,119,1440,,,,
+News summary,F3,0,0,119,1440,,,,
+News summary,F4,1,1,119,1440,,,,
+Operations desk,F1,0,0,809,1440,41,60,,
+Operations desk,F2,1,2,809,1440,41,60,780,1440
+Operations desk,F3,0,0,809,1440,41,60,,
+Operations desk,F4,1,2,809,1440,41,60,780,1440
+End-of-day digest,F1,0,0,1440,1440,1440,1440,,
+End-of-day digest,F2,1,2,1440,1440,1440,1440,1440,1440
+End-of-day digest,F3,0,0,1440,1440,1440,1440,,
+End-of-day digest,F4,1,2,1440,1440,1440,1440,1440,1440
+Initial report only,F1,0,0,,,,,,
+Initial report only,F2,1,0,,,,,,
+Initial report only,F3,0,0,,,,,,
+Initial report only,F4,1,0,,,,,,
